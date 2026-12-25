@@ -1,0 +1,4 @@
+# Keep empty trailing TSV columns and the context prefix on blank patch lines.
+*.tsv text eol=lf whitespace=-blank-at-eol
+*.patch text eol=lf whitespace=-blank-at-eol
+*.command text eol=lf

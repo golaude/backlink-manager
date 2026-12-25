@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外链渠道库</title><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<aside><div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 19 6 25M10 12l6-6a7 7 0 0 1 10 10l-6 6M22 20l-6 6A7 7 0 0 1 6 16l6-6M12 20l8-8"/></svg>外链工作台</div>
+<div class="side-label">渠道视图</div><nav id="views"></nav>
+<div class="foot"><span class="dot"></span> 本机数据库 <button type="button" id="refresh">刷新</button></div></aside>
+<main>
+<header><div><h1>外链渠道库</h1><p id="summary">正在读取本地记录…</p></div>
+<div class="actions"><button id="export">导出筛选结果</button><button class="primary" id="add">＋ 发现新站</button></div></header>
+<section class="filters">
+<div class="line"><label class="search"><svg height="16" width="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><input type="search" id="q" placeholder="搜索名称、域名、标签或投稿经验" aria-label="搜索渠道"></label>
+<select id="project" aria-label="按项目筛选"></select><label class="toggle"><input id="unused" type="checkbox" disabled>只看未投</label><label class="toggle"><input id="auto" type="checkbox">仅可自动</label></div>
+<div class="line selectline" id="filters"></div></section>
+<div class="subline"><div><b id="title">全部平台</b><span id="count" aria-live="polite"></span></div><select id="sort" aria-label="排序"><option value="priority">质量与实绩优先</option><option value="recent">最近更新优先</option><option value="oldest">最久未核验优先</option></select></div>
+<section class="panel"><div class="scroll"><table><thead><tr><th>网站 / 类型</th><th>质量</th><th>费用 / 反链</th><th>验证 / 自动化</th><th>最近核验</th><th>投稿记录</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="empty" hidden>没有符合条件的平台。试试减少筛选条件。</div>
+<div class="pager"><span id="page"></span><button id="prev">上一页</button><button id="next">下一页</button></div></section>
+<p class="hint">质量是基于可核实证据的初评。点击网站查看理由和历史。未知条件需先核实，待审记录单独统计。</p>
+</main>
+<dialog id="drawer"><div class="drawerhead"><div><h2 id="caption"></h2><div id="subtitle"></div></div><button id="close" aria-label="关闭">×</button></div>
+<div class="sheet" id="sheet"></div><div id="feedback" role="alert"></div></dialog>
+<div id="notice" role="status" hidden></div>
+</body></html>

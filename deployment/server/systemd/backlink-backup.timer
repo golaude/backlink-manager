@@ -1,0 +1,7 @@
+[Unit]
+Description=Daily channel directory backup
+[Timer]
+OnCalendar=*-*-* 19:35:00 UTC
+Persistent=true
+[Install]
+WantedBy=timers.target

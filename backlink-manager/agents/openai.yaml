@@ -1,0 +1,4 @@
+interface:
+  display_name: "外链渠道库与产品打榜"
+  short_description: "挖掘并核验免费渠道，按质量和限制筛选，逐站投稿并保留经验"
+  default_prompt: "使用 $backlink-manager 查询已核验的免费外链平台，优先高质量，排除已投、付费、强制反链和需要人工操作的入口。"

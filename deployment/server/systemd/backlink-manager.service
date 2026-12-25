@@ -1,0 +1,31 @@
+[Unit]
+Description=Backlink channel directory
+After=network.target
+[Service]
+Type=simple
+User=backlinkmgr
+Group=backlinkmgr
+WorkingDirectory=/opt/backlink-manager
+Environment=BACKLINK_HOME=/var/lib/backlink-manager
+Environment=PYTHONUTF8=1
+ExecStart=/usr/bin/python3 -B /opt/backlink-manager/scripts/backlinks.py serve --port 18765
+Restart=on-failure
+RestartSec=4
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/backlink-manager
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_UNIX
+IPAddressDeny=any
+IPAddressAllow=localhost
+TasksMax=48
+MemoryMax=480M
+[Install]
+WantedBy=multi-user.target

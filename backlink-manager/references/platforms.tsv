@@ -1,0 +1,262 @@
+id	name	kind	mode	fit	requirements	notes	link	url	source	checked
+producthunt	Product Hunt	新品发布	免费发布	有可用产品或重要版本更新的团队	个人账号、产品页、标志、截图、简短介绍	官方工具能准备草稿，提交和改期须由本人看过本次预览再确认。核对时间与创作者身份。	待实测	https://www.producthunt.com/posts/new	https://help.producthunt.com/en/articles/17734306-1-how-product-hunt-works	2026-12-21
+startupbuffer	Startup Buffer	创业目录	免费排队	已能清楚展示产品的初创网站	业务邮箱、一句话、3 至 4 句描述、清晰截图	普通审核可免费排队。保管好编辑链接，勿把它当成公开收录页。	待实测	https://startupbuffer.com/site/submit/register	https://startupbuffer.com/promote	2026-12-21
+launchingnext	Launching Next	创业目录	免费排队	创业项目、副业产品	5 至 8 个英文单词的标题、5 至 10 个标签、联系人	描述不超过 2500 字符。预算与融资情况如实填，跳过下一页的付费加速，留意收录邮件。	待实测	https://www.launchingnext.com/submit/	https://www.launchingnext.com/submit/	2026-12-21
+justhunt	JustHunt	新品发布	免费发布	独立开发者及小团队的真实产品	在线网址、少于 60 字符的标题、方形标志、至少 1 张截图	核对发布日期。徽章用于改变链接属性，普通发布不主动挂徽章。	可选徽章升级	https://justhunt.co/submit	https://justhunt.co/launch-guide	2026-12-21
+hunt0	HUNT0	新品发布	免费排队	工具、应用、在线软件	登录、定价、标志、1 至 9 张截图、最多 3 个分类	选 Free Launch 普通排队。记录发布周。不要选徽章通道，普通链接取决于周榜名次。	名次有条件	https://hunt0.com/submit	https://hunt0.com/pricing	2026-12-21
+uneed	Uneed	新品发布	免费排队	有真实用户和发布计划的数字产品	网站、账号、分类、详情、演示素材	选免费队列并记排期。按当前规则，发布日得分到 10 才保留页面，达到 20 才保留普通链接。发布后再查。	得分有条件	https://www.uneed.best/submit-a-tool	https://www.uneed.best/launch-guide	2026-12-21
+productfinder	10015 Product Finder	产品目录	免费排队	工具、应用、在线软件	网站、分类、标签	检查自动提取的文案，提交后保留普通审核。适合用户发现，不购买链接升级。	普通直链样本，免费档属性待实测	https://10015.io/product-finder/submit	https://10015.io/product-finder/submit	2026-12-21
+alternativeto	AlternativeTo	软件对比	免费排队	已有可用版本、有同类替代品的软件	已验证邮箱、英文说明、系统平台、许可证、标签	先搜重，登录后点 Suggest new application。客观说明差异，普通队列可能很慢，跳过加急。	待实测	https://alternativeto.net/	https://alternativeto.net/faq/	2026-12-21
+saasworthy	SaaSworthy	软件对比	免费发布	面向企业的在线软件	产品名称、官网、分类、供应商资料	从首页 List Your Product 进入，确认是基础收录，检查已有条目与供应商身份。	待实测	https://www.saasworthy.com/	https://www.saasworthy.com/	2026-12-21
+aitoolnet	Aitoolnet	人工智能工具	免费排队	以人工智能为主要功能的工具	名称、网址、定价与分类	先搜重，选择 START 免费档。页面标注约 30 天，不收资讯邮件或目录站。	平台称普通链接	https://www.aitoolnet.com/submit	https://www.aitoolnet.com/submit	2026-12-21
+tooltrove	ToolTrove	人工智能工具	免费排队	可演示的人工智能产品	至少 60 个英文词、3 个功能、用户与痛点、至少 2 张截图	编辑审核后按原文发布。可选徽章会影响链接属性，默认不挂。	可选徽章升级	https://tooltrove.net/submit	https://tooltrove.net/submit	2026-12-21
+uidiscovery	UI Discovery	设计展示	免费排队	排版、布局和图片有特色的公开网站	注册、正式网址、设计说明	选择 Website or Portfolio。无需互链，人工筛选，留意邮件。	平台称普通链接	https://uidiscovery.com/submit	https://uidiscovery.com/submit	2026-12-21
+designmunk	DesignMunk	设计展示	免费排队	视觉完成度高的网站	名称、说明、网址、提交人姓名及邮箱	选 Standard 免费档，说明布局或交互亮点。页面预计 2 至 3 周审核。	免费档带 nofollow 限制，样本可能来自其他档位。	https://designmunk.com/submit/	https://designmunk.com/submit/	2026-12-22
+startupeurope	Startup Europe	地区目录	免费发布	有真实欧洲业务主体的初创团队	账号、企业资料、所在地	仅限符合欧洲条件的企业，核对注册主体与国家。勿为收录改地址。	待实测	https://startupeurope.net/users/join.php	https://startupeurope.net/	2026-12-21
+futuretools	FutureTools	人工智能工具	待核价	有明显差异的人工智能工具	工具名、网址、简述、分类、定价、邮箱、验证码	公开表单未见收费项。人工选品，至少一周内不重投，未收到回复不等于拒绝。	待实测	https://futuretools.io/submit-a-tool	https://futuretools.io/faq	2026-12-21
+saashub	SaaSHub	软件对比	待核价	有独立域名、已发布的英文软件	官网、分类、竞品、域名邮箱可用于验证	非英语、等候名单页、免费托管子域名可能被拒。先核对基本收录能否免费完成。	待实测	https://www.saashub.com/services/submit	https://www.saashub.com/services/submit	2026-12-21
+footer-design	Footer Design	设计展示	待核价	页脚设计有辨识度的正式网站	真实页面网址，设计者署名可选	页面有公开投稿表单。只收可访问的正式页面，编辑挑选，不保证回复。	待实测	https://www.footer.design/submit	https://www.footer.design/submit	2026-12-21
+open-graph-examples	Open Graph Examples	设计展示	待核价	社交分享预览图有特色的网页	公开链接、1200×630 分享图、图片说明	先检查分享标签和图片地址，解释设计亮点。核对外部表单和入选条件。	待实测	https://opengraphexamples.com/submit/	https://opengraphexamples.com/submit/	2026-12-21
+opensourcealternative	Open Source Alternative	开源目录	待核价	可自行部署且持续维护的开源替代品	开源仓库、官网、被替代的商业产品及网址	只考虑普通等待名单，页面标注可能超过半年。复核免费条件，跳过付费快审。	待实测	https://opensourcealternative.to/submit	https://opensourcealternative.to/submit	2026-12-21
+founderhood	Founderhood	地区目录	专项人工	真实希望在所在地交流的独立创业者	业务说明、网址、真实所在地	官方提供免费人工审核，排除纯外链推广、目录站和批量提交。仅在真实社区参与场景考虑。	平台称普通链接	https://founderhood.app/submit	https://founderhood.app/submit	2026-12-21
+chinese-indie	中国独立开发者项目列表	开源清单	专项人工	符合仓库要求的中国独立开发者项目	开发者署名、项目网址、中文简述	先查重复和分区，主版面面向打开即用的产品。按仓库要求提交议题或合并请求，合并后复查正文。	待实测	https://github.com/1c7/chinese-independent-developer/issues	https://github.com/1c7/chinese-independent-developer	2026-12-21
+tech-weekly	科技爱好者周刊	编辑投稿	专项人工	对中文科技读者有用的软件、文章或资源	公开链接、中文介绍、实际用例	在仓库提交选题，等待编辑采用，议题网址和刊登文章分开记录。	待实测	https://github.com/ruanyf/weekly/issues	https://github.com/ruanyf/weekly	2026-12-21
+show-hn	Show HN	社区展示	专项人工	由作者亲自打造、访客可立即体验的作品	真人作者、可体验的链接	只提示规则，交给作者自己撰写和发布，禁止生成或润色帖子。仅有宣传页或预约页不适用。	待实测	https://news.ycombinator.com/showhn.html	https://news.ycombinator.com/newsguidelines.html	2026-12-21
+free-for-dev	free-for.dev	开源清单	专项人工	有长期免费额度的开发者服务	免费限制、定价依据、仓库投稿模板	排除限时试用，先看排除列表。仓库拒绝人工智能撰写的合并请求，仅提示用户自行贡献。	待实测	https://github.com/ripienaar/free-for-dev	https://github.com/ripienaar/free-for-dev/blob/master/CONTRIBUTING.md	2026-12-21
+google-business	Google 商家资料	本地商家	专项人工	符合资格并与客户面对面接触的业务	合法管理权限、真实商家资料、官方验证	基础资料免费。纯线上业务不适用。先查重与所有权，地点和商家身份不得虚构。	待实测	https://business.google.com/us/business-profile/	https://support.google.com/business/answer/13763036?hl=en	2026-12-21
+linkedin	LinkedIn 公司主页	公司资料	专项人工	有真实公司和持续维护需求的品牌	管理员、公司标志、官网、行业和简介	免费基础公司页。先查已有主页，须有权代表该主体，避免为多个产品重复建公司。	待实测	https://business.linkedin.com/advertise/linkedin-pages	https://business.linkedin.com/advertise/linkedin-pages	2026-12-21
+itch	itch.io	游戏作品	专项人工	有权发布且能玩或下载的游戏	游戏包或可玩版本、封面截图、准确分类	可免费建作品页。遵守作品上传和披露要求，只做真实发行，不做纯引流空壳页。	待实测	https://itch.io/docs/creators/quality-guidelines	https://itch.io/docs/creators/faq	2026-12-21
+startupfame	Startup Fame	创业目录	附加条件	创业产品	首页徽章	免费档要求在首页展示徽章，默认跳过。	需徽章	https://startupfa.me/submit	https://startupfa.me/pricing	2026-12-21
+launchigniter	LaunchIgniter	新品发布	附加条件	新品	首页徽章、审核	免费发布要求验证徽章，默认跳过。	需徽章	https://launchigniter.com/submit	https://launchigniter.com/pricing	2026-12-21
+dev-pages	DevPages	开发工具	附加条件	开发者工具	登录、站内徽章	免费收录要验证徽章，域名所有权验证是单独的可选项。	需徽章	https://devpages.io/submit-a-tool	https://devpages.io/submit-a-tool	2026-12-21
+toolpilot	ToolPilot	人工智能工具	附加条件	人工智能工具	必须添加平台链接	免费收录需放回链并提供证明，默认跳过。	需互链	https://www.toolpilot.ai/pages/submit-your-ai-tool	https://www.toolpilot.ai/pages/submit-your-ai-tool	2026-12-21
+foundrlist	FoundrList	新品发布	附加条件	初创产品	关注账号并满足徽章或互动条件	有免费的发布周，附带额外条件，不自动关注、投票或评论。	nofollow	https://foundrlist.com/submit	https://foundrlist.com/pricing	2026-12-21
+betalist	BetaList	创业目录	排除	初创产品	付费	官方帮助页明确已取消免费提交。	不适用	https://betalist.com/submit	https://betalist.com/help	2026-12-21
+built-at-lightspeed	Built At Lightspeed	模板目录	排除	主题、模板和组件库	新增付费	认领旧条目免费，发布新条目收费。	不适用	https://www.builtatlightspeed.com/submit	https://www.builtatlightspeed.com/submit	2026-12-21
+micro-saas-examples	Micro SaaS Examples	产品目录	排除	小型在线软件	付费	当前最低档也显示价格并要求长期回链，勿沿用旧表的免费判断。	不适用	https://www.microsaasexamples.com/submit	https://www.microsaasexamples.com/submit	2026-12-21
+aifindy	AIFINDY	人工智能工具	免费排队	面向西语用户的人工智能应用	名称、网址、邮箱、介绍、定价、标签和语言	选 Gratis，准确标注支持语言。只使用基础条目，核对邮件通知选项。	含官网链接	https://aifindy.com/contacto/publica-tu-ia-en-aifindy	https://aifindy.com/contacto/publica-tu-ia-en-aifindy	2026-12-21
+ailib	AILib	人工智能工具	免费排队	适合俄语用户的生成式工具	邮箱、名称、链接、说明、行业及价格类型	选 Free placement。使用英语表单或俄语介绍，跳过提交后的自愿支持。	工具页可展示官网	https://ailib.ru/en/add-ai/free/	https://ailib.ru/en/add-ai/	2026-12-21
+aitoolsup	AI Tools Up	人工智能工具	免费排队	可公开试用的人工智能工具	名称、官网、邮箱、介绍、分类、收费方式及10 MB以内配图	只从 Free 进入免费表单。价格卡写30天内，问答另写收费，见到付款即停。	免费卡标普通链接，需复核	https://aitoolsup.com/submit-tool/	https://tally.so/r/nPpyBV	2026-12-21
+poweredbyai	PoweredByAI	人工智能工具	免费排队	已上线且可归入工具分类的应用	官网、至少500×500像素的方形图标、分类、介绍、至多3个关键词	核对网站自动提取的描述。选 Free Plan，约72小时审核，仅出现收费档则退出。	免费档标注 nofollow	https://poweredbyai.app/submit-tool	https://poweredbyai.app/pricing	2026-12-21
+nextool	Nextool AI	人工智能工具	免费排队	有明确使用场景的人工智能软件	工具名、官网、分类、介绍、邮箱，标志网址可选	跳到 Submit for Free Review 下方的基础表单，避开顶部推广套餐。	独立详情页含官网链接	https://nextool.ai/submit-a-tool/	https://nextool.ai/submit-a-tool/	2026-12-21
+toolscout	ToolScout	人工智能工具	免费排队	人工智能应用及相关开源项目	登录、官网或代码仓库地址、定价、分类、简介	普通收录通常至少一周。开源项目走仓库入口，无需购买推广或主动挂标。	样本标为推广，适合引流	https://toolscout.ai/submit	https://toolscout.ai/submit	2026-12-21
+apprater	AppRater	应用目录	免费排队	网页、手机或桌面应用，可接受预约期	名称、使用平台、主网址、上线阶段、产品介绍及演示素材	选标准审核，不买曝光。优先使用项目官网，预约期要有可用的预约页。	样本经站内跳转	https://apprater.net/add	https://apprater.net/add	2026-12-21
+tenwords	10words	编辑投稿	免费排队	能用一句话说明用途的应用或初创产品	账号、产品名、官网、最多10个英文单词的定位	先注册项目账号。用具体动作说明价值，发布后到邮件公开归档核验。	归档页可跳转官网	https://10words.io/	https://10words.io/	2026-12-21
+pitchwall	PitchWall	新品发布	免费排队	有可用产品和演示素材的创始人	账号、产品网址、标题、分类、简介和截图	选 Free Launch，至少等30天。登录后核实最终档位，不购买加速。	页面称普通链接，样本为 nofollow 跳转	https://pitchwall.co/submit	https://pitchwall.co/submit	2026-12-21
+startupcollections	Startup Collections	创业目录	免费排队	创业者日常使用的工具与服务	产品名、网站、说明、投稿人姓名和邮箱	插队及赞助问题选 No。优先其他直链平台，折扣页落点与原站不一致时不记上线。	样本为优惠跳转，仅考虑相关流量	https://startupcollections.com/submit-product/	https://docs.google.com/forms/d/e/1FAIpQLSfxtP1hx6kN9nkAYXquRq2eTG24_YPEx5-pHov2POonNLeuOw/viewform?embedded=true	2026-12-21
+startupranking	Startup Ranking	创业目录	免费排队	有独立官网和市场定位的初创公司	项目网址、企业信息、产品介绍和账号	先查是否已在排名库。官网提供免费建档，入口有访问验证，遇阻记录后继续下一家。	官网字段可点击，属性未确认	https://www.startupranking.com/startup/create/url-validation	https://www.startupranking.com/	2026-12-21
+startupbase	StartupBase	新品发布	免费排队	接受平台安排日期的新品团队	账号、产品名、官网、标志、简介和展示图片	选择 Start free，不挂标。日期不固定，留意上线前一天的通知。	前3名可获普通链接，其他按实测记录	https://startupbase.io/submit	https://startupbase.io/pricing	2026-12-21
+unloc	Unloc	产品目录	免费排队	开发、设计、营销和效率工具	完整安全网址、单行描述至少20字符、类别、定价、姓名和邮箱	选 Free listing，自动取网站图标，最后一步要求本人验证。跳过榜首竞价。	分类页提供跳转入口	https://unloc.tools/submit?plan=free	https://unloc.tools/pricing	2026-12-21
+websitehunt	Website Hunt	产品目录	免费排队	可独立使用、有实际功能或趣味的网站	账号、网址、独特功能、无需说明即可体验的示例	选 Free Queue，允许自荐。纯广告落地页不合适，编辑每天择优上线。	免费档不保证直链	https://www.websitehunt.co/websites/submit/create	https://www.websitehunt.co/about	2026-12-21
+whatlaunched	What Launched Today	新品发布	免费排队	有可用官网、面向早期用户的独立产品	账号、产品名、官网、定位、分类和配图	在价目区选 Standard Launch，本次问答显示排至约10个月后，名额少，排最后。不买加速。	标准档宣称普通链接	https://whatlaunched.today/#pricing	https://whatlaunched.today/	2026-12-21
+bizmenia	BizMenia	公司资料	免费发布	有实际业务和管理权限的企业	公司名、行业、地区、官网及可公开的服务信息	原名 BigStartups。免费档限一家企业，先查重。不把同一企业的多个网站拆开重复建档。	公开公司档案可显示官网	https://bizmenia.com/for-businesses	https://bizmenia.com/pricing	2026-12-21
+jayde	Jayde	公司资料	免费发布	有真实公司资料且匹配行业分类的企业	官网、企业邮箱、商家名、20至500字符简介、行业和地区	简介不放链接，网址单独填。留意企业邮箱中的档案通知，部分申请需人工审核。	行业页样本为 nofollow	https://www.jayde.com/submit.html	https://www.jayde.com/submit.html	2026-12-21
+aigc-cn	AIGC 工具导航	人工智能工具	免费排队	有中国大陆网站备案号的生成式工具	备案号、网址、16至20字简介、详细用法、标签及100×100像素标志	按说明准备邮件，发送须获授权。先查新收录列表，满三个月后才进入分类。	新收录列表可有外链	https://www.aigc.cn/submit	https://www.aigc.cn/submit	2026-12-21
+aigclist	AIGCLIST	人工智能工具	免费排队	人工智能产品或以它为核心的服务	账号、产品主网址、功能、定价和分类	选 Free。每账号最多5次免费提交，同一产品不得拆分多个子页面。不挂徽章。	免费档为 nofollow	https://aigclist.com/submit	https://aigclist.com/pricing	2026-12-21
+ababtools	ABABTOOLS	产品目录	免费排队	独立开发者的原创实用网站、应用或插件	产品名称、官网链接、约30字中文介绍	免注册。正文不用网址，作者处理验证。私下留存提交码，按日查时间轴。企业级商业产品不适用。	名称处有站外链接	https://ababtools.com/?plugin=emtools&view=submit	https://ababtools.com/?post=1292	2026-12-21
+devhunt	DevHunt	开发工具	免费发布	面向开发者的工具、组件或服务	账号、产品名、官网、说明、标志和截图	只建免费工具详情页。付费发布周与建档分开，出现选周收费步骤即停，核对详情是否已公开。	免费长期页面为 nofollow	https://devhunt.org/login?next=submit	https://devhunt.org/faq	2026-12-21
+changelog	Changelog	编辑投稿	专项人工	对程序员有实际意义的开发者新闻	登录、原文链接、改变了什么及为什么值得关注	可自荐，先读不接受的选题。以有新闻价值的具体更新为主。	由编辑决定是否采用	https://changelog.com/news/submit	https://changelog.com/news/submit	2026-12-21
+communitynet-nz	CommunityNet 新西兰	地区目录	专项人工	得到新西兰社区组织真实推荐的工具	实际组织使用经验、官网、公益用途、价格及地区限制	编辑明确不收录入费。需真实社区使用方的推荐和发邮件授权，不代替第三方背书。	样本有官网链接	https://community.net.nz/resources/digital-stuff-we-love	https://community.net.nz/resources/digital-stuff-we-love	2026-12-21
+hackernoon	HackerNoon	技术文章	专项人工	能提供一手实践经验的个人技术作者	作者身份、原创文章、示例、关联披露和相关来源	个人稿按编辑规则控制推广链接，品牌稿单独处理。未经授权不投稿。	编辑可移除推广链接	https://hackernoon.com/	https://help.hackernoon.com/backlinks-guideline	2026-12-21
+v2ex-create	V2EX 分享创造	社区展示	专项人工	独立开发者本人发布新作品	真实作者账号、作品入口、开发过程与反馈问题	遵守节点规则，普通营销另有节点。不得在多个版块重复分发。	登录及外链展示需现场核查	https://www.v2ex.com/go/create	https://www.v2ex.com/help/node	2026-12-21
+hellogithub	HelloGitHub	开源清单	专项人工	拥有可用开源仓库的项目	代码地址、许可证、中文用途和运行示例	推荐仓库与推广官网分开处理。只有公开页确实指向目标站才计入外链。	样本链接指向仓库	https://hellogithub.com/	https://hellogithub.com/	2026-12-21
+indie-weekly	独立开发变现周刊	编辑投稿	专项人工	有真实开发或商业化经验的作者	产品地址、具体问题、实践结果、允许公开的数据	可自荐，提交前查看近期选题和重复推荐。以正式期刊为准，投稿回执不算收录。	正式文章可含官网链接	https://github.com/ljinkai/weekly/issues	https://github.com/ljinkai/weekly	2026-12-21
+hiveindex	The Hive Index	在线社区	免费排队	至少有10名活跃成员，具备聊天或论坛功能的社区	社区名称、可直接加入的链接、主题、人数、平台及功能	免费档最多两个主题。不投普通软件或预约页，核对外链落到自有站还是第三方社群。	样本可访问官网，免费档以实测为准	https://thehiveindex.com/submit/	https://thehiveindex.com/submit/	2026-12-21
+buildvoyage	BuildVoyage	独立软件	免费排队	独立开发者的在线软件，能提供真实技术信息	作者邮箱、网址、10至80字符定位、至少50字符简介、2至8项开发技术、2MB以内标志	核对作者身份与真实技术，邮箱确认后再补截图。无需注册。	样本可访问官网，免费档以实测为准	https://buildvoyage.com/submit	https://buildvoyage.com/submit	2026-12-21
+unita	Unita	在线社区	免费排队	真实运营的社群或线上小组	登录、社区名称、网址、受众、参与平台及加入方式	登录后复核免费条件，仅提交获授权的真实社群。确认链接指向项目官网。	样本可访问官网，免费档以实测为准	https://unita.co/add-community/	https://unita.co/add-community/	2026-12-21
+saasplace	SaaS Place	软件目录	免费排队	用户可以在线使用的软件产品	网址、最多60字符定位、2至3句简介、最多两个类别、定价和投稿人角色	定位写实际用途，避免空泛宣传。人工审核通常在3个工作日内。	样本可访问官网，免费档以实测为准	https://saasplace.io/submit/	https://saasplace.io/submit/	2026-12-21
+lifto	Lifto	新品发布	免费排队	首次提交的软件、应用和人工智能产品	名称、网址、定位、说明、30至60秒演示视频或最多5张截图、期望日期	先核对首款产品免费资格，每天最多10个免费名额，跳过延长置顶的付费选项。	首款免费，平台注明普通链接	https://liftoapp.com/submit	https://liftoapp.com/submit	2026-12-21
+sustainabilitysoftwares	SustainabilitySoftwares	垂直软件	免费排队	能源管理、碳核算、可持续发展等领域的软件	官网、工具名、简介、目的与受众、核心功能、实际效益、分类	选 Free submission，跳过收费快审。以可验证信息说明工具用途与成效。	样本可访问官网，免费档以实测为准	https://sustainabilitysoftwares.com/submit	https://sustainabilitysoftwares.com/submit	2026-12-21
+builtindie	built.indie	新品发布	免费发布	可公开体验的独立软件	正式网址、可读取的首页和真实截图	平台自动读取网页内容。先在日榜查重，核对抓取的介绍与截图。无需认领或挂标即可提交。	样本为用户内容直链	https://built.indie.pit.world/submit	https://built.indie.pit.world/help	2026-12-21
+techtools	TechTools Launchpad	工具榜单	免费发布	有实际功能的网页工具和应用	名称、网址、分类和一句话用法	用公开接口按网址查重。可查名次和票数，不主动投票。优先做工具曝光。	样本为用户内容直链	https://techtools.cz/tools/launchpad/	https://techtools.cz/launchpad-api/openapi.json	2026-12-21
+agentlaunch	agentlaunch	智能体榜单	免费发布	可供程序直接调用的智能体服务	服务网址、用途、接口文档、机器可读使用说明和定价	只接受真实智能体。检查文档可用性和现有条目，普通软件不投。以日榜实际结果为准。	样本为普通直链	https://agents-launch.lovable.app/api	https://agents-launch.lovable.app/skill.md	2026-12-21
+finderlaunch	FinderLaunch	新品发布	免费排队	面向早期用户的软件和应用	创作者账号、定价、分类、平台、介绍及本人同意条款	免费档约65天以上排期。需本人核对预览后确认，纯自动跳过。	官方说明免费档提供普通直链，仍需实投验证	https://finderlaunch.com/submit	https://finderlaunch.com/submit	2026-12-22
+launchboosts	LaunchBoosts	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	提交可直接体验的工具，说明核心用途和真实定价，走普通审核。	实投后复查	https://launchboosts.com/submit	https://launchboosts.com/	2026-12-21
+curlship	CurlShip	开发工具	免费发布	与开发工具受众相符的产品	官网、上手说明、文档、定价	同一主域只收一个产品。只用网址及获准的联系邮箱，省略套餐字段。免费链接有限制，跳过徽章和升级。	免费档 nofollow	https://curlship.com/	https://curlship.com/agents.md	2026-12-21
+businesstoolvault	Business Tool Vault	商业软件	免费排队	提供真实业务功能的软件供应商	官网、产品介绍、定价、分类和标志	走编辑审核。按真实工作任务介绍工具，推广徽章为可选项。	实投后复查	https://www.businesstoolvault.com/submit/	https://www.businesstoolvault.com/submit/	2026-12-21
+madewithbolt	Made with Bolt	开发者作品	免费排队	可访问的开发者作品	官网、产品介绍、定价、分类和标志	仅提交用 Bolt 开发的真实项目，提供公开演示和开发方式。	实投后复查	https://madewithbolt.com/	https://madewithbolt.com/	2026-12-21
+nocodelist	NoCodeList	无代码工具	免费排队	与无代码工具受众相符的产品	官网、产品介绍、定价、分类和标志	仅收无代码软件，核实创作者账号和正确分类，先搜同名工具。	实投后复查	https://nocodelist.co/submit	https://nocodelist.co/submit	2026-12-21
+tinylaunchpad	TinyLaunchpad	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	选普通排期，记录发布周。普通链接取决于名次，不购买优先位。	实投后复查	https://tinylaunchpad.com/projects/submit	https://tinylaunchpad.com/pricing	2026-12-21
+findthatsoftware	Find That Software	商业软件	免费排队	提供真实业务功能的软件供应商	官网、产品介绍、定价、分类和标志	面向印度软件采购者。核对当地可用性、定价和供应商资料，优先认领已有产品。	实投后复查	https://findthatsoftware.com/vendors	https://findthatsoftware.com/vendors	2026-12-21
+founderkit	Founderkit	创业工具	免费排队	与创业工具受众相符的产品	官网、产品介绍、定价、分类和标志	选免费工具目录，首页新品发布另收费。用创始人实际工作场景介绍。	实投后复查	https://founderkit.com/submit	https://founderkit.com/	2026-12-21
+toplistly	Toplistly	软件目录	免费排队	与软件目录受众相符的产品	官网、产品介绍、定价、分类和标志	选择免费排期及贴切分类，保留审核回执，避免加速。	实投后复查	https://toplistly.com/submit	https://toplistly.com/submit	2026-12-21
+aidirectory	AI Directory	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	选免费基础档。公开条目可带官网，免费档限制更新，提交前核对内容。	实投后复查	https://aidirectory.com/submit	https://aidirectory.com/submit	2026-12-21
+applauncher	AppLauncher	应用市场	免费排队	有公开安装或使用入口的应用	官网、下载或商店网址、截图、支持系统	免账号送审，限可用应用。准备应用商店或官网链接，普通审核最长约30天。	实投后复查	https://applauncher.dev/submit/	https://applauncher.dev/	2026-12-21
+discoverthetools	DiscoverTheTools	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	走供应商免费审核，填实际系统支持、使用门槛和定价。	实投后复查	https://discoverthetools.com/submit-tool	https://discoverthetools.com/submit-tool	2026-12-21
+fewertools	Fewertools	软件目录	免费排队	与软件目录受众相符的产品	官网、产品介绍、定价、分类和标志	以可核实的场景和使用条件说明价值。编辑自行选择，不保证刊期，不提供交换链接。	实投后复查	https://fewertools.com/submit/	https://fewertools.com/submit/	2026-12-21
+fosshub	FossHub	开源软件	免费排队	有公开源代码与许可的项目	官网、源码地址、安装文档、开源许可	只适合个人独立维护的纯开源项目，核对许可证和可下载版本。商业版不走此入口。	实投后复查	https://www.fosshub.com/submit	https://www.fosshub.com/submit	2026-12-21
+foundersengineroom	Founders Engine Room	创业项目	免费排队	已上线的创业团队	官网、团队、产品阶段、简介	用官网建立公司条目，确认公司和用户受众匹配。跳过付费推荐。	实投后复查	https://foundersengineroom.com/join	https://foundersengineroom.com/join	2026-12-21
+launchfree	LaunchFree	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	填写官网、真实创作经历和产品截图。收入只用已公开或已明确授权的数据。	官方说明免费档提供普通直链，仍需实投验证	https://launchfree.io/submit.html	https://launchfree.io/submit.html	2026-12-22
+launchyard	LaunchYard	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	仅投使用人工智能或机器学习并有可访问页面的产品，等待编辑审核。	实投后复查	https://toolvault.launchyard.app/submit	https://toolvault.launchyard.app/submit	2026-12-21
+meetnewai	MeetNewAI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	选普通免费审核，不选有日期保证的推广位。	实投后复查	https://meetnewai.com/submit	https://meetnewai.com/submit	2026-12-21
+nextweekai	NextWeekAI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	每个邮箱限一个免费条目，短描述限120字符，多站先核对额度。	实投后复查	https://nextweekai.com/submit/	https://nextweekai.com/submit/	2026-12-21
+novatools	NovaTools	中文工具	免费排队	与中文工具受众相符的产品	官网、中文介绍、图标、使用方法	按用户任务写中文用法，选免费提交并保存审核回执，跳过加速。	实投后复查	https://www.novatools.cn/submit	https://www.novatools.cn/submit	2026-12-21
+phyco	Phyco	软件目录	免费排队	与软件目录受众相符的产品	官网、产品介绍、定价、分类和标志	自行撰写条目，填价格和实际支持的平台，跳过可选徽章。	实投后复查	https://phyco.org/submit	https://phyco.org/submit	2026-12-21
+pushmyproject	PushMyProject	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	选普通免费展示，强调需要测试的产品功能和反馈方向，不互投。	实投后复查	https://pushmyproject.com/submit	https://pushmyproject.com/	2026-12-21
+saasuji	SaaSuji	在线软件	免费排队	有可用账号或体验入口的在线软件	官网、产品介绍、定价、分类和标志	只提交正常上线的在线软件，记录发布周，不买首页推荐。	实投后复查	https://www.saasuji.com/submit	https://www.saasuji.com/	2026-12-21
+seodatapulse	SEO Data Pulse	营销工具	免费排队	与营销工具受众相符的产品	官网、产品介绍、定价、分类和标志	优先搜索优化、数据分析和数字营销工具。提交后主动复查，不依赖回信。	实投后复查	https://seodatapulse.com/submit/	https://seodatapulse.com/submit/	2026-12-21
+thenextai	The Next AI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	选免费基础条目，跳过精选推广，复查链接属性。	实投后复查	https://www.thenextai.com/submit-ai-tool/	https://www.thenextai.com/submit-ai-tool/	2026-12-21
+scoutforge	Scout Forge	应用市场	免费排队	有公开安装或使用入口的应用	官网、下载或商店网址、截图、支持系统	适合希望用户测试的应用。先核实可用平台，选基础收录，不购买推广。	实投后复查	https://scoutforge.net/app-register	https://scoutforge.net/	2026-12-21
+thehackstack	The Hack Stack	创业工具	免费排队	与创业工具受众相符的产品	官网、产品介绍、定价、分类和标志	面向独立开发者的工具和技术组合，使用基础收录，不选额外曝光。	实投后复查	https://thehackstack.com/add-product	https://thehackstack.com/	2026-12-21
+peerpush	PeerPush	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	粘贴规范官网地址，确认免费上架范围和时间，不做互投。	实投后复查	https://peerpush.com/submit	https://peerpush.com/submit	2026-12-21
+bai	BAI Tools	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	选择无回链要求的免费档，区分长期条目和临时推广，提交后复查。	实投后复查	https://bai.tools/submit-ai-tools	https://bai.tools/submit-ai-tools	2026-12-21
+fastlaunch	FastLaunch	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	选免费发布，按平台时区核对日期。名次会影响链接属性，禁止刷榜。	实投后复查	https://fastlaunch.io/projects/submit	https://fastlaunch.io/pricing	2026-12-21
+huntscreens	HuntScreens	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	准备清晰的产品界面图，选零元排队，普通审核约30天。	实投后复查	https://huntscreens.com/submit	https://huntscreens.com/submit	2026-12-21
+addaidirectory	Add AI Directory	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	只收可运行的智能体。附公开功能、调用方式和使用门槛，勿交真实账号密钥。	实投后复查	https://www.addaidirectory.com/submit-ai-agent	https://www.addaidirectory.com/submit-ai-agent	2026-12-21
+ainave	AINave	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	核实产品分类、可运行链接及演示，选普通上架。	实投后复查	https://ainave.com/submit/products	https://ainave.com/submit/products	2026-12-21
+getlatka	GetLatka	在线软件	免费排队	有可用账号或体验入口的在线软件	官网、产品介绍、定价、分类和标志	仅真实软件企业，按可公开数据填写企业规模及经营情况，不能猜测收入。	实投后复查	https://getlatka.com/add	https://getlatka.com/add	2026-12-21
+aidirectori	AI Directories	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	选择单站免费工具收录，避开付费代投套餐。	实投后复查	https://www.aidirectori.es/submit-ai-tool	https://www.aidirectori.es/submit-ai-tool	2026-12-21
+seewhatnewai	SeeWhatNewAI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	仅域名评分（Ahrefs DR）大于零的项目可走免费排队。登录后走普通队列，记录排期，不选跳过排队。	实投后复查	https://www.seewhatnewai.com/submit	https://www.seewhatnewai.com/submit	2026-12-21
+aicoming	AiComing	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	通过账号内的免费提交入口，核对同名工具和分类，不购买推荐。	实投后复查	https://aicoming.net/	https://aicoming.net/	2026-12-21
+best-ai	Best AI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	填实际使用体验、目标人群和价格，等待普通编辑审核。	实投后复查	https://best-ai.org/submit-tool	https://best-ai.org/submit-tool	2026-12-21
+directree	Directree	工具目录	免费排队	与工具目录受众相符的产品	官网、产品介绍、定价、分类和标志	按提交指南填写事实资料，选基础收录，不为升级链接挂徽章。	实投后复查	https://www.directree.io/submit	https://www.directree.io/submit	2026-12-21
+endors	Endors	软件目录	免费排队	与软件目录受众相符的产品	官网、产品介绍、定价、分类和标志	建立真实产品页。不要代写背书或邀请虚构用户。	实投后复查	https://endors.me/	https://endors.me/	2026-12-21
+launchwren	LaunchWren	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	确认免费发布周，保存真实产品页，排名徽章不自动添加。	实投后复查	https://launchwren.com/submit	https://launchwren.com/submit	2026-12-21
+toolsaiapp	ToolsAIApp	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	仅申请基础目录页，准备分类和使用场景，推广曝光另计。	实投后复查	https://toolsaiapp.com/submit-your-ai-tool/	https://toolsaiapp.com/submit-your-ai-tool/	2026-12-21
+wayfindio	Wayfindio	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	登录后提交人工智能工具，普通审核约48小时，复查官网按钮。	实投后复查	https://wayfindio.com/submit	https://wayfindio.com/submit	2026-12-21
+webapps	WebApps.directory	网页应用	免费排队	可直接使用的网页应用	官网、产品介绍、定价、分类和标志	应用应可直接打开操作。选普通队列并记录实时等待长度，不选快速渠道。	实投后复查	https://webapps.directory/submit	https://webapps.directory/submit	2026-12-21
+yourfirst	YourFirstApp	应用市场	免费排队	有公开安装或使用入口的应用	官网、下载或商店网址、截图、支持系统	提供首个可访问的应用版本及对应平台，核实发布账号。	实投后复查	https://yourfirst.app/projects/submit	https://yourfirst.app/projects/submit	2026-12-21
+aisotools	AISO Tools	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	免费条目可保留受限链接，核对自有域名。跳过付费认证。	实投后复查	https://aisotools.com/submit	https://aisotools.com/submit	2026-12-21
+allinai	All in AI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	选普通审核，提交工具单页和操作说明，不选推广套餐。	实投后复查	https://allinai.tools/ai-tool-submit	https://allinai.tools/ai-tool-submit	2026-12-21
+noonlaunch	Noonlaunch	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	需要创作者登录认领，再由管理员审核。纯自动跳过，勿把认领链接计为发布。	实投后复查	https://noonlaunch.com/submit	https://noonlaunch.com/	2026-12-21
+pwa	PWA Directory	网页应用	免费排队	可直接使用的网页应用	官网、产品介绍、定价、分类和标志	限可安装的渐进式网页应用。核实离线与安装能力，普通队列约一个月。	实投后复查	https://pwa.directory/submit	https://pwa.directory/submit	2026-12-21
+agentsindex	AgentsIndex	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	适合能独立执行任务的智能体。基础收录与付费认证分开。	实投后复查	https://agentsindex.ai/submit	https://agentsindex.ai/join#join	2026-12-21
+aitoolsrecap	AIToolsRecap	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	填标志、定价、免费试用与接口情况，核对人工审核结果。	实投后复查	https://aitoolsrecap.com/ListYourTool.aspx	https://aitoolsrecap.com/ListYourTool.aspx	2026-12-21
+bestaiagents	Best AI Agents	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	仅提交有可用工作流的智能体，免费排队约半年，不付费插队。	实投后复查	https://bestaiagents.org/submit/	https://bestaiagents.org/submit/	2026-12-21
+capylaunch	CapyLaunch	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	选择不要求徽章的普通链接选项，等待人工审核。拒绝交换链接。	实投后复查	https://capylaunch.com/	https://capylaunch.com/	2026-12-21
+kidcreatortools	Kid Creator Tools	教育工具	免费排队	与教育工具受众相符的产品	官网、产品介绍、定价、分类和标志	仅面向儿童创作和教育工具，核实适用年龄及隐私说明，排队不保证日期。	实投后复查	https://kidcreatortools.com/submit	https://kidcreatortools.com/submit	2026-12-21
+landing	Landing Gallery	设计展示	免费排队	有原创设计的公开网站	官网、预览图、设计者、作品介绍	仅提交完成度高的真实落地页，检查首屏和移动端展示，等设计审核。	实投后复查	https://www.landing.gallery/submit	https://www.landing.gallery/submit	2026-12-21
+oribisoft	Oribisoft	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	免费队列由平台排期，付费标记与推荐位另计。	实投后复查	https://www.oribisoft.com/submit	https://www.oribisoft.com/pricing	2026-12-21
+product-tower	Product Tower	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	以真实功能参加发布，榜单结果以公开页为准，跳过推广。	实投后复查	https://www.product-tower.com/	https://www.product-tower.com/en	2026-12-21
+maomu	猫目工具库	中文工具	免费排队	与中文工具受众相符的产品	官网、中文介绍、图标、使用方法	用中文填写产品名、可访问网址和具体用法，走审核，跳过收费推广。	实投后复查	https://maomu.com/service/submit	https://maomu.com/service/submit	2026-12-21
+orpetron	Orpetron	设计展示	免费排队	有原创设计的公开网站	官网、预览图、设计者、作品介绍	专为完成度高的网站设计，选择免费评审档，作品须有展示授权。	实投后复查	https://orpetron.com/submit-site/?plan=free	https://orpetron.com/faq/	2026-12-21
+shipgrowth	ShipGrowth	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	自动提取页面后逐项核对生成内容，再确认免费发布日期。	实投后复查	https://shipgrowth.dev/submit/free-submit	https://shipgrowth.dev/submit/free-submit	2026-12-21
+hostsearch	HostSearch	主机服务	免费排队	与主机服务受众相符的产品	官网、产品介绍、定价、分类和标志	仅收真实托管服务公司，填公司、服务器产品和经营信息。	实投后复查	https://www.hostsearch.com/	https://www.hostsearch.com/register.asp	2026-12-21
+rushtechhub	RushTechHub	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	使用无需账号的普通工具提交，说明使用门槛和定价。	实投后复查	https://rushtechhub.com/	https://rushtechhub.com/submit-tool/	2026-12-21
+allaiwebsite	All AI Website	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	使用基础免费档，核对独立产品页。不选首页推广。	实投后复查	https://allaiwebsite.com/pricing/	https://allaiwebsite.com/pricing/	2026-12-21
+startupstash	Startup Stash	创业工具	免费排队	与创业工具受众相符的产品	官网、产品介绍、定价、分类和标志	只申请编辑选择的免费条目，不买推荐位，不承诺通过。	实投后复查	https://startupstash.com/add-listing/	https://startupstash.com/get-listed/	2026-12-21
+projecthunt	Projecthunt	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	免费条目由编辑审核。明确实际定价和产品是否可立即使用。	实投后复查	https://projecthunt.me/submit/	https://projecthunt.me/submit/	2026-12-21
+spiff	Spiff.store	工具目录	免费排队	与工具目录受众相符的产品	官网、产品介绍、定价、分类和标志	选免费条目，核对分类和正常访问，不购买优先展示。	实投后复查	https://spiff.store/submit-tool	https://spiff.store/submit-tool/	2026-12-21
+agentsquare	AgentSquare	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	适合面向企业的智能体供应商。免费页面与按点击收费的推广分开。	实投后复查	https://agentsquare.io/for-vendors	https://agentsquare.io/for-vendors	2026-12-21
+aitoolseekers	AI Tool Seekers	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	限人工智能工具或智能体，人工审核。不买加速，获批后核对实际链接。	官方说明免费档提供普通直链，仍需实投验证	https://aitoolseekers.com/submit	https://aitoolseekers.com/submit	2026-12-22
+alphashot	AlphaShot	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	确认发布周期，提交真实产品演示，不参与换票。	实投后复查	https://alphashot.com/products/submit	https://alphashot.com/login	2026-12-21
+builthere	Built Here	地区产品	免费排队	符合地区限制的产品	官网、产品介绍、定价、分类和标志	优先有真实欧洲开发或运营背景的产品，核对所在地资格与免费名额。	实投后复查	https://builthere.eu/	https://builthere.eu/pricing	2026-12-21
+canopystack	CanopyStack	开发者作品	免费排队	可访问的开发者作品	官网、产品介绍、定价、分类和标志	面向开发者的真实作品，核对公开网址和产品状态，跳过付费工作室服务。	实投后复查	https://canopystack.dev/launches	https://canopystack.dev/launches	2026-12-21
+founderbattle	Founder Battle	创业项目	免费排队	已上线的创业团队	官网、团队、产品阶段、简介	确认创始人身份、产品可用性和展示周期，回执与比赛结果分开。	实投后复查	https://founderbattle.com/submit	https://founderbattle.com/submit	2026-12-21
+shipdesk	ShipDesk	新品发布	附加条件	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	免费投稿要求访问并投票给其他项目，跳过，不代为互动。	实投后复查	https://shipdesk.dev	https://shipdesk.dev	2026-12-22
+worthtotry	WorthToTry	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	走正常免费发布，付费升级不选。保存回执后再确认公开链接。	实投后复查	https://worthtotry.com/submit	https://worthtotry.com/submit	2026-12-21
+aitechhub	AI Tech Hub	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	选择免费编辑审核，介绍真实功能、主要人群和定价。	实投后复查	https://aitechhub.org/submit	https://aitechhub.org/submit	2026-12-21
+indieneed	IndieNeed	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	普通队列需审核，跳过选择日期的付费选项。	实投后复查	https://www.indieneed.com/launch-ai-tool	https://www.indieneed.com/launch-ai-tool	2026-12-21
+aistudymaster	AI Study Master	教育工具	免费排队	与教育工具受众相符的产品	官网、产品介绍、定价、分类和标志	面向学习和教育的人工智能工具。基础页与付费评测分开，核对产品信息。	实投后复查	https://aistudymaster.com/submit-resource/	https://aistudymaster.com/submit-resource/	2026-12-21
+dirvibe	DirVibe	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	选免费发布，首页曝光约7天。复查长期产品页和实际链接。	实投后复查	https://www.dirvibe.com/products/submit	https://www.dirvibe.com/products/submit	2026-12-21
+woodander	Woodander	创业项目	免费排队	已上线的创业团队	官网、团队、产品阶段、简介	选免费基础页面，核对名称和项目所有权，不订阅额外服务。	实投后复查	https://woodander.com/discover/submit	https://woodander.com/discover/submit	2026-12-21
+agentscouthq	AgentScoutHQ	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	选免费工具条目，填写任务、调用方式和门槛，不选加速。	实投后复查	https://agentscouthq.com/submit.html	https://agentscouthq.com/submit.html	2026-12-21
+zoipi	ZOIPI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	填可核实的介绍和主要功能，选免费工具收录，不加推广。	实投后复查	https://www.zoipi.com/submit	https://zoipi.com/submit	2026-12-21
+vouchdex	VouchDex	软件目录	免费排队	与软件目录受众相符的产品	官网、产品介绍、定价、分类和标志	仅使用有依据的产品事实，等待编辑核查，不编造用户证明。	实投后复查	https://vouchdex.com/submit/	https://vouchdex.com/submit/	2026-12-21
+dotstore	Dotstore	网页应用	免费排队	可直接使用的网页应用	官网、产品介绍、定价、分类和标志	提交可直接体验的网页应用，核实每周免费名额及账户归属。	实投后复查	https://www.dotstore.io/submit	https://www.dotstore.io/submit	2026-12-21
+digitaldany	DigitalDany	在线软件	免费排队	有可用账号或体验入口的在线软件	官网、产品介绍、定价、分类和标志	走免费软件目录申请，按实际服务选分类，不买推广。	实投后复查	https://digitaldany.com/saas/submit/	https://digitaldany.com/saas/submit/	2026-12-21
+makeroo	Makeroo	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	提交后核对审核状态，若要求创作者确认邮件则由本人处理，不重复提交。	实投后复查	https://makeroo.app/submit	https://makeroo.app/submit	2026-12-21
+orblaunch	OrbLaunch	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	提交真实初创产品，走免费普通条目，不选精选赞助。	官方说明免费档提供普通直链，仍需实投验证	https://orblaunch.com/launch	https://orblaunch.com/launch	2026-12-22
+siteefy	Siteefy	商业软件	免费排队	提供真实业务功能的软件供应商	官网、产品介绍、定价、分类和标志	只提交符合产品或服务范围的项目，走基础目录审核。	实投后复查	https://siteefy.com/submit-tool	https://siteefy.com/submit-tool	2026-12-21
+tilobox	TiloBox	开源软件	免费排队	有公开源代码与许可的项目	官网、源码地址、安装文档、开源许可	仅提交免费或开源工具，核对可选邮箱和标志，等待编辑判断。	实投后复查	https://www.tilobox.com/submit	https://www.tilobox.com/	2026-12-21
+agman	AGMAN	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	仅有明确用途和真实入口的智能体或工具，基础发布免费，首页展示另计。	实投后复查	https://www.agman.app/submit	https://www.agman.app/submit	2026-12-21
+postlaunchkit	PostLaunchKit	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	普通收录不要求回链，使用免登录送审接口。填写真实试用理由和分类，保存回执编号。	实投后复查	https://postlaunchkit.com/directory/submit/	https://postlaunchkit.com/directory/submit/	2026-12-21
+airightfit	AI Right Fit	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	以匹配使用场景为重点，选免费编辑审核，不承诺入选。	实投后复查	https://airightfit.com/submit/	https://airightfit.com/submit/	2026-12-21
+quicktoolz	QuickToolz	软件目录	免费排队	与软件目录受众相符的产品	官网、产品介绍、定价、分类和标志	只走普通人工审查，预计三个工作日。跳过需要挂徽章的即时上线。	实投后复查	https://www.quicktoolz.com/submit	https://www.quicktoolz.com/submit	2026-12-21
+agents	Agents.net	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	面向开发者，附可用入口、说明文档和一项可操作任务，不选认证升级。	实投后复查	https://agents.net/submit-your-agent	https://agents.net/submit-your-agent	2026-12-21
+quickmatch	QuickMatch	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	登录后填产品用途、用户群和定价，并在后台查看审核结果。	实投后复查	https://quickmatch.si/submit/	https://quickmatch.si/login/?next=%2Fsubmit%2F	2026-12-21
+saasolution	SaaSolution	在线软件	免费排队	有可用账号或体验入口的在线软件	官网、产品介绍、定价、分类和标志	免账号，限已上线且能解决真实问题的产品。不接占位页和纯推广页。	实投后复查	https://saasolution.io/submit/	https://saasolution.io/submit/	2026-12-21
+shortlistsaas	Shortlist SaaS	在线软件	免费排队	有可用账号或体验入口的在线软件	官网、产品介绍、定价、分类和标志	通过创始人入口申请，最多免费列出五个产品，站内智能助手用于搜索。	实投后复查	https://shortlistsaas.com/	https://shortlistsaas.com/	2026-12-21
+toolifai	Toolifai	中文工具	免费排队	与中文工具受众相符的产品	官网、中文介绍、图标、使用方法	填官网和中文简介，突出操作步骤。走编辑普通审核，不选推广。	实投后复查	https://www.toolifai.com/submit	https://www.toolifai.com/submit	2026-12-21
+navtools	NavTools AI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	制作可验证的功能介绍与分类，选免费工具收录。	实投后复查	https://navtools.ai/submit	https://navtools.ai/submit	2026-12-21
+aitoolbox	AI Toolbox	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	普通条目完成平台检查后发布。跳过可选链接互换及首页加速。	实投后复查	https://aitoolbox.fyi/en/submit-tool	https://aitoolbox.fyi/en/submit-tool	2026-12-21
+citedindex	CitedIndex	营销工具	免费排队	与营销工具受众相符的产品	官网、产品介绍、定价、分类和标志	优先适合衡量品牌或搜索曝光的软件，免费条目与认证展示分开。	实投后复查	https://citedindex.com/join	https://citedindex.com/join	2026-12-21
+codehype	CodeHype	开发工具	免费排队	与开发工具受众相符的产品	官网、上手说明、文档、定价	选普通队列，约14天。只有付费档可指定日期，不买加速。	实投后复查	https://www.codehype.ai/submit	https://www.codehype.ai/submit	2026-12-21
+firstlook	FirstLook Tools	软件目录	免费排队	与软件目录受众相符的产品	官网、产品介绍、定价、分类和标志	选免费档，每天数量有限，若配额已满跳过并记录。	实投后复查	https://firstlook.tools/submit	https://firstlook.tools/pricing	2026-12-21
+aidrips	AI Drips	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	只提交基础档，编辑审核。付费只改变处理顺序，不购买优先位。	实投后复查	https://www.aidrips.com/submit-tool	https://www.aidrips.com/pricing	2026-12-21
+another	Another.directory	工具目录	免费排队	与工具目录受众相符的产品	官网、产品介绍、定价、分类和标志	粘贴产品官网后复核自动提取的标题和图标，确认实际可用。	实投后复查	https://another.directory/submit	https://another.directory/submit	2026-12-21
+brofindai	Bro Find AI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	选择工具、智能体或接口服务类型，登录后核对自动提取的三个字段。保留默认受限链接，不用徽章升级。	免费档带 nofollow 限制，样本可能来自其他档位。	https://brofindai.com/submit	https://brofindai.com/submit	2026-12-22
+delv	Delv Tools	开发工具	免费排队	与开发工具受众相符的产品	官网、上手说明、文档、定价	仅面向开发者可试用的工具，说明如何接入并等待编辑审核。	实投后复查	https://delv.tools/submit	https://delv.tools/submit	2026-12-21
+topsaas	TopSaaS	在线软件	免费排队	有可用账号或体验入口的在线软件	官网、产品介绍、定价、分类和标志	提交后核对自动生成的功能、支持平台和定价，走免费档。	实投后复查	https://www.topsaas.space/submit	https://www.topsaas.space/submit	2026-12-21
+navxd	NavXD	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	使用英文提交入口，手动审核通常3至5个工作日。不做加速。	实投后复查	https://navxd.com/submit-ai-tool-en/	https://navxd.com/submit-ai-tool-en	2026-12-21
+aidude	AI Dude	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	说明产品面向的用户、免费额度与实际付费限制，不省略使用门槛。	实投后复查	https://aidude.info/submit-your-tool	https://aidude.info/submit-your-tool	2026-12-21
+appsmirror	AppsMirror	应用市场	免费排队	有公开安装或使用入口的应用	官网、下载或商店网址、截图、支持系统	仅限苹果或安卓应用，提供真实商店链接和演示素材，等待编辑评测。	实投后复查	https://www.appsmirror.com/submit-your-app-for-review	https://appsmirror.com/submit-your-app-for-review	2026-12-21
+toolnest	ToolNest	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	普通收录按提交顺序审核。补足官网和使用场景，不选快速通道。	实投后复查	https://toolnest.ai/submit-tool	https://toolnest.ai/submit-tool	2026-12-21
+neuronfeed	NeuronFeed	创业项目	免费排队	从事人工智能业务的创业公司	公司官网、项目邮箱、一句话介绍、公司简介	以与人工智能有关的真实初创项目为主，普通申请标注约48小时审核。	实投后复查	https://neuronfeed.com/submit	https://neuronfeed.com/submit	2026-12-21
+openinfo	OpenInfo	本地商家	免费排队	与本地商家受众相符的产品	官网、产品介绍、定价、分类和标志	只收符合挪威企业名录要求的公司。以真实企业资料核对所在地与官网。	实投后复查	https://openinfo.no/en/bedriftskatalog/registrer	https://openinfo.no/en/bedriftskatalog/registrer	2026-12-21
+appinsight	AppInsight	商业软件	免费排队	提供真实业务功能的软件供应商	官网、产品介绍、定价、分类和标志	面向软件供应商，提交标志和功能介绍，核对面向英国的使用条件。	实投后复查	https://www.appinsight.co.uk/sellers/free-listing	https://www.appinsight.co.uk/sellers/free-listing	2026-12-21
+agentstackd	AgentStackd	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	介绍可以执行的具体任务，按普通条目申请审核，拒绝额外推广。	实投后复查	https://agentstackd.com/submit/	https://agentstackd.com/submit/	2026-12-21
+verlumoai	VerlumoAI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	填写可公开核实的用法和价格，不购买额外曝光。	实投后复查	https://verlumoai.com/submit-tool/	https://verlumoai.com/submit-tool/	2026-12-21
+freesaaslist	Free SaaS List	在线软件	免费排队	有可用账号或体验入口的在线软件	官网、产品介绍、定价、分类和标志	人工审核，不挂徽章。核对定价和软件可用性，填写官网。	实投后复查	https://freesaaslist.com/en/submit	https://freesaaslist.com/	2026-12-21
+aitoolsfree	AI Tools Free Today	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	免费普通档不要求账号或支付。写明可免费使用的功能和限制。	实投后复查	https://aitoolsfree.today/submit	https://aitoolsfree.today/submit	2026-12-21
+opendirs	OpenDirs	工具目录	免费排队	与工具目录受众相符的产品	官网、产品介绍、定价、分类和标志	只走免费条目，平台标注24小时内审核，实际以公开产品页为准。	实投后复查	https://opendirs.com/en/submit	https://opendirs.com/en/submit/ad	2026-12-21
+aibirdview	AI Birdview	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	普通审核约30天，跳过当天上线和赞助选项。	实投后复查	https://aibirdview.com/submit	https://aibirdview.com/submit	2026-12-21
+thebotsherpa	The Bot Sherpa	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	免费进入审核队列，提供真实使用示例和可访问入口，不选优先审核。	实投后复查	https://thebotsherpa.com/submit/	https://thebotsherpa.com/submit/	2026-12-21
+azn8	AZN8	在线软件	免费排队	有可用账号或体验入口的在线软件	官网、产品介绍、定价、分类和标志	仅使用已验证的账号与授权密钥。核对产品名、域名和分类，免费档不要求回链，首次注册需邮箱验证。	实投后复查	https://azn8.com/submit	https://azn8.com/docs/agents	2026-12-21
+arcapush	Arcapush	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	软件、智能体和黑客松作品最多免费列出三项。不选付费专题文章和发布宣传。	实投后复查	https://arcapush.com/submit	https://arcapush.com/submit	2026-12-21
+tolodora	Tolodora	商业软件	免费排队	提供真实业务功能的软件供应商	官网、产品介绍、定价、分类和标志	适合有明确买家和使用场景的软件，按真实情况区分服务和软件，不刷评价。	实投后复查	https://tolodora.com/launch	https://tolodora.com/launch	2026-12-21
+whatareyoubuilding	What Are You Building	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	提交后检查自动提取的产品信息，先等审核。每周榜单以实际点击为准。	实投后复查	https://whatareyoubuilding.ai/submit	https://whatareyoubuilding.ai/submit	2026-12-21
+companyview	CompanyView	商业软件	免费排队	提供真实业务功能的软件供应商	官网、产品介绍、定价、分类和标志	仅限真实软件供应商，按实际功能和企业信息申请基础审核，不提供虚构评论。	实投后复查	https://companyview.io/vendors	https://companyview.io/vendors	2026-12-21
+superlaunch	SuperLaunch	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	使用已上线的智能工具，核实基础收录，不购买评论、加速或曝光。	实投后复查	https://superlaunch.io/	https://superlaunch.io/	2026-12-21
+ystartups	YStartUps	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	需账号登录。普通产品发布可在周榜展示，核对上线周与长期产品页。	实投后复查	https://ystartups.com/submit	https://ystartups.com/login?next=%2Fsubmit	2026-12-21
+thefreshbake	The Fresh Bake	创业项目	免费排队	已上线的创业团队	官网、团队、产品阶段、简介	简介不超过200字符。需确认邮箱，以确认当天为准，不挂可选徽章。	实投后复查	https://thefreshbake.com/submit	https://thefreshbake.com/submit	2026-12-21
+aitoolbunch	AI Tool Bunch	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	选择真实定价模式，附网址与说明，预计48小时编辑审核。	实投后复查	https://www.aitoolbunch.com/submit-tool/	https://www.aitoolbunch.com/submit-tool/	2026-12-21
+tryrocket	Rocket	应用市场	免费排队	有公开安装或使用入口的应用	官网、下载或商店网址、截图、支持系统	从产品页提取介绍后核对功能和定价，使用普通免费发布，核实管理账号。	实投后复查	https://tryrocket.ai/submit	https://tryrocket.ai/submit	2026-12-21
+shippin	Shippin	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	免费档限一个活跃产品，记录普通条目，不挂徽章，不选竞价位。	实投后复查	https://shippin.io/launch	https://shippin.io/pricing	2026-12-21
+get-seen	Get Seen	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	免登录。需要项目邮箱，填产品链接，获批后检查实际链接。不参与点击交换。	官方说明免费档提供普通直链，仍需实投验证	https://get-seen.live/submit	https://get-seen.live/submit	2026-12-22
+webfolio	Webfolio	工具目录	免费排队	与工具目录受众相符的产品	官网、产品介绍、定价、分类和标志	先查有无可认领条目，普通收录须审核，核实实际链接，避开加速。	实投后复查	https://www.webfolio.to/submit	https://www.webfolio.to/pricing	2026-12-21
+aiagentslisting	AI Agents Listing	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	需要真实有效账号，已授权时可连接站方提供的智能体工具进入同一免费审核队列。只收对目录运营者有用的产品。	实投后复查	https://aiagentslisting.com/submit	https://aiagentslisting.com/submit	2026-12-21
+launchmori	Launch Mori	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	创作者账号登录。新建邮箱账户需先确认邮箱。基础收录不要求回链，跳过升级。	实投后复查	https://launchmori.com/account/new	https://launchmori.com/account/new	2026-12-21
+unikt	UNIKT	地区产品	免费排队	符合地区限制的产品	官网、产品介绍、定价、分类和标志	仅限与法国有真实联系的创业产品。申请表和产品页用法语，先搜有无已收录条目。	实投后复查	https://unikt.fr/en/submit-startup	https://unikt.fr/en/submit-startup	2026-12-21
+macappslibrary	Mac Apps Library	应用市场	免费排队	有公开安装或使用入口的应用	官网、下载或商店网址、截图、支持系统	仅限苹果电脑应用。标题最多80字符，介绍最多400字符，核对兼容的最低系统版本。免费排队可能超过半年。	实投后复查	https://www.macappslibrary.com/submit	https://www.macappslibrary.com/submit	2026-12-21
+launchsignal	LaunchSignal	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	基础审核不收费。需联系邮箱，使用公开接口。排队期间详情可能返回404，保留回执，勿重投。	实投后复查	https://launchsignal.ai/submit	https://launchsignal.ai/submit	2026-12-21
+cockpitindex	Cockpit Index	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	仅适合飞行员和学员的航空智能工具，人工核对用途和资质。	实投后复查	https://cockpitindex.com/submit	https://cockpitindex.com/submit	2026-12-21
+getproductcharts	Product Charts	在线软件	免费排队	有可用账号或体验入口的在线软件	官网、产品介绍、定价、分类和标志	只列已上线互联网产品。跳过可选的营收接入，禁止提交经营密钥。	实投后复查	https://www.getproductcharts.com/submit	https://www.getproductcharts.com/submit	2026-12-21
+apis	APIs.directory	开发工具	免费排队	开发人员可实际接入和使用的服务或工具	官网、上手说明、文档、定价	限有可用接口和公开文档的服务，按标准队列审核约2至3周。	实投后复查	https://apis.directory/add	https://apis.directory/add	2026-12-21
+trillionagent	TrillionAgent	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	仅登记有实际任务和可运行入口的智能体。核对运行方式和官网展示位置。	实投后复查	https://trillionagent.com/register-agent/	https://trillionagent.com/register-agent	2026-12-21
+ditchly	Ditchly	软件对比	免费排队	已有可验证替代产品的软件	官网、真实竞品、功能和价格差异	需有可核实的公开功能页和定价，提供真实替代关系，不买加速。	实投后复查	https://ditchly.co/submit	https://ditchly.co/submit	2026-12-21
+founderstoolkit	Founders Toolkit	创业工具	免费排队	面向创业团队的工具或资源	官网、产品介绍、定价、分类和标志	面向创业者工具，走普通人工审核，不以付费方式换取推荐。	实投后复查	https://founderstoolkit.org/submit/	https://founderstoolkit.org/submit/	2026-12-21
+discoverai	DiscoverAI.Tools	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	申请独立评测，提供可公开核验的实际案例，不保证刊登或评分。	实投后复查	https://discoverai.tools/submit-a-tool	https://discoverai.tools/submit-a-tool	2026-12-21
+startuphub	StartupHub.ai	创业项目	免费排队	已上线的创业团队	官网、团队、产品阶段、简介	先搜同域公司，有条目就认领。核对公司、团队与融资事实，不补猜测数字。	实投后复查	https://www.startuphub.ai/submit	https://www.startuphub.ai/submit	2026-12-21
+youtools	YouTools	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	仅提交根域名，不带路径或参数。免费普通队列约5至6周，链接有限制。	实投后复查	https://youtools.ai/submit-tool	https://youtools.ai/submit-tool	2026-12-21
+openlaunch	OpenLaunch	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	普通档进入下个可用周榜，链接待遇与前三名有关，不换票或买推荐。	周榜前三名才保证普通直链	https://openlaunch.co/submit	https://openlaunch.co/pricing	2026-12-21
+largemi	LargeMI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	选择零元标准审核，上传真实工具截图，核实链接，不买加速。	实投后复查	https://www.largemi.com/en/submit-tool	https://www.largemi.com/pricing	2026-12-21
+launcholio	Launcholio	在线软件	免费排队	有可用账号或体验入口的在线软件	官网、产品介绍、定价、分类和标志	一个免费账号限一个活跃产品。需授权登录，跳过可选徽章和额外网站审计。	实投后复查	https://launcholio.com/submit	https://launcholio.com/agents	2026-12-21
+aimyflow	Aimyflow	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	提交真实功能及使用场景，跳过额外认证推广。	实投后复查	https://aimyflow.com/en/submit	https://aimyflow.com/en/submit	2026-12-21
+stackscape	StackScape	设计展示	免费排队	有原创设计的公开网站	官网、预览图、设计者、作品介绍	面向设计和创作工具，基础目录免费，区分精选展示。	实投后复查	https://stackscape.tools/submit	https://stackscape.tools/submit	2026-12-21
+justpickai	JustPickAi	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	按目标任务提交工具，编辑按适配度审核，不保证通过。	实投后复查	https://justpickai.com/submit-tool	https://justpickai.com/submit-tool	2026-12-21
+maarket	Maarket	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	面向真正投入使用的团队工具。按使用场景申请普通条目，不操纵排名。	实投后复查	https://maarket.ai/submit	https://maarket.ai	2026-12-21
+aidudecom	AIDude	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	仅收无需信用卡就能体验的免费方案或试用。需要账号登录。	实投后复查	https://aidude.com/submit-tool	https://aidude.com/get-listed	2026-12-21
+automationatlas	Automation Atlas	开发工具	免费排队	开发人员可实际接入和使用的服务或工具	官网、上手说明、文档、定价	限自动化工具，写清如何接入和实际用法，编辑免费审核。	实投后复查	https://automationatlas.io/submit/	https://automationatlas.io/submit/	2026-12-21
+bestaitool	Best AI Tool	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	普通申请预计7天审核，跳过可选推广。	实投后复查	https://www.bestaitool.co/submit	https://www.bestaitool.co/submit	2026-12-21
+nerdisa	Nerdisa	商业软件	免费排队	有真实业务功能的软件或服务商	官网、产品介绍、定价、分类和标志	提交软件与工作邮箱，核对后续邮箱确认，跳过付费推广。	实投后复查	https://nerdisa.com/submit	https://nerdisa.com/submit	2026-12-21
+techloghub	TechLogHub	开发工具	免费排队	开发人员可实际接入和使用的服务或工具	官网、上手说明、文档、定价	普通档免费，针对开发者写清工作流，跳过赞助位置。	实投后复查	https://techloghub.com/submit	https://techloghub.com/submit	2026-12-21
+citablehub	CitableHub	在线软件	免费排队	有可用账号或体验入口的在线软件	官网、产品介绍、定价、分类和标志	建立可引用产品档案。核对自动提取的产品事实，不买认证。	实投后复查	https://citablehub.com/submit	https://citablehub.com/submit	2026-12-21
+howaiworks	How AI Works	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	按编辑要求提供可验证的用法和公开资料，推荐与广告分开。	实投后复查	https://howaiworks.ai/submit-ai-tool/	https://howaiworks.ai/submit-ai-tool/	2026-12-21
+ux	UX Tools	设计展示	免费排队	有原创设计的公开网站	官网、预览图、设计者、作品介绍	面向交互与界面设计工具。短描述20至500字符，按提交顺序进入免费审核队列。	实投后复查	https://ux.tools/submit-tool/	https://ux.tools/submit-tool/	2026-12-21
+rankedvendors	RankedVendors	商业软件	免费排队	有真实业务功能的软件或服务商	官网、产品介绍、定价、分类和标志	适合真实服务商，选择基础企业条目，认证和编辑权益另计。	实投后复查	https://rankedvendors.com/submit	https://rankedvendors.com/submit	2026-12-21
+newname	NewName.ai	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	新公司免费排队，每天3个，通常约7至15天。跳过徽章加速。	实投后复查	https://newname.ai/submit	https://newname.ai/submit	2026-12-21
+aikendra	AI Kendra	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	优先开源工具，普通审核约48小时。核对开源与产品资格。	实投后复查	https://aikendra.com/submit	https://aikendra.com/submit	2026-12-21
+wioai	WIO AI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	人工审核实际可用性，交可直接使用的产品页面。	实投后复查	https://wioai.com/submit-tool	https://wioai.com/submit-tool	2026-12-21
+braginpublic	Brag in Public	创业项目	免费排队	已上线的创业团队	官网、团队、产品阶段、简介	适合已有可公开营收数据的项目。仅填已授权真实数字，不连接支付服务。	实投后复查	https://braginpublic.com/products/new	https://braginpublic.com/products/new	2026-12-21
+zeroraised	ZeroRaised	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	无需账号，仅限符合其自筹资金规则的产品。核实自动提取资料，跳过升级。	实投后复查	https://zeroraised.com/submit	https://zeroraised.com/submit	2026-12-21
+ainavdir	AINavDir	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	标准排队免费，徽章是可选项，不为升级改站。	免费档带 nofollow 限制，样本可能来自其他档位。	https://www.ainavdir.com/submit	https://www.ainavdir.com/submit	2026-12-22
+launchduels	Launch Duels	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	创业项目分组展示，核对赛制及报名账号。只做真实申报，不操控投票。	实投后复查	https://launchduels.com/submit	https://launchduels.com/submit	2026-12-21
+mainstream	Mainstream.dev	开发工具	免费排队	开发人员可实际接入和使用的服务或工具	官网、上手说明、文档、定价	仅面向能帮助目录经营者的实用工具，填写开发用途和可访问官网。	实投后复查	https://mainstream.dev/submit	https://mainstream.dev/submit	2026-12-21
+heyclau	HeyClaude	开发工具	免费排队	开发人员可实际接入和使用的服务或工具	官网、上手说明、文档、定价	仅适用于 Claude 生态内能实际使用的项目，准备集成与使用证据，免费审核。	实投后复查	https://heyclau.de/submit	https://heyclau.de/submit	2026-12-21
+aiagentsdirectory	AI Agents Directory	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	只收有实际用途的智能体，选免费编辑审核，说明任务、运行方式和输出示例。	实投后复查	https://aiagentsdirectory.com/submit-agent	https://aiagentsdirectory.com/submit-agent	2026-12-21
+anavem	Anavem	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	提交工具官网和真实工作流程供编辑评估，不能付费购买收录。	实投后复查	https://www.anavem.com/submit-a-tool	https://www.anavem.com/submit-a-tool	2026-12-21
+heresmyai	Here's My AI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	面向创意工作和开发场景，按实际应用写简介，使用已有授权账号。	实投后复查	https://heresmyai.com/tools/submit	https://heresmyai.com/tools/submit	2026-12-21
+kingy	Kingy AI	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	仅投有实质变化的人工智能新品或版本，附一手资料。编辑独立决定是否报道。	实投后复查	https://kingy.ai/ai-launches/submit/	https://kingy.ai/ai-launches/submit/	2026-12-21
+aisuggests	AI Suggests	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	标语不超80字符，附产品和联系信息，普通队列每周评审。	实投后复查	https://aisuggests.ai/submit	https://aisuggests.ai/submit	2026-12-21
+aitoolsmentor	AI Tools Mentor	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	提供可核对的官方功能页面和定价，编辑审核后再查是否收录。	实投后复查	https://www.aitoolsmentor.com/submit	https://www.aitoolsmentor.com/submit	2026-12-21
+stackfyi	StackFYI	开源软件	免费排队	有公开源代码与许可的项目	官网、源码地址、安装文档、开源许可	免费档必须同时免费且开源，提供公开仓库和开源许可证。商业赞助不投。	实投后复查	https://www.stackfyi.com/submit	https://www.stackfyi.com/submit	2026-12-21
+indiedex	IndieDex	创业项目	免费排队	已上线的创业团队	官网、团队、产品阶段、简介	提供产品定位和真实定价。使用获准的创始人账号，等待编辑审核。	实投后复查	https://indiedex.xyz/submit	https://indiedex.xyz/submit	2026-12-21
+vonalab	VonaLab	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	提交功能、定价、数据保护说明和可核实的官方来源。	实投后复查	https://vonalab.com/en/ai-tools/submit	https://vonalab.com/en/ai-tools/submit	2026-12-21
+launchllama	Launch Llama	新品发布	免费排队	有可体验新产品或重要版本的团队	官网、一句话定位、产品演示、上线时间	单站普通免费档。官方流程需要登录授权和本人确认草稿，纯自动跳过，不购买批量服务。	实投后复查	https://tools.launchllama.co/submit-with-ai	https://tools.launchllama.co/launch	2026-12-21
+agentlocker	AgentLocker	智能体	免费排队	能实际执行任务的智能体	官网、任务示例、文档、运行方式	使用获准的已有账号。免费基础条目，说明实际任务、集成方式和适用对象。	实投后复查	https://agentlocker.ai/submit-your-tool	https://agentlocker.ai/submit-your-tool	2026-12-21
+content-and-marketing	Content and Marketing	创业工具	免费排队	面向创业团队的工具或资源	官网、产品介绍、定价、分类和标志	限内容与营销从业者工具。提供公开功能页并等待独立编辑复核。	实投后复查	https://www.content-and-marketing.com/submit-a-tool/	https://www.content-and-marketing.com/submit-a-tool/	2026-12-21
+siiimple	Siiimple	设计展示	免费排队	有原创设计的公开网站	官网、预览图、设计者、作品介绍	限极简设计网站。用实际上线的原创页面和截图，按审美筛选，跳过推广。	实投后复查	https://siiimple.com/submit/	https://siiimple.com/submit/	2026-12-21
+launchagentic	LaunchAgentic	开发工具	免费排队	开发人员可实际接入和使用的服务或工具	官网、上手说明、文档、定价	使用授权账号，免费名额按滚动30天计算。名额满、需要未完成的互动或收费时跳过。	实投后复查	https://launchagentic.space/for-humans	https://launchagentic.space/pricing	2026-12-21
+uraitools	UR AI Tools	人工智能	免费排队	能演示具体任务的人工智能工具	官网、功能演示、用户场景、定价	官方标明免费档链接有限制。填工作邮箱和真实介绍，跳过付费展示。	免费档 nofollow	https://uraitools.com/submit	https://uraitools.com/submit	2026-12-21
+aiagentsinfo	AI Agents Info	人工智能	免费发布	能演示具体任务的人工智能工具	官网、定位、详细介绍、分类、定价、联系邮箱	免账号，表单有人机验证，纯自动跳过。需授权联系邮箱与准确性声明，先查重再填分类、定价。合格记录保存即公开。	实投后复查	https://www.aiagentsinfo.com/submit	https://www.aiagentsinfo.com/submit	2026-12-21

@@ -1,0 +1,21 @@
+code	name	kind	access	rule	source
+builtindie	built.indie	独立产品日榜	免登录直投	独立产品只需公开网址，平台自动读取页面和截图。提交前检查首页可读性，认领和改站另计。	https://built.indie.pit.world/help
+techtools	TechTools Launchpad	工具榜	免登录直投	工具和软件可直投。先查同一网址，再检查详情、总名次和票数。周榜只统计最近七天上架的工具。	https://techtools.cz/tools/launchpad/
+agentlaunch	agentlaunch	智能体日榜	免登录直投	只投能由程序直接调用、有公开接口和使用说明的智能体。普通网站不投，按实际回执查详情和票数。	https://agents-launch.lovable.app/api
+curlship	CurlShip	软件发布目录	免登录直投	仅在用户授权目录投递时使用。每个主域限一条。仅发官网与当前产品授权的联系邮箱，普通免费链接有不跟随标记。跳过付费和回链。没有名次。	https://curlship.com/agents.md
+postlaunchkit	PostLaunchKit	软件目录	免登录送审	无需邮箱，需填写分类和真实体验理由。每条由编辑审核。保留提交编号，获准后按产品页核实。	https://postlaunchkit.com/for-agents/
+launchsignal	LaunchSignal	新品目录	免登录送审	需当前项目联系邮箱与有效分类。只提交基本免费档，审核期间详情不可见，按编号复查，不付费加速。	https://launchsignal.ai/docs/api
+neuronfeed	NeuronFeed	人工智能创业名录	免登录送审	仅限人工智能创业公司。需要项目邮箱。按公司网址查重，约48小时人工审核，公开后另核外链。	https://neuronfeed.com/agents/submit
+uneed	Uneed	新品日榜	已有授权可排期	需已确认的产品名和网址、有效登录授权及空闲免费名额。缺验证码就跳过。排期不保证长期保留。	https://www.uneed.best/launch.txt
+producthunt	Product Hunt	新品日榜	本人确认	个人账号授权后 AI 可填草稿、上传图片和预览。官方要求展示当次变更并等本人确认，纯自动跳过提交。	https://www.producthunt.com/mcp/install
+finderlaunch	FinderLaunch	产品周榜	本人确认	可用接口排期。官方指南要求事先展示内容、档位和日期并确认。选免费档至少等 30 天。	https://finderlaunch.com/skills/finderlaunch/SKILL.md
+startupbase	StartupBase	新品日榜	仅能送审	私人连接能准备资料、截图并送审。公开连接只读，排期和上线要看平台回执。	https://startupbase.io/blog/startupbase-3
+peerlist	Peerlist Launchpad	作品周榜	需核实账号	每周一开放。先核对成员验证和发布资格，本次未确认可无人值守发榜。	https://help.peerlist.io/individual/launchpad/introduction
+hunt0	HUNT0	产品周榜	需核实账号	已有普通免费排队入口。需登录核对当周规则，未证实有免人工的发布接口。	https://hunt0.com/pricing
+justhunt	JustHunt	新品榜	需核实账号	核对真实截图、标志与日期。未核实可自动排期，暂不直投。	https://justhunt.co/launch-guide
+noonlaunch	Noonlaunch	产品周榜	本人确认	AI 可创建待认领的提交，创作者须登录认领。认领前不计上线。	https://noonlaunch.com/launch-with-ai
+launchpigeon	LaunchPigeon	产品周榜	本人确认	官方发布工具需要创作者邮箱，随后要点击确认链接。普通排队免挂标。	https://launchpigeon.com/mcp
+devhunt	DevHunt	开发工具周榜	排除	免费建立详情页，选周打榜须付费。建档不算参加周榜。	https://devhunt.org/faq
+launchdog	Launchdog	产品周榜	排除	免费排期要求在自有网站挂徽章，默认不改站、不交换链接。	https://launchdog.dev/pricing
+launchviamcp	Launch via MCP	产品周榜	排除	要求确认，还涉及评价其他产品和投票，不进自动队列。	https://launchviamcp.com/about
+show-hn	Show HN	技术社区榜	排除	由作者亲自撰写并展示可体验作品，跳过 AI 代写、代发和投票。	https://news.ycombinator.com/newsguidelines.html

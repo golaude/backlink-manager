@@ -1,0 +1,120 @@
+--- a/backlink-manager/scripts/channel_http.py
++++ b/backlink-manager/scripts/channel_http.py
+@@ -2,6 +2,7 @@
+ 
+ from __future__ import annotations
+ import contextvars
++import re
+ import fcntl
+ import json
+ import logging
+@@ -21,9 +22,9 @@
+     "ok": ("000000", "成功", 200),
+     "missing": ("010404", "未找到资源", 404),
+     "input": ("010001", "请检查查询或更新条件", 200),
+-    "local": ("010002", "服务只允许本机同源操作", 200),
++    "local": ("010002", "仅允许从本站操作", 200),
+     "large": ("010003", "请求过大，请拆分后提交", 200),
+-    "unknown": ("999999", "服务暂时不可用，请查看本机日志", 200),
++    "unknown": ("999999", "服务暂时不可用，请查看服务日志", 500),
+ }
+ ASSETS = {
+     "/": ("directory.html", "text/html"),
+@@ -196,7 +197,7 @@
+         start = time.monotonic()
+         path, params, body = read_params(self)
+         log.info(
+-            "user_id=local method=%s path=%s params=%s body=%s",
++            "user_id=admin method=%s path=%s params=%s body=%s",
+             self.command,
+             path.split("/")[1:3],
+             safe_log(params),
+@@ -211,7 +212,7 @@
+         with (ROOT / ".lock").open("a") as lock:
+             fcntl.flock(lock, fcntl.LOCK_SH if self.command == "GET" else fcntl.LOCK_EX)
+             result = dispatch(self.command, path, params, body)
+-        log.info("user_id=local elapsed_ms=%s", int((time.monotonic() - start) * 1000))
++        log.info("user_id=admin elapsed_ms=%s", int((time.monotonic() - start) * 1000))
+         self.reply("ok", result)
+ 
+     def reply(self, key, data=None, message=None):
+@@ -226,7 +227,7 @@
+             ensure_ascii=False,
+         ).encode()
+         log.info(
+-            "user_id=local response=%s data=%s bytes=%d",
++            "user_id=admin response=%s data=%s bytes=%d",
+             code,
+             safe_log(data),
+             len(content),
+@@ -234,21 +235,22 @@
+         self.respond(content, "application/json", status)
+ 
+     def process(self):
+-        token = request_id.set(
+-            "".join(
++        incoming_id = self.headers.get("X-Request-ID", "")
++        if not re.fullmatch(r"[A-Za-z0-9_.:-]{1,96}", incoming_id):
++            incoming_id = "".join(
+                 secrets.choice(string.ascii_letters + string.digits) for _ in range(16)
+             )
+-        )
++        token = request_id.set(incoming_id)
+         self.connection.settimeout(20)
+         try:
+             self.handle_api()
+         except (BrokenPipeError, ConnectionResetError):
+             log.info("client=disconnected")
+         except ServiceError as exc:
+-            log.exception("user_id=local error_type=%s", type(exc).__name__)
++            log.exception("user_id=admin error_type=%s", type(exc).__name__)
+             self.reply(exc.key)
+         except (ValueError, TypeError, KeyError, AttributeError) as exc:
+-            log.exception("user_id=local error_type=%s", type(exc).__name__)
++            log.exception("user_id=admin error_type=%s", type(exc).__name__)
+             missing = str(exc).startswith("未找到")
+             message = (
+                 str(exc)
+@@ -258,7 +260,7 @@
+             )
+             self.reply("missing" if missing else "input", message=message)
+         except Exception as exc:
+-            log.exception("user_id=local error_type=%s", type(exc).__name__)
++            log.exception("user_id=admin error_type=%s", type(exc).__name__)
+             self.reply("unknown")
+         finally:
+             request_id.reset(token)
+--- a/backlink-manager/assets/directory.html
++++ b/backlink-manager/assets/directory.html
+@@ -6,9 +6,9 @@
+ <body>
+ <aside><div class="brand"><svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"><path d="M12 19 6 25M10 12l6-6a7 7 0 0 1 10 10l-6 6M22 20l-6 6A7 7 0 0 1 6 16l6-6M12 20l8-8"/></svg>外链工作台</div>
+ <div class="side-label">渠道视图</div><nav id="views"></nav>
+-<div class="foot"><span class="dot"></span> 本机数据库 <button type="button" id="refresh">刷新</button></div></aside>
++<div class="foot"><span class="dot"></span> 服务器数据库 <button type="button" id="refresh">刷新</button></div></aside>
+ <main>
+-<header><div><h1>外链渠道库</h1><p id="summary">正在读取本地记录…</p></div>
++<header><div><h1>外链渠道库</h1><p id="summary">正在读取服务器记录…</p></div>
+ <div class="actions"><button id="export">导出筛选结果</button><button class="primary" id="add">＋ 发现新站</button></div></header>
+ <section class="filters">
+ <div class="line"><label class="search"><svg height="16" width="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><input type="search" id="q" placeholder="搜索名称、域名、标签或投稿经验" aria-label="搜索渠道"></label>
+--- a/backlink-manager/assets/directory.js
++++ b/backlink-manager/assets/directory.js
+@@ -30,7 +30,7 @@
+   if(payload.code!=='000000')throw new Error(payload.message);
+   return payload.data;
+ }
+-window.addEventListener('unhandledrejection',e=>message(e.reason.message||'无法连接本地服务'));
++window.addEventListener('unhandledrejection',e=>message(e.reason.message||'无法连接外链服务'));
+ let config, preset='all',offset=0,revision=0,active,results;
+ const limit=20;
+ const searchFields=['kind','quality','price','reciprocal','verification','login','automation','form','link_policy','stage','review','email'];
+@@ -182,7 +182,7 @@
+   const form=make('form'),grid=make('div','','grid'),buttons=make('div','','buttons');
+   const keys=view==='add'?['url','name','kind','origin','tags','notes']:view==='edit'?editKeys:['project','status','note','page','target_url','rel','due','scheduled'];
+   const needs=view==='edit'?['name','kind','url']:view==='add'?['url','origin']:['project','status','note'];
+-  form.append(make('p',view==='edit'?'每次保存写入核验日期与修改历史。来源填官方规则页。未知条件请保留未知。':view==='add'?'重合域名会并入已有记录，不会覆盖已核验的规则。':'只写本地记录。标记已查到外链时，填写实际公开页和指向网址。','memo'));
++  form.append(make('p',view==='edit'?'每次保存写入核验日期与修改历史。来源填官方规则页。未知条件请保留未知。':view==='add'?'重合域名会并入已有记录，不会覆盖已核验的规则。':'仅更新服务器记录。标记已查到外链时，填写实际公开页和指向网址。','memo'));
+   for(const key of keys)grid.append(field(key,key==='project'?$('project').value:view==='edit'?r[key]:'',needs.includes(key)));
+   form.append(grid);
+   if(view==='outcome'){

@@ -1,0 +1,1779 @@
+{
+  "launchingnext": {
+    "page": "https://www.launchingnext.com/s/whyspan/201762/",
+    "target": "whyspan.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "startupbuffer": {
+    "page": "https://startupbuffer.com/startup/testee-2",
+    "target": "testee.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "hunt0": {
+    "page": "https://hunt0.com/products/dmthefounder",
+    "target": "dmthefounder.com",
+    "observed": "nofollow ugc 直链",
+    "date": "2026-12-21"
+  },
+  "uneed": {
+    "page": "https://www.uneed.best/tool/launchfast",
+    "target": "launchfa.st",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "tooltrove": {
+    "page": "https://tooltrove.net/marsdataai",
+    "target": "marsdata.ai",
+    "observed": "nofollow ugc 直链",
+    "date": "2026-12-21"
+  },
+  "aifindy": {
+    "page": "https://aifindy.com/directorio-en-lista/2shortai",
+    "target": "2short.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "ailib": {
+    "page": "https://ailib.ru/ai/windsurf-ai/",
+    "target": "windsurf.com",
+    "observed": "nofollow 直链",
+    "date": "2026-12-21"
+  },
+  "aitoolsup": {
+    "page": "https://aitoolsup.com/wonderslide/",
+    "target": "wonderslide.com",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "poweredbyai": {
+    "page": "https://poweredbyai.app/project/akool-dabc3bfe",
+    "target": "akool.com",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "nextool": {
+    "page": "https://nextool.ai/tools/onehuman/",
+    "target": "onehuman.ai",
+    "observed": "nofollow 直链",
+    "date": "2026-12-21"
+  },
+  "toolscout": {
+    "page": "https://toolscout.ai/tool/getsolved",
+    "target": "getsolved.ai",
+    "observed": "sponsored 直链",
+    "date": "2026-12-21"
+  },
+  "apprater": {
+    "page": "https://apprater.net/a/image-describer",
+    "target": "image-describer.app",
+    "observed": "跳转",
+    "date": "2026-12-21"
+  },
+  "tenwords": {
+    "page": "https://app.10words.io/archives/3288/2026-04-14/today-s-startups-in-10-words",
+    "target": "howdoiuseai.com",
+    "observed": "跳转",
+    "date": "2026-12-21"
+  },
+  "pitchwall": {
+    "page": "https://pitchwall.co/product/txtto-browser-based-text-and-data-converter",
+    "target": "txtto.app",
+    "observed": "nofollow 跳转",
+    "date": "2026-12-21"
+  },
+  "startupcollections": {
+    "page": "https://startupcollections.com/resource/kwfinder/",
+    "target": "mangools.com",
+    "observed": "nofollow 跳转",
+    "date": "2026-12-21"
+  },
+  "startupranking": {
+    "page": "https://www.startupranking.com/startup/cutt-ly",
+    "target": "cutt.ly",
+    "observed": "官网链接，属性未确认",
+    "date": "2026-12-21"
+  },
+  "startupbase": {
+    "page": "https://startupbase.io/products/opensim",
+    "target": "getopensim.com",
+    "observed": "nofollow 直链",
+    "date": "2026-12-21"
+  },
+  "unloc": {
+    "page": "https://unloc.tools/categories/ai-assistants",
+    "target": "grok.com",
+    "observed": "跳转",
+    "date": "2026-12-21"
+  },
+  "websitehunt": {
+    "page": "https://www.websitehunt.co/websites/filepizza",
+    "target": "file.pizza",
+    "observed": "跳转",
+    "date": "2026-12-21"
+  },
+  "whatlaunched": {
+    "page": "https://whatlaunched.today/launch/prisma-reviews",
+    "target": "prismareviews.com",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "bizmenia": {
+    "page": "https://bizmenia.com/b/taximail",
+    "target": "taximail.com",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "jayde": {
+    "page": "https://www.jayde.com/computers-and-software.html",
+    "target": "lenovo.com",
+    "observed": "nofollow 直链",
+    "date": "2026-12-21"
+  },
+  "aigc-cn": {
+    "page": "https://www.aigc.cn/favorites/new-ai-tools",
+    "target": "zmtgo.cn",
+    "observed": "nofollow 直链",
+    "date": "2026-12-21"
+  },
+  "aigclist": {
+    "page": "https://aigclist.com/item/subtitlesdog-ai-translator",
+    "target": "subtitlesdog.com",
+    "observed": "nofollow 跳转",
+    "date": "2026-12-21"
+  },
+  "ababtools": {
+    "page": "https://ababtools.com/?plugin=emtools",
+    "target": "puzzleblocktorture.cc",
+    "observed": "nofollow 直链",
+    "date": "2026-12-21"
+  },
+  "devhunt": {
+    "page": "https://devhunt.org/tool/tide",
+    "target": "tide.org",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "communitynet-nz": {
+    "page": "https://community.net.nz/resources/digital-stuff-we-love/namedrop",
+    "target": "namedrop.io",
+    "observed": "nofollow 直链",
+    "date": "2026-12-21"
+  },
+  "hellogithub": {
+    "page": "https://hellogithub.com/repository/designfuchen/word-atlas",
+    "target": "github.com",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "indie-weekly": {
+    "page": "https://github.com/ljinkai/weekly/blob/main/2026/issue-170.md",
+    "target": "productsfarm.com",
+    "observed": "nofollow 直链",
+    "date": "2026-12-21"
+  },
+  "hiveindex": {
+    "page": "https://thehiveindex.com/communities/indie-masterminds/",
+    "target": "indiemasterminds.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "origin": "GitHub"
+  },
+  "buildvoyage": {
+    "page": "https://buildvoyage.com/products/foxylab",
+    "target": "foxylab.ai",
+    "observed": "ugc nofollow 直链",
+    "date": "2026-12-21",
+    "origin": "GitHub"
+  },
+  "unita": {
+    "page": "https://unita.co/communities/indie-worldwide/",
+    "target": "indieworldwide.co",
+    "observed": "nofollow 直链",
+    "date": "2026-12-21",
+    "origin": "GitHub"
+  },
+  "saasplace": {
+    "page": "https://saasplace.io/product/query-domains/",
+    "target": "query.domains",
+    "observed": "nofollow 直链",
+    "date": "2026-12-21",
+    "origin": "GitHub"
+  },
+  "lifto": {
+    "page": "https://liftoapp.com/product/offerlash",
+    "target": "offerlash.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "origin": "GitHub"
+  },
+  "sustainabilitysoftwares": {
+    "page": "https://www.sustainabilitysoftwares.com/tools/materiality-master",
+    "target": "materialitymaster.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "origin": "GitHub"
+  },
+  "builtindie": {
+    "page": "https://built.indie.pit.world/p/tta1",
+    "target": "tta1.com",
+    "observed": "nofollow、ugc 直链",
+    "date": "2026-12-21"
+  },
+  "techtools": {
+    "page": "https://techtools.cz/launchpad-api/listing/8106-the-engine",
+    "target": "theengine.dev",
+    "observed": "nofollow、ugc 直链",
+    "date": "2026-12-21"
+  },
+  "agentlaunch": {
+    "page": "https://agents-launch.lovable.app/agents/ananta-wiki-2",
+    "target": "anantawiki.wiki",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "finderlaunch": {
+    "page": "https://finderlaunch.com/products/liddescan",
+    "target": "scan.lidde.xyz",
+    "observed": "普通直链",
+    "date": "2026-12-21"
+  },
+  "launchboosts": {
+    "page": "https://launchboosts.com/project/quietclass-classroom-noise-meter",
+    "target": "classroomnoisemeter.net",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "curlship": {
+    "page": "https://curlship.com/l/3549",
+    "target": "azn8.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "官方接口 · 需联系邮箱",
+    "origin": "扩充核验",
+    "tier": "free"
+  },
+  "businesstoolvault": {
+    "page": "https://www.businesstoolvault.com/tool/label-god/",
+    "target": "labelgod.app",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "madewithbolt": {
+    "page": "https://madewithbolt.com/projects/love-letter",
+    "target": "bright-fairy-d9ba10.netlify.app",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "nocodelist": {
+    "page": "https://nocodelist.co/resources",
+    "target": "nocode.tech",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "tinylaunchpad": {
+    "page": "https://tinylaunchpad.com/projects/voicemail-saver-text-backup",
+    "target": "voicemailsaver.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "findthatsoftware": {
+    "page": "https://findthatsoftware.com/tools/figma",
+    "target": "figma.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "founderkit": {
+    "page": "https://founderkit.com/docusign",
+    "target": "docusign.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "toplistly": {
+    "page": "https://toplistly.com/products/privateinternetaccess-com",
+    "target": "privateinternetaccess.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "aidirectory": {
+    "page": "https://aidirectory.com/perplexity",
+    "target": "perplexity.ai",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "applauncher": {
+    "page": "https://applauncher.dev/apps/mywil-meet-you-when-i-land/",
+    "target": "meetyouwheniland.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "页面说明免账号",
+    "origin": "扩充核验"
+  },
+  "discoverthetools": {
+    "page": "https://discoverthetools.com/ai-tools/notion-ai",
+    "target": "notion.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "fewertools": {
+    "page": "https://fewertools.com/tools/beehiiv/",
+    "target": "beehiiv.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "fosshub": {
+    "page": "https://www.fosshub.com/Classic-Shell.html",
+    "target": "classicshell.net",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "foundersengineroom": {
+    "page": "https://foundersengineroom.com/directory/coolie-ai",
+    "target": "trycoolie.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "launchfree": {
+    "page": "https://launchfree.io/listings/dcs4.html",
+    "target": "dcs4.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "launchyard": {
+    "page": "https://toolvault.launchyard.app/tools/chatgpt",
+    "target": "chat.openai.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "meetnewai": {
+    "page": "https://meetnewai.com/products/cursor",
+    "target": "cursor.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "nextweekai": {
+    "page": "https://nextweekai.com/tools/chatgpt/",
+    "target": "chatgpt.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "novatools": {
+    "page": "https://www.novatools.cn/tools/happyoyster",
+    "target": "happyoyster.cn",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "phyco": {
+    "page": "https://phyco.org/review/my-look-story",
+    "target": "mylookstory.com",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "pushmyproject": {
+    "page": "https://pushmyproject.com/projects/finde-deinen-mitgruender-bei-cofound-to",
+    "target": "cofound.to",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "saasuji": {
+    "page": "https://www.saasuji.com/product/azn8",
+    "target": "azn8.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "seodatapulse": {
+    "page": "https://seodatapulse.com/tool/tsport-6023/",
+    "target": "tsport.io",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "thenextai": {
+    "page": "https://www.thenextai.com/ai-tools/claude/",
+    "target": "claude.ai",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "scoutforge": {
+    "page": "https://scoutforge.net/apps/receipt-bot",
+    "target": "receipt-bot.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "thehackstack": {
+    "page": "https://thehackstack.com/s/fingers/",
+    "target": "fingers.run",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "peerpush": {
+    "page": "https://peerpush.com/p/dcs4",
+    "target": "dcs4.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "bai": {
+    "page": "https://bai.tools/tools/adapterspot-power-supply-identifier",
+    "target": "adapterspot.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "fastlaunch": {
+    "page": "https://fastlaunch.io/projects/peptides-vietnam",
+    "target": "peptidesvietnam.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "huntscreens": {
+    "page": "https://huntscreens.com/products/obj-to-stl-converter",
+    "target": "objtostl.io",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "addaidirectory": {
+    "page": "https://www.addaidirectory.com/agents/revenue-scout",
+    "target": "revenuescout.ai",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "ainave": {
+    "page": "https://ainave.com/products/azn8",
+    "target": "azn8.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "getlatka": {
+    "page": "https://getlatka.com/companies/notion",
+    "target": "notion.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "aidirectori": {
+    "page": "https://www.aidirectori.es/ai-tools/tour-de-castles",
+    "target": "tourdecastles.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "seewhatnewai": {
+    "page": "https://www.seewhatnewai.com/china-parcels-universal-package-tracking",
+    "target": "chinaparcels.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "aicoming": {
+    "page": "https://aicoming.net/tool/tta1-com",
+    "target": "tta1.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "best-ai": {
+    "page": "https://best-ai.org/tool/chatgpt",
+    "target": "chatgpt.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "directree": {
+    "page": "https://www.directree.io/tool/azn8",
+    "target": "azn8.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "endors": {
+    "page": "https://endors.me/product/azn8",
+    "target": "azn8.com",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "launchwren": {
+    "page": "https://launchwren.com/p/tunolo",
+    "target": "tunolo.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "toolsaiapp": {
+    "page": "https://toolsaiapp.com/tool/quizsolver-ai-your-ai-homework-solver/",
+    "target": "quizsolverai.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "wayfindio": {
+    "page": "https://wayfindio.com/product/little-cups-of-claude",
+    "target": "littlecupsofclaude.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "webapps": {
+    "page": "https://webapps.directory/directory/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "yourfirst": {
+    "page": "https://yourfirst.app/projects/consistent-character-ai",
+    "target": "consistent-character-ai.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "aisotools": {
+    "page": "https://aisotools.com/tool/azn8",
+    "target": "azn8.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "allinai": {
+    "page": "https://allinai.tools/tools/cursor",
+    "target": "cursor.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "noonlaunch": {
+    "page": "https://noonlaunch.com/product/speedy-games",
+    "target": "speedygames.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "pwa": {
+    "page": "https://pwa.directory/directory/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "agentsindex": {
+    "page": "https://agentsindex.ai/zeiko",
+    "target": "zeiko.io",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "aitoolsrecap": {
+    "page": "https://aitoolsrecap.com/Reviews/claude-ai-review",
+    "target": "claude.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "bestaiagents": {
+    "page": "https://bestaiagents.org/agents/listingbott/",
+    "target": "listingbott.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "capylaunch": {
+    "page": "https://capylaunch.com/tools/5letterwords",
+    "target": "5letterwords.se",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "kidcreatortools": {
+    "page": "https://kidcreatortools.com/tools/noiz-ai",
+    "target": "noiz.ai",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "landing": {
+    "page": "https://www.landing.gallery/websites/dropgenie-digital-microfluidics-for-functional-genomics",
+    "target": "dropgenie.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "oribisoft": {
+    "page": "https://www.oribisoft.com/products/tta1-8319cf95",
+    "target": "tta1.com",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "product-tower": {
+    "page": "https://www.product-tower.com/en/product/feelbits",
+    "target": "feelbits.app",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "maomu": {
+    "page": "https://maomu.com/p/beepop-net",
+    "target": "beepop.net",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "orpetron": {
+    "page": "https://orpetron.com/sites/rove/",
+    "target": "rovebeyond.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "shipgrowth": {
+    "page": "https://shipgrowth.dev/item/memefx-ai-810db8",
+    "target": "memefxai.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "hostsearch": {
+    "page": "https://www.hostsearch.com/review/exmasters-review.asp",
+    "target": "webhosting.uk.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "rushtechhub": {
+    "page": "https://rushtechhub.com/ai-tool/klap/",
+    "target": "docs.klap.app",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "页面说明免账号",
+    "origin": "扩充核验"
+  },
+  "allaiwebsite": {
+    "page": "https://allaiwebsite.com/tool/claude-ai/",
+    "target": "claude.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "startupstash": {
+    "page": "https://startupstash.com/ai-tools/writing/",
+    "target": "wisprflow.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "projecthunt": {
+    "page": "https://projecthunt.me/product/cursor/",
+    "target": "cursor.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "spiff": {
+    "page": "https://spiff.store/tools/mp4wav/",
+    "target": "mp4wav.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "agentsquare": {
+    "page": "https://agentsquare.io/agent/azn8",
+    "target": "azn8.com",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "aitoolseekers": {
+    "page": "https://aitoolseekers.com/tools/azn8",
+    "target": "azn8.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "alphashot": {
+    "page": "https://alphashot.com/products/azn8",
+    "target": "azn8.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "builthere": {
+    "page": "https://builthere.eu/product/azn8",
+    "target": "azn8.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "canopystack": {
+    "page": "https://canopystack.dev/launches/0h512j2l1p",
+    "target": "block-puzzle-torture.me",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "founderbattle": {
+    "page": "https://founderbattle.com/product/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "shipdesk": {
+    "page": "https://shipdesk.dev/p/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "worthtotry": {
+    "page": "https://worthtotry.com/tools/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "aitechhub": {
+    "page": "https://aitechhub.org/tools/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "indieneed": {
+    "page": "https://www.indieneed.com/products/tta1",
+    "target": "tta1.com",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "aistudymaster": {
+    "page": "https://aistudymaster.com/community-educational-resources/",
+    "target": "zipzax.com",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "dirvibe": {
+    "page": "https://www.dirvibe.com/product/tta1",
+    "target": "tta1.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "woodander": {
+    "page": "https://woodander.com/products/azn8",
+    "target": "azn8.com",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "agentscouthq": {
+    "page": "https://agentscouthq.com/tools/tta1.html",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "zoipi": {
+    "page": "https://zoipi.com/tool/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "vouchdex": {
+    "page": "https://vouchdex.com/tools/tta1/",
+    "target": "tta1.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "dotstore": {
+    "page": "https://www.dotstore.io/apps/tta1",
+    "target": "tta1.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "digitaldany": {
+    "page": "https://digitaldany.com/saas/azn8/",
+    "target": "azn8.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "makeroo": {
+    "page": "https://makeroo.app/p/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "orblaunch": {
+    "page": "https://orblaunch.com/startup/e4eaa350-716d-4b83-86f3-89c12fc84f9d",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "siteefy": {
+    "page": "https://siteefy.com/tools/capcut",
+    "target": "capcut.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "tilobox": {
+    "page": "https://www.tilobox.com/browse",
+    "target": "writefreely.org",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "agman": {
+    "page": "https://www.agman.app/listing/customable",
+    "target": "customable.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "postlaunchkit": {
+    "page": "https://postlaunchkit.com/directory/animista/",
+    "target": "animista.net",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "官方接口 · 免账号",
+    "origin": "扩充核验"
+  },
+  "airightfit": {
+    "page": "https://airightfit.com/tools/wix/",
+    "target": "wix.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "quicktoolz": {
+    "page": "https://www.quicktoolz.com/products/tallygable-materials-planner",
+    "target": "materials-planner.pagey.site",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "agents": {
+    "page": "https://agents.net/directory/3471",
+    "target": "bidwright.sg",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "quickmatch": {
+    "page": "https://quickmatch.si/tools/cursor-godot/",
+    "target": "cursor.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "saasolution": {
+    "page": "https://saasolution.io/tool/any-website-builder/",
+    "target": "anywebsitebuilder.app",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "页面说明免账号",
+    "origin": "扩充核验"
+  },
+  "shortlistsaas": {
+    "page": "https://shortlistsaas.com/directory/seo-ai-visibility",
+    "target": "venbit.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "toolifai": {
+    "page": "https://www.toolifai.com/tool/midjourney",
+    "target": "midjourney.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "navtools": {
+    "page": "https://navtools.ai/tool/notion",
+    "target": "notion.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "aitoolbox": {
+    "page": "https://aitoolbox.fyi/en/tool/autotouch-ai",
+    "target": "autotouch.ai",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "citedindex": {
+    "page": "https://citedindex.com/brandlight",
+    "target": "brandlight.ai",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "codehype": {
+    "page": "https://www.codehype.ai/product/recometic",
+    "target": "recometic.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "firstlook": {
+    "page": "https://firstlook.tools/product/cartomind-ai",
+    "target": "cartomind.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "aidrips": {
+    "page": "https://www.aidrips.com/tool/unblurpic",
+    "target": "unblurpic.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "another": {
+    "page": "https://another.directory/tools/ftify",
+    "target": "ftify.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "brofindai": {
+    "page": "https://brofindai.com/tools/claude-code",
+    "target": "code.claude.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "delv": {
+    "page": "https://delv.tools/tool/lovable",
+    "target": "lovable.dev",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "topsaas": {
+    "page": "https://www.topsaas.space/products/unit-converter-for-science",
+    "target": "unitconv.top",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "navxd": {
+    "page": "https://navxd.com/navigation/tool/claude-ai/",
+    "target": "claude.ai",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "aidude": {
+    "page": "https://aidude.info/tools/edit-image-text-online",
+    "target": "editimagetextonline.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "appsmirror": {
+    "page": "https://appsmirror.com/reviews/busylike",
+    "target": "busylike.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "toolnest": {
+    "page": "https://toolnest.ai/project/luminar-neo",
+    "target": "skylum.com",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "neuronfeed": {
+    "page": "https://neuronfeed.com/startups/cursor",
+    "target": "cursor.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "官方接口 · 需联系邮箱",
+    "origin": "扩充核验"
+  },
+  "openinfo": {
+    "page": "https://openinfo.no/en/projects/klar-bil",
+    "target": "klarbil.no",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "appinsight": {
+    "page": "https://www.appinsight.co.uk/products/accelo-com",
+    "target": "accelo.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "agentstackd": {
+    "page": "https://agentstackd.com/tool/claude-code/",
+    "target": "claude.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "verlumoai": {
+    "page": "https://verlumoai.com/tools/chatgpt",
+    "target": "chatgpt.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "freesaaslist": {
+    "page": "https://freesaaslist.com/en/saas/ai-webtracker-r",
+    "target": "webtrackerleads.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "aitoolsfree": {
+    "page": "https://aitoolsfree.today/tools/canva",
+    "target": "canva.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "页面说明免账号",
+    "origin": "扩充核验"
+  },
+  "opendirs": {
+    "page": "https://opendirs.com/en/tools/chatgpt",
+    "target": "chatgpt.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "aibirdview": {
+    "page": "https://aibirdview.com/tools/claude-code",
+    "target": "claude.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "thebotsherpa": {
+    "page": "https://thebotsherpa.com/agents/claude-code/",
+    "target": "claude.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "azn8": {
+    "page": "https://azn8.com/listing/pathcue",
+    "target": "pathcue.app",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "官方接口 · 需已验证账号",
+    "origin": "扩充核验"
+  },
+  "arcapush": {
+    "page": "https://arcapush.com/startup/ai-ml/azn8",
+    "target": "azn8.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "tolodora": {
+    "page": "https://tolodora.com/software/azn8",
+    "target": "azn8.com",
+    "observed": "ugc直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "whatareyoubuilding": {
+    "page": "https://whatareyoubuilding.ai/product/azn8",
+    "target": "azn8.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "companyview": {
+    "page": "https://companyview.io/software/tta1-text-to-speech",
+    "target": "tta1.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "superlaunch": {
+    "page": "https://superlaunch.io/product/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "ystartups": {
+    "page": "https://ystartups.com/products/tta1",
+    "target": "tta1.com",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "thefreshbake": {
+    "page": "https://thefreshbake.com/baked/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "aitoolbunch": {
+    "page": "https://www.aitoolbunch.com/ai-tool/tta1/",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "tryrocket": {
+    "page": "https://tryrocket.ai/apps/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "shippin": {
+    "page": "https://shippin.io/products/tta1",
+    "target": "tta1.com",
+    "observed": "ugc直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "get-seen": {
+    "page": "https://get-seen.live/product/tta1",
+    "target": "tta1.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "webfolio": {
+    "page": "https://www.webfolio.to/tools/tta1",
+    "target": "tta1.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "aiagentslisting": {
+    "page": "https://aiagentslisting.com/agent/oyyo-ai",
+    "target": "oyyo.one",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "launchmori": {
+    "page": "https://launchmori.com/products/wagzak-run",
+    "target": "run.wagzak.io",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "扩充核验"
+  },
+  "unikt": {
+    "page": "https://unikt.fr/startups/worknano",
+    "target": "worknano.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "扩充核验"
+  },
+  "macappslibrary": {
+    "page": "https://www.macappslibrary.com/apps/hand-mirror",
+    "target": "handmirror.app",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "扩充核验"
+  },
+  "launchsignal": {
+    "page": "https://launchsignal.ai/l/posada-pop",
+    "target": "posadapop.deed.page",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "官方接口 · 需联系邮箱",
+    "origin": "二次复核"
+  },
+  "cockpitindex": {
+    "page": "https://cockpitindex.com/tool/ace-pilot-academy-ai-dpe",
+    "target": "acepilotacademy.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "getproductcharts": {
+    "page": "https://www.getproductcharts.com/product/ai-coursify",
+    "target": "aicoursify.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "apis": {
+    "page": "https://apis.directory/products/activecampaign-api",
+    "target": "developers.activecampaign.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "trillionagent": {
+    "page": "https://trillionagent.com/new-agents",
+    "target": "zero1llm.ai",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "ditchly": {
+    "page": "https://ditchly.co/software/cloudpanel",
+    "target": "cloudpanel.io",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "founderstoolkit": {
+    "page": "https://founderstoolkit.org/tools/cloziq/",
+    "target": "cloziq.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "discoverai": {
+    "page": "https://discoverai.tools/tools/textcortex",
+    "target": "textcortex.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "startuphub": {
+    "page": "https://www.startuphub.ai/organizations/tta1",
+    "target": "tta1.com",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "二次复核"
+  },
+  "youtools": {
+    "page": "https://youtools.ai/tool/domaxai-com",
+    "target": "domaxai.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "openlaunch": {
+    "page": "https://openlaunch.co/p/ripbin-card-scanner",
+    "target": "ripbin.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "二次复核"
+  },
+  "largemi": {
+    "page": "https://www.largemi.com/item/chatgpt",
+    "target": "chatgpt.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "launcholio": {
+    "page": "https://launcholio.com/product/toolexo",
+    "target": "toolexo.net",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "aimyflow": {
+    "page": "https://aimyflow.com/en/ai/patentfig-ai",
+    "target": "patentfig.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "stackscape": {
+    "page": "https://stackscape.tools/design/magician-figma",
+    "target": "magician.design",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "justpickai": {
+    "page": "https://justpickai.com/tool/midjourney",
+    "target": "midjourney.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "maarket": {
+    "page": "https://maarket.ai/ai-agents/aegis",
+    "target": "getaegis.org",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "二次复核"
+  },
+  "aidudecom": {
+    "page": "https://aidude.com/tools/midjourney",
+    "target": "midjourney.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "automationatlas": {
+    "page": "https://automationatlas.io/tools/cursor/",
+    "target": "cursor.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "bestaitool": {
+    "page": "https://www.bestaitool.co/product/lightfield-ai-native-crm",
+    "target": "lightfield.app",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "nerdisa": {
+    "page": "https://nerdisa.com/hr-software",
+    "target": "zenefits.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "techloghub": {
+    "page": "https://techloghub.com/products/dfirst",
+    "target": "dfirst.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "二次复核"
+  },
+  "citablehub": {
+    "page": "https://citablehub.com/p/whisper-web",
+    "target": "whisperweb.art",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "howaiworks": {
+    "page": "https://howaiworks.ai/ai-tools/kimi-code/",
+    "target": "kimi.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "二次复核"
+  },
+  "ux": {
+    "page": "https://ux.tools/tools/productivity/",
+    "target": "warp.dev",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "rankedvendors": {
+    "page": "https://rankedvendors.com/vendors/diasante-health",
+    "target": "diasante.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "newname": {
+    "page": "https://newname.ai/products/ai-video-generator-free",
+    "target": "aivideogeneratorfree.org",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "aikendra": {
+    "page": "https://aikendra.com/ai-tools/tool/midjourney",
+    "target": "midjourney.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "wioai": {
+    "page": "https://wioai.com/ai-tool/midjourney",
+    "target": "midjourney.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "braginpublic": {
+    "page": "https://braginpublic.com/products/gojiberry-ai",
+    "target": "gojiberry.ai",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "zeroraised": {
+    "page": "https://zeroraised.com/p/edvo",
+    "target": "edvo.io",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "页面说明免账号",
+    "origin": "二次复核"
+  },
+  "ainavdir": {
+    "page": "https://www.ainavdir.com/tool/perplexity-ai",
+    "target": "perplexity.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "launchduels": {
+    "page": "https://launchduels.com/startup/4bab09d0-3e2a-4bd8-bb36-845d66fc94a1",
+    "target": "submi.io",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "mainstream": {
+    "page": "https://mainstream.dev/hostinger",
+    "target": "hostinger.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "heyclau": {
+    "page": "https://heyclau.de/entry/tools/dify",
+    "target": "dify.ai",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "二次复核"
+  },
+  "aiagentsdirectory": {
+    "page": "https://aiagentsdirectory.com/agent/capcut-commerce-pro",
+    "target": "commercepro.capcut.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "anavem": {
+    "page": "https://www.anavem.com/tools/cursor",
+    "target": "cursor.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "heresmyai": {
+    "page": "https://heresmyai.com/tools/treg",
+    "target": "treg.to",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "kingy": {
+    "page": "https://kingy.ai/ai-tools/cursor-cloud-agents/",
+    "target": "cursor.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "aisuggests": {
+    "page": "https://aisuggests.ai/tool/perplexity-pro",
+    "target": "perplexity.ai",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "aitoolsmentor": {
+    "page": "https://www.aitoolsmentor.com/tool/midjourney",
+    "target": "midjourney.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "stackfyi": {
+    "page": "https://www.stackfyi.com/tool/salesforce",
+    "target": "salesforce.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "二次复核"
+  },
+  "indiedex": {
+    "page": "https://indiedex.xyz/startups/novastart",
+    "target": "novastart.com",
+    "observed": "nofollow、ugc直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "vonalab": {
+    "page": "https://vonalab.com/en/ai-tools/claude",
+    "target": "claude.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "launchllama": {
+    "page": "https://tools.launchllama.co/products/vozo-ai-video-localization",
+    "target": "vozo.ai",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "登录并本人确认",
+    "origin": "二次复核"
+  },
+  "agentlocker": {
+    "page": "https://agentlocker.ai/agent/knockoutstocks",
+    "target": "knockoutstocks.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "content-and-marketing": {
+    "page": "https://www.content-and-marketing.com/tool/digital-dignity-transformation-kit/",
+    "target": "digital-dignity.com",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "siiimple": {
+    "page": "https://siiimple.com/built-with/wordpress/",
+    "target": "zgraya.digital",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "launchagentic": {
+    "page": "https://launchagentic.space/p/outreach-index",
+    "target": "outreach-index.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "有登录提示",
+    "origin": "二次复核"
+  },
+  "uraitools": {
+    "page": "https://uraitools.com/tools/perplexity",
+    "target": "perplexity.ai",
+    "observed": "nofollow直链",
+    "date": "2026-12-21",
+    "access": "可见网址输入框",
+    "origin": "二次复核"
+  },
+  "aiagentsinfo": {
+    "page": "https://www.aiagentsinfo.com/directory/bannerbear",
+    "target": "bannerbear.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "页面说明免账号",
+    "origin": "二次复核"
+  },
+  "designmunk": {
+    "page": "https://designmunk.com/bytebase/",
+    "target": "bytebase.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "原有平台复查"
+  },
+  "uidiscovery": {
+    "page": "https://uidiscovery.com/sites/mixpanel",
+    "target": "mixpanel.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "原有平台复查"
+  },
+  "productfinder": {
+    "page": "https://10015.io/product/cardfeecalc",
+    "target": "cardfeecalc.com",
+    "observed": "普通直链",
+    "date": "2026-12-21",
+    "access": "提交前复核",
+    "origin": "原有平台复查"
+  }
+}

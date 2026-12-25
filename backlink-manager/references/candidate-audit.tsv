@@ -1,0 +1,203 @@
+number	kind	name	url	checked	status	reason	http	source	code	entry	sample	target	observed
+1	海外人工智能	There's An AI For That	https://theresanaiforthat.com/launch/	2026-12-21	收费	基础收录档要求一次性支付49美元审核费，浏览工具免费与上架无关。	200	https://theresanaiforthat.com/launch/					
+2	海外人工智能	AI Valley	https://aivalley.ai/submit-tool/	2026-12-21	待确认	名称、网址、邮箱和说明表单可用，已有工具直链，未找到免收上架费的说明。	200	https://aivalley.ai/submit-tool/			https://aivalley.ai/magic-patterns/	magicpatterns.com	普通直链
+3	海外人工智能	AIToolsDirectory	https://aitoolsdirectory.com/submit-tool	2026-12-21	需人工	投稿表单明确拒绝机器生成的描述，只接受原创中性文案，且必须能直接试用。不得由代理代写。	200 · 另查规则	https://aitool.paperform.co/			https://aitoolsdirectory.com/tool/praktika	link.aitoolsdirectory.com	普通直链
+4	海外人工智能	AI Directory	https://www.aidirectory.org/user-submit/	2026-12-21	待确认	按公司征集，需地址及联系资料。样本有官网链接，未找到免费收录声明。	200	https://www.aidirectory.org/user-submit/			https://www.aidirectory.org/chatgpt/	chat.openai.com	普通直链
+5	海外人工智能	AIToolMall	https://aitoolmall.com/submit/	2026-12-21	待确认	只看到联系编辑的说明，未核明定价和免付费上架流程。	200	https://aitoolmall.com/submit/					
+6	海外人工智能	AI Finder	https://ai-finder.net/	2026-12-21	失效	旧域名转至域名售卖服务，停止使用旧入口。	403						
+7	海外人工智能	AIFINDY	https://aifindy.com/contacto/publica-tu-ia-en-aifindy	2026-12-21	新增免费	西语目录明确列出零费用档，含介绍、标签和官网链接，推广置顶另计。	200	https://aifindy.com/contacto/publica-tu-ia-en-aifindy	aifindy	https://aifindy.com/contacto/publica-tu-ia-en-aifindy	https://aifindy.com/directorio-en-lista/2shortai	2short.ai	普通直链
+8	海外人工智能	AITopTools	https://aitoptools.com/login?redirect_to=submit	2026-12-21	收费	登录页未列价格，现有赞助说明将新工具上架列为59美元。	200 · 另查规则	https://aitoptools.com/sponsorships/					
+9	海外人工智能	AllThingsAI	https://allthingsai.com	2026-12-21	访问受阻	原站连接超时，带 www 的地址也未取到有效规则。	连接未成功						
+10	海外人工智能	AiDude	https://aidude.pro/submit-your-tool	2026-12-21	访问受阻	两个域名写法均返回456，无法读取投稿条件。	456						
+11	海外人工智能	AI Homes	https://aihomes.io/submit/submit-tool	2026-12-21	待确认	原入口仅显示加载或跳转提示，渲染后仍没有可核对的目录和表单。	200 · 已渲染	https://aihomes.io/submit/submit-tool					
+12	海外人工智能	AI Library	https://library.phygital.plus/tool-submission	2026-12-21	待确认	渲染后有工具提交表单，未见明确的免费收录与链接承诺。	200 · 已渲染	https://library.phygital.plus/tool-submission					
+13	海外人工智能	AiSuperSmart	https://www.aisupersmart.com/submit-tool/	2026-12-21	失效	原表单返回404，未找到可替代的有效提交路径。	404						
+14	海外人工智能	Ai Business Tool	https://aibusinesstool.com/	2026-12-21	待确认	已找到独立目录投稿表单，只有第一页可核对。免费演示属于代投服务。	200 · 另查规则	https://aibusinesstool.com/submit-tool					
+15	海外人工智能	AI Tool For Business	https://aitoolforbusiness.com/submit-ai-tool/	2026-12-21	失效	入口重定向到无关站点，未沿不安全的跳转继续。	302						
+16	海外人工智能	AI-Hunter.io	https://ai-hunter.io/submit-ai-tool/	2026-12-21	访问受阻	检索到另一条免费投稿路径 /submit-a-tool/，但新旧网址证书或连接均异常，无法安全确认。	连接未成功						
+17	海外人工智能	AIToolGuru	https://aitoolguru.com/	2026-12-21	访问受阻	多次访问超时。检索到的推荐说明无法证明上架免收费。	连接未成功						
+18	海外人工智能	AILib	https://ailib.ru/en/add-ai/	2026-12-21	新增免费	普通收录有独立免费表单，提交后的自愿支持不影响选用该入口。	200 · 另查规则	https://ailib.ru/en/add-ai/	ailib	https://ailib.ru/en/add-ai/free/	https://ailib.ru/ai/windsurf-ai/	windsurf.com	nofollow 直链
+19	海外人工智能	AIWikiTools	https://aiwikitools.com/submit-a-tool/	2026-12-21	失效	服务商页面明确显示网站账户已暂停。	200						
+20	海外人工智能	AI Tools Up	https://aitoolsup.com/submit-tool/	2026-12-21	新增免费	免费队列指向单独的免费表单。旧问答另写收费，限走已核表单，出现付款要求即退出。	200 · 另查规则	https://tally.so/r/nPpyBV	aitoolsup	https://aitoolsup.com/submit-tool/	https://aitoolsup.com/wonderslide/	wonderslide.com	普通直链
+21	海外人工智能	Apps and Websites	https://landing.mycloudmedia.co.uk/apps-and-websites-submit-ai-or-saas-tool/new-submission.html	2026-12-21	待确认	表单中的免费选项指产品本身的价格，未查到免费收录承诺。	200	https://landing.mycloudmedia.co.uk/apps-and-websites-submit-ai-or-saas-tool/new-submission.html					
+22	海外人工智能	ChatGPTDemo.pro	https://chatgptdemo.pro/submit-tool/	2026-12-21	访问受阻	原表单和备用主机均未能建立安全连接。	连接未成功						
+23	海外人工智能	DigiProToolz	https://digiprotoolz.com/contact-us/	2026-12-21	失效	只看到网站筹备页面，未开放工具投稿。	200						
+24	海外人工智能	DropYourAI	https://www.dropyourai.com/submit-tool	2026-12-21	收费	价目页说明已取消免费收录，标准审核从99美元起。	200	https://www.dropyourai.com/pricing					
+25	海外人工智能	Draeno.io	https://draeno.io/submit-a-tool/	2026-12-21	待确认	只返回加载和跳转提示，无法确认原服务仍在运营。	200	https://draeno.io/submit-a-tool/					
+26	海外人工智能	Future AGI Tools	https://www.futureagitools.com/submit-a-site	2026-12-21	失效	提交页404，首页内容已改变，原工具目录不可用。	404						
+27	海外人工智能	Free AI Tools Directory	https://free-ai-tools-directory.com/submit-request/	2026-12-21	待确认	投稿表单和工具外链仍在，站名中的免费不足以证明投稿和上架均免费。	200	https://free-ai-tools-directory.com/submit-request/			https://free-ai-tools-directory.com/ai-tool/storybard-co/	storybard.co	普通直链
+28	海外人工智能	findcool.tools	https://www.findcool.tools/submit-tool	2026-12-21	访问受阻	原投稿路径和备用域名均连接失败，首页检索结果不能证明提交仍开放。	连接未成功						
+29	海外人工智能	Full Stack AI	https://fullstackai.co/submit-a-tool/	2026-12-21	待确认	搜索端可读官方征集页，只收以人工智能为核心的工具。9.99美元是购买清单的价格，未据此推断投稿费。	连接未成功 · 另查网页	https://fullstackai.co/submit-a-tool/					
+30	海外人工智能	PoweredbyAI	https://poweredbyai.app/submit-tool	2026-12-21	新增免费	官方档位对比明确有免费方案，标记为 nofollow，普通审核约72小时。	200 · 另查规则	https://poweredbyai.app/pricing	poweredbyai	https://poweredbyai.app/submit-tool	https://poweredbyai.app/project/akool-dabc3bfe	akool.com	普通直链
+31	海外人工智能	Paxi	https://paxi.ai/submit	2026-12-21	失效	域名已改做社交回忆内容服务，原目录用途消失。	200						
+32	海外人工智能	Human Alternative	https://www.humanalternative.com/submit-resource/submit-a-tool	2026-12-21	访问受阻	投稿子路径和主域名未能完成安全连接。	连接未成功						
+33	海外人工智能	Human or Not	https://www.humanornot.co/submit-tool	2026-12-21	失效	历史提交页和主页均未取得有效目录，原路径404。	404						
+34	海外人工智能	Insidr.ai	https://www.insidr.ai/submit-tools/	2026-12-21	待确认	编辑只选愿意推荐的工具，公开样本含推广标记，未查到明确免费条款。	200	https://www.insidr.ai/submit-tools/			https://www.insidr.ai/ai-tools/	taxgpt.com	nofollow sponsored 直链
+35	海外人工智能	Gate2AI	https://www.gate2ai.com/zh-cn/submit-tool	2026-12-21	访问受阻	中文提交页及备用网址均未能建立安全连接。	连接未成功						
+36	海外人工智能	Supertools	https://supertools.therundown.ai/submit	2026-12-21	待确认	已转 The Rundown。推荐工具与广告分开，未取得可验证的免费发布条件。	200	https://www.therundown.ai/submit					
+37	海外人工智能	Startup AI tools	https://www.startupaitools.com/submit-ai-tools/	2026-12-21	收费	页面为收费上架，显示6美元，不进入免费队列。	200	https://www.startupaitools.com/submit-ai-tools/					
+38	海外人工智能	SaaSBaba	https://saasbaba.com/add-ai-tool/	2026-12-21	失效	旧提交地址返回404，未找到新表单。	404						
+39	海外人工智能	SpotTheAI	https://www.spottheai.com/submit	2026-12-21	失效	浏览器渲染后转到域名出售服务，原功能不可用。	200						
+40	海外人工智能	Nextool AI	https://www.nextool.ai/submit-a-tool	2026-12-21	新增免费	基础审核表单明确不收费，可填写官网链接，付费推广有独立入口。	200	https://nextool.ai/submit-a-tool/	nextool	https://nextool.ai/submit-a-tool/	https://nextool.ai/tools/onehuman/	onehuman.ai	nofollow 直链
+41	海外人工智能	OpenFuture AI	https://openfuture.ai/zh/submit-tool	2026-12-21	访问受阻	触发访问验证，公开检索只能证明允许推荐，不能确定当前收费规则。	403						
+42	海外人工智能	TopApps.Ai	https://topapps.ai/submit	2026-12-21	访问受阻	两种网址均未读到投稿页面，原连接超时。	连接未成功						
+43	海外人工智能	ToolHunter.ai	https://www.toolhunter.ai/submit-a-tool	2026-12-21	待确认	先要求登录，未能在公开区确认免费档和对外链接。	200	https://toolhunter.ai/login?redirect=/submit-a-tool&intent=submit					
+44	海外人工智能	ToolScout	https://toolscout.ai/submit	2026-12-21	新增免费	标准收录免费且人工审核。公开样本带推广标记，只作相关用户发现渠道。	200	https://toolscout.ai/submit	toolscout	https://toolscout.ai/submit	https://toolscout.ai/tool/getsolved	getsolved.ai	sponsored 直链
+45	海外人工智能	ToolsAI.net	https://toolsai.net/add-listing/	2026-12-21	访问受阻	站点证书校验失败，无法安全检查表单。	连接未成功						
+46	海外人工智能	TrackBes	https://trackbes.com/submit-tool	2026-12-21	待确认	浏览器渲染后正文仍为空，未见有效提交入口。	200 · 已渲染	https://trackbes.com/lander					
+47	海外人工智能	ToolStory.net	https://toolsstory.net/add-listing/	2026-12-21	访问受阻	新增条目页与备用主机均连接失败。	连接未成功						
+48	海外人工智能	tools-ai.online	https://www.tools-ai.online/tool-submit	2026-12-21	待确认	找回新表单，可填标签和联系人。价格选项描述工具自身，未找到免上架费声明。	308 · 另查规则	https://www.tools-ai.online/submit-tool					
+49	海外人工智能	The AI Warehouse	https://www.thewarehouse.ai/product-submission	2026-12-21	访问受阻	找回 inside.thewarehouse.ai/submissions 的历史免费审核说明，目前该子站也无法安全连接。	连接未成功						
+50	海外人工智能	Interested In AI	https://www.interestedinai.com/submit-tool	2026-12-21	失效	原入口内容已变成博彩相关业务，弃用。	200						
+51	海外人工智能	NextGenTools	https://nextgentools.me/submit-your-tool	2026-12-21	待确认	找到普通审核和独立的付费链接服务，普通表单未承诺免费获得链接。拒绝推广分成链接。	200	https://nextgentools.me/submit-your-tool/			https://nextgentools.me/rankcockpit/	rankcockpit.com	普通直链
+52	海外人工智能	Super AI Tools	https://www.superaitools.io/submit-a-tool	2026-12-21	待确认	可见推荐表单，页面免费字样修饰订阅邮件，无法证实产品收录免费。	200 · 已渲染	https://www.superaitools.io/submit-a-tool					
+53	海外人工智能	Free AI Tool	https://freeaitool.ai/submit	2026-12-21	失效	网站显示暂停收件，未找到仍接受投稿的免费通道。	200						
+54	海外人工智能	aitoolslist.io	https://aitoolslist.io/submit-ai-tool/	2026-12-21	待确认	嵌入表单可加载，普通推荐和赞助分开。尚无免费上架与链接依据。	200 · 另查规则	https://tally.so/embed/n9BqRX?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1					
+55	海外人工智能	AI Tools Masters	https://aitoolsmasters.com/add-ai-tools/	2026-12-21	失效	旧表单虽返回成功，主页却转到博彩站，不再使用。	200						
+56	海外人工智能	AILibri	https://ailibri.com/addAi	2026-12-21	待确认	俄语工具目录通过邮件或简报接收资料，未公开明确免费方案。	200	https://ailibri.com/addai					
+57	海外人工智能	aitoolhunt	https://www.aitoolhunt.com/	2026-12-21	失效	已跳转到第三方应用安装包下载站，原目录变更用途。	200						
+58	海外人工智能	Cipinet	https://www.cipinet.com/submit.php	2026-12-21	质量不足	免费申请只收主域名，审核以月计。综合链接目录缺少与具体产品相符的受众证据。	200 · 另查规则	https://www.cipinet.com/suggest.php?action=addlink&TID=sf					
+59	海外人工智能	A List Directory	http://www.alistdirectory.com/submit.php	2026-12-21	失效	目录提交地址404，未找到可用替代页。	404						
+60	海外人工智能	Foundr.ai	https://foundr.ai/	2026-12-21	待确认	提交页要求先注册，免费注册不能证明免费收录。	200 · 另查规则	https://foundr.ai/auth/login?next=/submit					
+61	海外人工智能	Tap4 AI	https://tap4.ai/cn/submit	2026-12-21	收费	当前工具提交表单列出10美元费用，没有核到零费用选项。	200	https://tap4.ai/cn/submit/					
+62	海外人工智能	aiwith.me	https://aiwith.me/zh/submit	2026-12-21	收费	单次提交26.9美元，另有订阅档，未发现免费通道。	200	https://aiwith.me/zh/submit					
+63	海外人工智能	ToolsFine	https://tally.so/r/wvB7Xg	2026-12-21	失效	旧外部表单返回404，需要重新取得官方提交地址。	404						
+64	海外综合	Alternative.me	https://alternative.me/how-to/submit-software/	2026-12-21	待确认	官方说明任何注册用户都能建条目，样本有官网直链。未公开确认最后上架是否免费。	200	https://alternative.me/how-to/submit-software/			https://alternative.me/gimp	gimp.org	nofollow 直链
+65	海外综合	App Rater	https://apprater.net/add/	2026-12-21	新增免费	明确提供免费标准收录，人工审核，允许等候名单或已上线应用。	200	https://apprater.net/add	apprater	https://apprater.net/add	https://apprater.net/a/image-describer	image-describer.app	跳转
+66	海外综合	Appoid	http://appiod.com/submit-app-for-review/	2026-12-21	收费	必选审核档只见29美元和249美元，外层页面的免费暗示不能用于选站。	200 · 另查规则	https://amp2.wufoo.com/embed/w1jhochl1h88713?entsource=wordpress					
+67	海外综合	All Startups	http://www.allstartups.info/Startups/Submit	2026-12-21	访问受阻	搜索记录显示曾接受成立不超过5年、带独立英文站的科技项目。当前证书过期，待入口恢复再查。	连接未成功						
+68	海外综合	BufferApps	https://bufferapps.com/beta-listing/new	2026-12-21	待确认	找到新路径，公开页面仅见导航和登录区，审核费用未明。	200 · 另查规则	https://bufferapps.com/submit-product					
+69	海外综合	Changelog	https://changelog.com/news/submit	2026-12-21	需人工	接受作者本人推荐开发者新闻，须符合选题要求并登录。普通产品广告不适用。	200	https://changelog.com/news/submit	changelog	https://changelog.com/news/submit			
+70	海外综合	Digital Stuff We Love	https://digitalstuffwelove.org.nz/submit-tool	2026-12-21	需人工	新西兰社区资源库明示入选无需支付费用。面向社区组织的真实工具推荐，走编辑邮件，非通用自荐入口。	200	https://community.net.nz/resources/digital-stuff-we-love	communitynet-nz	https://community.net.nz/resources/digital-stuff-we-love	https://community.net.nz/resources/digital-stuff-we-love/namedrop	namedrop.io	nofollow 直链
+71	海外综合	DataTau	https://datatau.net/	2026-12-21	失效	历史域名跳转至浏览器服务，已非数据技术投稿社区。	200						
+72	海外综合	10words	https://10words.io/	2026-12-21	新增免费	免费注册即可投稿，英文介绍最多10个词。邮件归档有可追踪到官网的公开链接。	200	https://10words.io/	tenwords	https://10words.io/	https://app.10words.io/archives/3288/2026-04-14/today-s-startups-in-10-words	howdoiuseai.com	跳转
+73	海外综合	MicroLaunch	https://microlaunch.net/	2026-12-21	待确认	价目页主要展示付费发布。未在普通流程查到可核对的零费用排期条件。	200 · 另查规则	https://microlaunch.net/premium					
+74	海外综合	Fiddy	https://fiddy.co/	2026-12-21	失效	原项目页展示博彩内容，不再适合作品投稿。	200						
+75	海外综合	Fund a Maker	https://fundamaker.com/	2026-12-21	失效	浏览器渲染后进入域名出售服务，未见原平台。	200						
+76	海外综合	Joinly	https://www.joinly.xyz/	2026-12-21	待确认	可提交主域名和80字符以内的标题，样本直达官网，未核到免费档说明。	200 · 另查规则	https://www.joinly.xyz/submit-startup			https://www.joinly.xyz/startups/urbanprotocolhq-com	urbanprotocolhq.com	普通直链
+77	海外综合	KillerStartups	https://www.killerstartups.com/submit-startup/	2026-12-21	待确认	新说明要求先加入创始人社区，再递交原创资料，未确认最终费用。	403 · 另查规则	https://killerstartups.com/how-to-submit/					
+78	海外综合	PitchWall	https://pitchwall.co/	2026-12-21	新增免费	有免费发布档，至少等30天。实测样本通过站内跳转并带 nofollow，不能承诺普通直链。	200 · 另查规则	https://pitchwall.co/submit	pitchwall	https://pitchwall.co/submit	https://pitchwall.co/product/txtto-browser-based-text-and-data-converter	txtto.app	nofollow 跳转
+79	海外综合	Prime Indies	https://primeindies.com/	2026-12-21	失效	页面显示域名注册已过期。	200						
+80	海外综合	Toools.design	https://toools.design/	2026-12-21	待确认	只选实用设计工具，介绍上限120字符。目录免费使用不等于免费刊登。	200 · 另查规则	https://www.toools.design/submission			https://www.toools.design/	figma.com	普通直链
+81	海外综合	TechPluto	https://www.techpluto.com/submit-a-startup/	2026-12-21	待确认	新提交路径只显示页面框架，未获得可核验的费用或表单字段。	200 · 另查规则	https://www.techpluto.com/submit-startup/					
+82	海外综合	The Startup Pitch	https://thestartuppitch.com/post-a-pitch/	2026-12-21	访问受阻	旧投稿域名证书错误，另一个主机名未取得正文。	连接未成功						
+83	海外综合	Top Best Alternatives	https://www.topbestalternatives.com/	2026-12-21	待确认	目前可查看软件替代品，未确认对外开放上架入口。	200	https://www.topbestalternatives.com/					
+84	海外综合	Launched!	https://launched.io/	2026-12-21	访问受阻	主域名证书校验失败，备用域名访问也未成功。	连接未成功						
+85	海外综合	Startup Collections	https://startupcollections.com/submit-product/	2026-12-21	新增免费	官方表单可选不购买10美元插队。适合创业者工具，样本使用折扣跳转，需复核最终落点。	200 · 另查规则	https://docs.google.com/forms/d/e/1FAIpQLSfxtP1hx6kN9nkAYXquRq2eTG24_YPEx5-pHov2POonNLeuOw/viewform?embedded=true	startupcollections	https://startupcollections.com/submit-product/	https://startupcollections.com/resource/kwfinder/	mangools.com	nofollow 跳转
+86	海外综合	StartupRanking	https://www.startupranking.com/	2026-12-21	新增免费	官网说明免费创建项目，公开详情可见官网链接。检索端可读样本，当前浏览器连接遇验证，投前重查。	403 · 另查网页	https://www.startupranking.com/	startupranking	https://www.startupranking.com/startup/create/url-validation	https://www.startupranking.com/startup/cutt-ly	cutt.ly	官网链接，属性未确认
+87	海外综合	StartupBase	https://startupbase.io/	2026-12-21	新增免费	零元档可以等待排期，徽章用于提高优先级。仅部分入榜项目享有普通链接。	200 · 另查规则	https://startupbase.io/pricing	startupbase	https://startupbase.io/submit	https://startupbase.io/products/opensim	getopensim.com	nofollow 直链
+88	海外综合	SourceForge	https://sourceforge.net/software/vendors/new	2026-12-21	附加条件	基础资料维护免费，官方说明指向官网的网站按钮需要升级。不能把免费档案当作免费外链。	403 · 另查规则	https://docs.sourceforge.net/sourceforge-product-page					
+89	海外综合	techdirectory.io	https://www.techdirectory.io/get-listed	2026-12-21	访问受阻	两种主机写法都被拒绝访问，未确认免费目录资格。	403						
+90	海外综合	Toolbase.io	https://form.typeform.com/to/LQcTJr	2026-12-21	失效	表单渲染后明确显示已经关闭。	200 · 已渲染						
+91	海外综合	TechFaster	http://techfaster.com/submit-your-company/	2026-12-21	访问受阻	公司投稿页证书校验失败，备用主机也未取得有效页面。	连接未成功						
+92	海外综合	Unloc	https://www.unloc.tools/submit-tool	2026-12-21	新增免费	旧链接404，已找到永久零元的免费目录档及人工验证表单。	404 · 另查规则	https://unloc.tools/pricing	unloc	https://unloc.tools/submit?plan=free	https://unloc.tools/categories/ai-assistants	grok.com	跳转
+93	海外综合	Wewaat	https://www.wewaat.com/submitnewtool	2026-12-21	失效	历史网址返回404，未找到可复用的提交路径。	404						
+94	海外综合	Indie Tools	https://indietools.co/	2026-12-21	失效	浏览器渲染后转至域名售卖页面。	200						
+95	海外综合	MakerPeak	https://makerpeak.com/sign-up?redirect=/profile/products/submit	2026-12-21	访问受阻	原注册与跳转路径无法建立连接，未取得产品提交规则。	连接未成功						
+96	海外综合	Simple Lister	https://simplelister.com/	2026-12-21	失效	已改跳无关网站且出现博彩内容，弃用。	200						
+97	海外综合	Launching Today	https://www.launching.today/	2026-12-21	访问受阻	原站连接超时，备用域名同样不可用。	连接未成功						
+98	海外综合	WebsiteHunt	https://www.websitehunt.co/	2026-12-21	新增免费	官网明确免费队列允许作者自荐，精选审核，样本能跳转到真实网站。	连接未成功 · 另查规则	https://www.websitehunt.co/about	websitehunt	https://www.websitehunt.co/websites/submit/create	https://www.websitehunt.co/websites/filepizza	file.pizza	跳转
+99	海外综合	Twelve.tools	https://twelve.tools/submit-your-tool	2026-12-21	附加条件	免费步骤要求在网站添加徽章并验证，涉及改站，跳过。	200	https://twelve.tools/submit-your-tool					
+100	海外综合	WhatLaunched.Today	https://www.whatlaunched.today	2026-12-21	新增免费	标准发布免费，页面问答显示免费名额约排到10个月后，投前复查。快速与高级发布收费。	200	https://whatlaunched.today/	whatlaunched	https://whatlaunched.today/#pricing	https://whatlaunched.today/launch/prisma-reviews	prismareviews.com	普通直链
+101	海外综合	bigstartups.co	https://bigstartups.co/overview/list-product	2026-12-21	新增免费	原站转至 BizMenia。免费账户适用一家真实商家，公开企业档案有官网直链。	200 · 另查规则	https://bizmenia.com/pricing	bizmenia	https://bizmenia.com/for-businesses	https://bizmenia.com/b/taximail	taximail.com	普通直链
+102	海外综合	business-software.com	https://www.business-software.com/add-your-product/	2026-12-21	待确认	厂商产品资料可免费提交，但抽查的产品详情未发现直接指向厂商官网的有效链接。	200	https://www.business-software.com/add-your-product/					
+103	海外综合	osalt.com	https://osalt.com/suggest	2026-12-21	需人工	仅适合为特定商业软件推荐开源替代品。必须核实开源许可和替代关系。	200	https://osalt.com/suggest			https://osalt.com/gimp	gimp.org	普通直链
+104	海外综合	Broadwise.org	https://broadwise.org/t/how-to-promote-your-startup-on-broadwise-org/125	2026-12-21	失效	旧推广帖已只读，现有产品测试业务不等于原外链入口。	200						
+105	海外综合	ASR	https://www.activesearchresults.com/addwebsite.php	2026-12-21	质量不足	用于提交搜索引擎索引，没有可验收的公开推荐页。	200	https://www.activesearchresults.com/addwebsite.php					
+106	海外综合	AppsThunder	https://appsthunder.com/submit-your-app/	2026-12-21	收费	条款提到免费审核，但当前必选项只有29美元优先审核和249美元网络审核。	200 · 另查规则	https://amp2.wufoo.com/embed/q1p25j118pjfs4?entsource=wordpress					
+107	海外综合	insanelycooltools	https://www.insanelycooltools.com/submit	2026-12-21	待确认	页面加载后仍无有效表单或可读规则。	200 · 已渲染	https://www.insanelycooltools.com/lander					
+108	海外综合	700.tools	https://700.tools/add	2026-12-21	访问受阻	原新增网址和备用域名都无法建立安全连接。	连接未成功						
+109	海外综合	once.tools	https://once.tools/	2026-12-21	待确认	投稿表单可打开，但抽查详情页的站外跳转返回500，暂不计入。	200 · 另查规则	https://once.tools/submit					
+110	网站目录	Dizila	https://www.dizila.com/submit	2026-12-21	质量不足	找到去掉 www 后的综合链接提交页，分类跨度很大，未证明有对应行业读者。	连接未成功 · 另查规则	https://dizila.com/submit					
+111	网站目录	Viesearch	https://viesearch.com/submit	2026-12-21	待确认	人工编辑搜索目录可提交网址，未确认免费流程能产生独立、可点击的站外链接。	200	https://viesearch.com/submit					
+112	网站目录	OnToplist.com	https://www.ontoplist.com/join/	2026-12-21	待确认	商家和标准档有明确年费，博客另有徽章说明，需单独确认不挂标的免费资格。	200	https://www.ontoplist.com/join/					
+113	网站目录	Offpagesavvy	https://www.offpagesavvy.com/submit-your-site/	2026-12-21	质量不足	主要聚合推广渠道与建链资源，缺少面向产品用户的使用介绍。	200	https://www.offpagesavvy.com/submit-your-site/					
+114	网站目录	Unmatched Style	https://unmatchedstyle.com/submit	2026-12-21	待确认	检索端可见原创网站设计征集，禁止简单改模板。当前直连失败，未核明免费收录和样本。	连接未成功 · 另查网页	https://unmatchedstyle.com/submit					
+115	网站目录	01webdirectory	https://www.01webdirectory.com/frmPreSubmit.aspx	2026-12-21	质量不足	有免费申请但不保证审核，综合目录与置顶服务缺乏垂直受众证据。	200	https://www.01webdirectory.com/frmPreSubmit.aspx					
+116	网站目录	247WebDirectory	https://www.247webdirectory.com/	2026-12-21	质量不足	零元层无审核时限，展示在收费层之后，只保留网址、标题及简介，暂不优先。	200 · 另查规则	https://www.247webdirectory.com/submit					
+117	网站目录	9Sites.net	https://www.9sites.net/addurl.php	2026-12-21	质量不足	普通链接免费，站内按链接等级销售展示，未找到明确产品场景。	200	https://www.9sites.net/addurl.php					
+118	网站目录	ABC Directory	https://www.abc-directory.com/submiturl	2026-12-21	收费	现有购买入口显示49美元。站点标题含免费字样，未核到独立的零元路径。	200	https://www.abc-directory.com/submiturl					
+119	网站目录	All Business Directory	https://www.allbusinessdirectory.biz/directory.php?page=submission-guidelines	2026-12-21	待确认	提交须遵循企业目录审核要求，部分邮箱受限，未核实免费和有效外链能同时满足。	200	https://www.allbusinessdirectory.biz/directory.php?page=submission-guidelines					
+120	网站目录	All States USA Directory	https://www.allstatesusadirectory.com/submit.php	2026-12-21	质量不足	普通档可免费等审，属于跨行业模板目录，未看到适合产品用户的筛选机制。	200	https://www.allstatesusadirectory.com/submit.php					
+121	网站目录	BusinessSeek.biz	https://www.businessseek.biz/page.php?page=submission-policy	2026-12-21	待确认	有商家投稿规范和赞助档，缺少可以验证的免费收录样本。	200	https://www.businessseek.biz/page.php?page=submission-policy					
+122	网站目录	Submission Web Directory	https://www.submissionwebdirectory.com/	2026-12-21	质量不足	当前常规链接为免费，页面主要围绕综合链接提交，缺少细分用户价值。	200 · 另查规则	https://www.submissionwebdirectory.com/submit.php					
+123	网站目录	Highrankdirectory	https://www.highrankdirectory.com/submit.php	2026-12-21	质量不足	普通链接排队以月计，付费可提前，未找到足够的读者和内容筛选依据。	200	https://www.highrankdirectory.com/submit.php					
+124	网站目录	Sonic Run	https://www.sonicrun.com/freelisting.html	2026-12-21	附加条件	免费提交不保证展示，还涉及自动开通第三方监控账户，不代开。	200	https://www.sonicrun.com/freelisting.html					
+125	网站目录	Site Promotion Directory	https://www.sitepromotiondirectory.com/submit.php	2026-12-21	质量不足	分为常规、互链及付费层，主要用于交换或排列站点，未验证垂直价值。	200	https://www.sitepromotiondirectory.com/submit.php					
+126	网站目录	SitesWebdirectory	https://www.siteswebdirectory.com/submit.php	2026-12-21	质量不足	通用网址及文章提交页，未核实能带来与产品相符的访问者。	200	https://www.siteswebdirectory.com/submit.php					
+127	网站目录	Marketing Internet Directory	https://www.marketinginternetdirectory.com/submit.php	2026-12-21	质量不足	普通免费审核周期长，通用营销目录缺少独立产品内容。	200	https://www.marketinginternetdirectory.com/submit.php					
+128	网站目录	Promote Business Directory	https://www.promotebusinessdirectory.com/submit.php	2026-12-21	质量不足	综合推广目录，入口以链接和文章提交为主，未核实特定受众。	200	https://www.promotebusinessdirectory.com/submit.php					
+129	网站目录	ProLinkDirectory	https://www.prolinkdirectory.com/submit.php	2026-12-21	质量不足	普通链接免费，另售排序位置，未确认有面向产品使用者的实际内容。	200	https://www.prolinkdirectory.com/submit.php					
+130	网站目录	GainWeb.org	https://gainweb.org/	2026-12-21	质量不足	有常规免费选项，主要按付费层级安排位置，没有匹配的使用场景。	200 · 另查规则	https://gainweb.org/submit.php					
+131	网站目录	Jayde	https://www.jayde.com/submit.html	2026-12-21	新增免费	免费企业档案可按行业检索，软件分类页有可点击官网链接。只用于真实商家，不投普通内容站。	200	https://www.jayde.com/submit.html	jayde	https://www.jayde.com/submit.html	https://www.jayde.com/computers-and-software.html	lenovo.com	nofollow 直链
+132	网站目录	Free Directory	https://www.directory-free.com/submit/submit.php	2026-12-21	质量不足	提交页主要按展示层级区分，未验证免费档有独立内容和相关读者。	200	https://www.directory-free.com/submit/submit.php					
+133	网站目录	Free PR Web Directory	https://www.freeprwebdirectory.com/submit.php	2026-12-21	质量不足	免费普通链接约等3至4个月，营销型综合目录，不作优先推荐。	200	https://www.freeprwebdirectory.com/submit.php					
+134	网站目录	Free Internet Web Directory	https://www.freeinternetwebdirectory.com/submit.php	2026-12-21	质量不足	主要用于网站推广，含互链选项。未核实无交换要求且具备用户价值的展示页。	200	https://www.freeinternetwebdirectory.com/submit.php					
+135	网站目录	TXTLinks	https://www.txtlinks.com/sug_url.php?cat_id=0	2026-12-21	待确认	添加网址要求先登录，不能仅凭目录名称推断最终收录与链接条件。	200	https://www.txtlinks.com/sug_url.php?cat_id=0					
+136	网站目录	Tsection	https://www.tsection.com/	2026-12-21	待确认	新入口出现连续重定向，尚未验证可用的免费表单。	200 · 另查规则	https://www.tsection.com/submit					
+137	网站目录	Thales Directory	https://thalesdirectory.com/submit/	2026-12-21	失效	原目录投稿路径404，未定位到新提交页。	404						
+138	网站目录	Quality Internet Directory	https://www.qualityinternetdirectory.com/submit.php	2026-12-21	质量不足	有免费、互链加快和付费位置，常规收录无保证，未找到垂直内容价值。	200	https://www.qualityinternetdirectory.com/submit.php					
+139	网站目录	UK Internet Directory	https://www.ukinternetdirectory.net/submit.php	2026-12-21	质量不足	英国综合链接目录提供多种展示层级，缺少对真实本地用户的实用信息。	200	https://www.ukinternetdirectory.net/submit.php					
+140	网站目录	USA Websites Directory	https://www.usawebsitesdirectory.com/submit.php	2026-12-21	质量不足	美国综合网站目录，免费排队与互链加速并列，未证实值得优先投稿。	200	https://www.usawebsitesdirectory.com/submit.php					
+141	网站目录	World Web Directory	https://www.worldweb-directory.com/add.php	2026-12-21	访问受阻	旧网址与备用网址均无法安全连接，首次请求超时。	连接未成功						
+142	网站目录	Submit.biz	https://www.submit.biz/	2026-12-21	待确认	找到按子分类提交的网址表单，未证实零费用发布或对应的公开外链样本。	200 · 另查规则	https://www.submit.biz/submit_url.php					
+143	网站目录	5118.link	http://www.5118.link/article/22.html	2026-12-21	访问受阻	说明文章和备用域名未能完成安全连接，无法取得现行规则。	连接未成功						
+144	中文人工智能	2AGI	https://2agi.net/zh/submit	2026-12-21	访问受阻	中文提交页与备用网站均无法读取，免费资格未核实。	连接未成功						
+145	中文人工智能	AI NAV	https://www.ainavpro.com/contribute	2026-12-21	访问受阻	历史检索有工具条目，当前主站证书校验失败，不能据此确认有效投稿入口。	连接未成功						
+146	中文人工智能	AI大师	https://www.aidashi.cn/sl	2026-12-21	访问受阻	收录申请页和备用主机均未取得有效响应。	连接未成功						
+147	中文人工智能	AI智式	https://aiwaytools.com/%e7%bd%91%e5%9d%80%e6%8f%90%e4%ba%a4/	2026-12-21	访问受阻	中文网址提交路径连接失败，备用域名也未返回正文。	连接未成功						
+148	中文人工智能	AI工具箱 (aitool123)	https://www.aitool123.cc/%E6%8F%90%E4%BA%A4%E6%94%B6%E5%BD%95/	2026-12-21	访问受阻	提交收录页面无法安全打开，未发现可替代的有效入口。	连接未成功						
+149	中文人工智能	工具达人AI导航	http://toolsdar.mikecrm.com/nix44in	2026-12-21	待确认	添加友链是优先条件，免费发布文章另有说明。未确认普通网址免费上架。	200 · 已渲染	https://toolsdar.mikecrm.com/nix44in					
+150	中文人工智能	映技派	https://www.yjpoo.com/submit-ai-tool/	2026-12-21	待确认	可提交详细场景，通常24小时内审核，未找到明确的免费收录说明。	200	https://www.yjpoo.com/submit-ai-tool/					
+151	中文人工智能	深度AI导航	https://www.deepdhai.com/submit	2026-12-21	附加条件	普通收录要先添加友链，另一方案是付费快审。默认不修改目标网站。	200	https://www.deepdhai.com/submit					
+152	中文人工智能	懂AI	https://www.dongaiapp.com/sub	2026-12-21	访问受阻	投稿地址及备用域名都未建立安全连接。	连接未成功						
+153	中文人工智能	南城FE AI导航	https://nancheng.fun/contribute	2026-12-21	访问受阻	投稿路径和主站备用地址均未取得有效页面。	连接未成功						
+154	中文人工智能	zhexieai	https://zhexieai.com/%e6%8f%90%e4%ba%a4%e7%bd%91%e5%9d%80	2026-12-21	访问受阻	中文网址提交入口连接中断，备用主机未获得有效表单。	连接未成功						
+155	中文人工智能	Cooltools	https://backdata.net/submit-site.html	2026-12-21	质量不足	实际为 Backdata 数据库补录申请，没有给出面向读者的产品推荐页依据。	200	https://backdata.net/submit-site.html					
+156	中文人工智能	iforai	https://iforai.com/submit_website/	2026-12-21	待确认	登录才能提交，赞赏只写了加快审核，未确认无赞赏能否免费刊登。	200	https://iforai.com/submit_website/					
+157	中文人工智能	未来百科	https://nav.6aiq.com/contribute	2026-12-21	收费	原入口转至 SeekTool，现有工具收录档标价19.90美元。	200 · 另查规则	https://seektool.ai/pricing					
+158	中文人工智能	123AI导航	https://www.fsl123.com/contribute	2026-12-21	访问受阻	投稿路径与备用主机都未取得有效响应。	连接未成功						
+159	中文人工智能	AIGC工具导航	https://www.aigc.cn/submit	2026-12-21	新增免费	明确免费收录，须提供中国大陆网站备案号并授权邮件投稿。先入新收录列表，满三个月才开放分类展示。	200	https://www.aigc.cn/submit	aigc-cn	https://www.aigc.cn/submit	https://www.aigc.cn/favorites/new-ai-tools	zmtgo.cn	nofollow 直链
+160	中文人工智能	AI导航网 (94kan)	https://ai.94kan.cn/submit	2026-12-21	访问受阻	站点证书未通过校验，暂不使用旧提交入口。	连接未成功						
+161	中文人工智能	AIGC便利店	https://aigclist.com/submit-ai-tools-free/	2026-12-21	新增免费	旧地址404，已找到现行免费档。每账户最多免费投稿5次，默认 nofollow，无需挂标。	404 · 另查规则	https://aigclist.com/pricing	aigclist	https://aigclist.com/submit	https://aigclist.com/item/subtitlesdog-ai-translator	subtitlesdog.com	nofollow 跳转
+162	中文人工智能	知否Box AI导航	https://www.zhifoubox.com/submission	2026-12-21	访问受阻	原请求的网络连接中断，备用地址也未取到表单。	连接未成功						
+163	中文人工智能	海外导航网	https://www.hhlink.com/%E6%8F%90%E4%BA%A4%E6%96%B0%E7%BD%91%E7%AB%99	2026-12-21	质量不足	可免费申请，但抽查条目仅靠网页脚本打开主网址，未找到稳定的标准官网链接。	200	https://www.hhlink.com/%E6%8F%90%E4%BA%A4%E6%96%B0%E7%BD%91%E7%AB%99					
+164	中文人工智能	智鹭AI	https://www.aiheron.com/promote	2026-12-21	附加条件	免费选项要求在首页加代码并填写反链地址，免反链只在收费档说明中出现。	200	https://www.aiheron.com/promote					
+165	中文人工智能	老北鼻AI导航	https://lbbai.com/contribute	2026-12-21	待确认	表单支持最多两个分类，可登录管理投稿，尚无明确免费规则。	200	https://lbbai.com/contribute					
+166	中文人工智能	AI工具箱 (ailookme)	https://www.ailookme.com/%e7%bd%91%e5%9d%80%e6%8f%90%e4%ba%a4	2026-12-21	待确认	说明要求约千字的产品信息和登录，未确认费用与实际公开链接。	200	https://www.ailookme.com/%e7%bd%91%e5%9d%80%e6%8f%90%e4%ba%a4					
+167	中文人工智能	AI导航网 (aiopenminds)	https://jinshuju.net/f/BhEFyJ	2026-12-21	失效	第三方表单明确提示不存在，原申请路径已失效。	404						
+168	中文综合	ABABTOOLS	https://ababtools.com/?post=1292	2026-12-21	新增免费	当前独立开发者入口免注册、审核后按日展示，企业级商业产品不适用。凭提交码查进展。	200	https://ababtools.com/?post=1292	ababtools	https://ababtools.com/?plugin=emtools&view=submit	https://ababtools.com/?plugin=emtools	puzzleblocktorture.cc	nofollow 直链
+169	中文综合	新趣集	https://xinquji.com/	2026-12-21	附加条件	现行发布说明要求验证徽章或选择优先发布，不自动改站或购买优先权。	200 · 另查规则	https://xinquji.com/launch					
+170	中文综合	Mergeek	https://mergeek.com/publish_project	2026-12-21	附加条件	可免费发布产品，但官方说明直达官网需另行开通，未证实免费条目含官网外链。	200	https://mergeek.com/publish_project			https://mergeek.com/a/54QVoNnzPYW7vKDw	apps.apple.com	跳转
+171	中文综合	挖互联网	https://tigg.cc/share	2026-12-21	待确认	旧页面提示网站不存在，新投稿路径要求登录，费用和跳转方式未确认。	200 · 另查规则	https://tigg.cc/login?redirect_to=%2Fsubmit					
+172	中文综合	线圈	https://xquan.net/help?tab=submit-guide	2026-12-21	失效	历史入口返回404，无法复用。	404						
+173	中文综合	一网一匠	https://ywyj.cn/	2026-12-21	失效	原导航转为个人应用展示页，未发现接受第三方投稿的入口。	200						
+174	中文综合	Solo 社区	https://solo.xin/product	2026-12-21	需人工	独立开发者的产品社区仍有更新，需按作品身份和社区要求发布。样本未验证官网链接。	200 · 已渲染	https://solo.xin/product					
+175	中文综合	电商导航网	https://www.dianshangdaohang.cn/shoulu/	2026-12-21	访问受阻	收录路径及备用主机安全连接失败。	连接未成功						
+176	中文综合	名站在线	http://www.fwol.cn/infos_add.php	2026-12-21	访问受阻	信息新增页面及备用地址均未取得有效响应。	连接未成功						
+177	中文综合	63243网址导航	https://www.63243.com/about/add.html	2026-12-21	附加条件	免费申请明确要求事先添加对方链接。	200	https://www.63243.com/about/add.html					
+178	中文综合	小木屋	https://wechalet.cn/appstore/add	2026-12-21	待确认	要求国内可访问、10秒内打开，中文至少150字或英文500字符，每日限两站。未证实零费用官网链接。	200	https://wechalet.cn/appstore/add					
+179	中文综合	笛卡	https://dizkaz.com/	2026-12-21	需人工	首页有开源作品展示和技术故事，未找到面向普通产品的免费提交规则。	200	https://dizkaz.com/					
+180	中文综合	FUUN.FUN	https://fuun.fun/talk.html	2026-12-21	待确认	从留言板找回趣站投稿表单，自荐徽章可加速。样本可跳转，未明示最终上架费用。	200 · 另查规则	https://fuun.fun/submit			https://fuun.fun/site/1555	magma.com	跳转
+181	社区	Dev Hunt	https://devhunt.org/	2026-12-21	新增免费	开发工具可免费建立带 nofollow 的长期详情页。参加发布周另收49美元。	200 · 另查规则	https://devhunt.org/faq	devhunt	https://devhunt.org/login?next=submit	https://devhunt.org/tool/tide	tide.org	普通直链
+182	社区	Indie Hackers	https://www.indiehackers.com/products	2026-12-21	访问受阻	创业社区产品页面受到访问验证限制，无法核对创建资格。勿用推广帖代替产品档案。	403						
+183	社区	dev.to	https://dev.to/	2026-12-21	需人工	开发者内容社区。仅考虑有独立价值的技术文章，先核规则与关联披露，不批量贴链接。	200 · 另查规则	https://dev.to/terms					
+184	社区	Hashnode	https://hashnode.com/discussions	2026-12-21	需人工	原讨论地址已不可用。目前可免费开设技术博客，适合有示例和实际结论的原创内容。	200 · 另查规则	https://hashnode.com/					
+185	社区	HackerNoon	https://hackernoon.com/	2026-12-21	需人工	个人技术稿和品牌推广分别处理，官方限制推广链接密度。按作者身份与稿件内容核定。	200 · 另查规则	https://help.hackernoon.com/backlinks-guideline	hackernoon	https://hackernoon.com/			
+186	社区	即刻	https://web.okjike.com/	2026-12-21	需人工	需要本人扫码进入。先检查具体圈子是否欢迎作者自荐，无法确认公开外链。	200 · 已渲染	https://web.okjike.com/login?redirectURL=%2F					
+187	社区	V2EX	https://www.v2ex.com/go/create	2026-12-21	需人工	官方节点指南欢迎独立开发者介绍新作，厂商营销另有节点。要求本人身份与合规内容。	403 · 另查网页	https://www.v2ex.com/help/node	v2ex-create	https://www.v2ex.com/go/create			
+188	社区	W2solo	https://w2solo.com/topics/newproduct	2026-12-21	需人工	旧主题列表已改至造船台，发布作品需要登录。适合作者带着实际进展讨论。	200 · 另查规则	https://w2solo.com/account/sign_in					
+189	社区	掘金	https://juejin.cn/	2026-12-21	需人工	技术创作社区，先查当前作者规则和外链规范，仅考虑有原创过程与可复现示例的文章。	200	https://juejin.cn/					
+190	社区	HelloGitHub	https://hellogithub.com/	2026-12-21	需人工	抽查项目链接指向开源代码仓库，非通用官网链接。只考虑真实开源项目。	200	https://hellogithub.com/	hellogithub	https://hellogithub.com/	https://hellogithub.com/repository/designfuchen/word-atlas	github.com	普通直链
+191	开源清单	Best App	https://github.com/hzlzh/Best-App/issues	2026-12-21	需人工	推荐优质应用的开源清单，按系统和付费类型选列表，经维护者合并才算收录。	200 · 另查规则	https://github.com/hzlzh/Best-App					
+192	开源清单	独立开发变现周刊	https://github.com/ljinkai/weekly/issues	2026-12-21	需人工	维护者明确欢迎自荐，提交真实独立开发和变现故事。只有进入正式期刊才计为公开收录。	200 · 另查规则	https://github.com/ljinkai/weekly	indie-weekly	https://github.com/ljinkai/weekly/issues	https://github.com/ljinkai/weekly/blob/main/2026/issue-170.md	productsfarm.com	nofollow 直链
+193	社区版块	r/SideProject	https://reddit.com/r/sideproject	2026-12-21	需人工	个人副项目展示社区。仅作作者分享候选，当前规则页正文未完整显示，发帖前核对置顶帖。	200 · 另查网页	https://www.reddit.com/r/sideproject/					
+194	社区版块	r/AlphaandBetausers	https://www.reddit.com/r/alphaandbetausers/	2026-12-21	需人工	面向早期产品测试者，需可体验版本和具体反馈问题。版规未完整显示，不能批量推广。	200 · 另查网页	https://www.reddit.com/r/alphaandbetausers/					
+195	社区版块	r/IMadeThis	https://www.reddit.com/r/IMadeThis/	2026-12-21	需人工	适合展示本人创作过程和成品，详细版规需重查。普通产品网址不直接投放。	200 · 另查网页	https://www.reddit.com/r/IMadeThis/					
+196	社区版块	r/Startups	https://reddit.com/r/startups	2026-12-21	需人工	常规创业讨论限制推广，先核对当期项目分享专帖。未获允许不发布。	200 · 另查网页	https://www.reddit.com/r/startups/					
+197	社区版块	r/Entrepreneur	https://reddit.com/r/entrepreneur	2026-12-21	需人工	版主删除说明明确限制销售和自荐，免费推广仅考虑指定的每周主题。	200 · 另查网页	https://www.reddit.com/r/Entrepreneur/comments/1v5aq5g/removed/					
+198	社区版块	r/InternetIsBeautiful	https://www.reddit.com/r/InternetIsBeautiful/	2026-12-21	需人工	删除说明明确限制自我推广比例，另有重复站点公告，须先核对账号资格和作品独特性。	200 · 另查网页	https://www.reddit.com/r/InternetIsBeautiful/comments/1yp24eq/removed/					
+199	社区版块	r/webdev (Showoff Saturday)	https://www.reddit.com/r/webdev/	2026-12-21	需人工	作品展示需核实周六展示主题、标签及当期时间要求。只考虑真实网页开发作品。	200 · 另查网页	https://www.reddit.com/r/webdev/comments/1kaj9c7					
+200	社区版块	r/opensource	https://www.reddit.com/r/opensource/	2026-12-21	需人工	社区有每周新项目展示帖。先验证开源许可及当前主题，普通商业网站不适用。	200 · 另查网页	https://www.reddit.com/r/opensource/					
+201	社区版块	r/selfhosted	https://www.reddit.com/r/selfhosted/	2026-12-21	需人工	只考虑用户可自行部署的项目，近期版主说明还限制新项目展示时间，先核实版本和发布日期。	200 · 另查网页	https://www.reddit.com/r/selfhosted/comments/1rpp6p2/removed/					
+202	社区版块	r/buildinpublic	https://www.reddit.com/r/buildinpublic/	2026-12-21	需人工	适合持续记录公开开发、试验和真实反馈，详细版规需再查，不单发网址。	200 · 另查网页	https://www.reddit.com/r/buildinpublic/					

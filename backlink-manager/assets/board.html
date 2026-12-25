@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>外链与产品打榜 · 本地工作台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f9;color:#172940;font:14px/1.55 system-ui,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+header{background:#14273e;color:#fff}main,.head{width:min(1320px,94%);margin:auto}.head,nav,.bar,.stats,.ctrl{display:flex;align-items:center}
+.head{height:66px;gap:12px}.head strong{font-size:19px}.head small{margin-left:auto;color:#c6d2df}.head svg{color:#76e3c6}
+main{padding:30px 0 48px}.bar{justify-content:space-between;gap:12px;flex-wrap:wrap}.stats{background:white;border:1px solid #dfe5eb;border-radius:14px;margin-bottom:24px;padding:20px 0;gap:0}
+.stat{padding:0 2.3%;flex:1;color:#5a6d80;font-size:13px}.stat+.stat{border-left:1px solid #e5e9ef}.stat b{display:block;font-size:32px;line-height:1.25;color:#14273e;font-weight:600;margin-top:6px}
+.stat:nth-child(4) b{color:#087963}.stat:nth-child(5) b{color:#a94c1a}
+nav{gap:18px;flex-wrap:wrap}button,select,input{font:inherit;color:inherit;background:white;border:1px solid #d5dee6;border-radius:7px;padding:8px 12px;min-height:38px}button,select{cursor:pointer}
+button{border:0;border-bottom:3px solid transparent;border-radius:0;padding:10px 2px;background:transparent;font-size:16px;color:#53647a}
+button[aria-pressed=true]{color:#086857;font-weight:650;border-color:#087960}
+.ctrl{gap:8px;flex-wrap:wrap}input{width:216px}select{max-width:235px}a{color:#096657;text-decoration:none}a:hover,a:focus-visible{text-decoration:underline}
+.hint{color:#58697e;font-size:13px;margin:12px 0 17px}#counter{color:#3b506a;font-size:13px}
+.frame{border:1px solid #dfe5eb;background:white;border-radius:12px;overflow:auto;max-height:67vh}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:14px;text-align:left}
+th,td{padding:15px 16px;vertical-align:top}th{background:#edf1f5;position:sticky;top:0;font-size:13px;font-weight:550;color:#4a6075;white-space:nowrap;z-index:1}
+td{border-top:1px solid #e9edf1;min-width:105px;overflow-wrap:anywhere}
+td:last-child{min-width:127px}td:first-child{min-width:173px;font-weight:600}td:nth-child(2){min-width:120px}td.wide{min-width:174px;width:21%}td.copy{min-width:245px;width:32%}tr:hover td{background:#fafcfc}
+small{font-size:12px}td small{display:block;margin-top:5px;color:#69778b;font-weight:400}
+.pill{display:inline-block;padding:3px 8px;border-radius:6px;background:#eef1f6;color:#4d6078;font-size:12px;white-space:nowrap;font-weight:500}.ok{background:#e0f5ee;color:#026752}.wait{background:#e9efff;color:#2b57a8}.warn{background:#fff1df;color:#92430f}
+.empty{text-align:center;color:#5c6c80;padding:55px 24px}footer{color:#627489;margin-top:15px;font-size:12px}footer a{margin-left:14px}
+@media(max-width:800px){main{padding-top:14px}.stats{overflow:auto;padding:13px 0;margin-bottom:10px}.stat{font-size:11px;padding:0 8px;white-space:nowrap}.stat b{font-size:23px}header small{font-size:11px}.head{height:52px}.head strong{font-size:16px}nav{gap:14px}button{font-size:14px}select,input{font-size:13px;width:auto;max-width:100%}.ctrl{gap:6px}th,td{padding:10px}.frame{max-height:65vh}td:first-child{min-width:128px}td.wide{min-width:165px}td.copy{min-width:202px}}
+@media(max-width:760px){
+ body[data-view=boards] .frame{border:0;background:none;max-height:68vh}
+ body[data-view=boards] table,body[data-view=boards] tbody{display:block}
+ body[data-view=boards] thead{display:none}
+ body[data-view=boards] tr{display:grid;grid-template-columns:1fr 1fr;gap:10px;border:1px solid #dfe5eb;border-radius:12px;background:white;padding:14px;margin-bottom:12px}
+ body[data-view=boards] td{display:block;min-width:0;padding:0;border:0}
+ body[data-view=boards] td:nth-child(2){text-align:right}
+ body[data-view=boards] td:nth-child(3){grid-column:1/-1;min-width:0;width:auto;color:#415266;font-size:13px}
+ body[data-view=boards] td:nth-child(4){font-weight:500}
+ body[data-view=boards] td:nth-child(5){text-align:right}
+ body[data-view=boards] td:nth-child(6){grid-column:1/-1}
+ body[data-view=boards] tr.unplanned td:nth-child(n+4){display:none}
+}
+#pager[hidden]{display:none}#pager{justify-content:flex-end;margin-top:9px}#pager button{font-size:14px;padding:4px;color:#086857}#pager button:disabled{color:#69778b;opacity:.6;cursor:default}
+footer{display:flex;gap:8px 16px;flex-wrap:wrap}footer a{margin:0}body[data-view=topics] td:first-child{min-width:210px}body[data-view=screening] td:first-child{min-width:155px}
+</style></head><body>
+<header><div class="head"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 13a5 5 0 0 0 7 .8l4-4a5 5 0 0 0-7-7l-2.5 2.5M14 11a5 5 0 0 0-7-.8l-4 4a5 5 0 0 0 7 7l2.5-2.5"/></svg><strong>外链与产品打榜</strong><small id="time"></small></div></header>
+<main><div class="stats" id="stats"></div>
+<div class="bar"><nav id="nav" aria-label="视图"></nav><div class="ctrl"><input id="query" type="search" placeholder="搜索平台、类型或关键词" aria-label="搜索"><select id="group" aria-label="按类型或网站筛选"></select><select id="filter" aria-label="按条件筛选"></select></div></div>
+<div class="bar"><p class="hint" id="hint"></p><span id="counter" aria-live="polite"></span></div>
+<div class="frame"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table><div class="empty" hidden id="empty"></div></div>
+<div id="pager" class="bar" hidden><button id="prev">← 上一页</button><small id="pageInfo"></small><button id="next">下一页 →</button></div><footer>本地文件 · 更新后刷新<a href="./渠道达标进度.md">渠道达标进度</a><a href="./全部外链网站.csv" download>全部网站</a><a href="http://127.0.0.1:8765/" target="_blank" rel="noopener">查询与更新</a><a href="./平台清单.md">平台清单</a><a href="./渠道核验明细.csv" download>下载核验明细</a><a href="./外链进度.csv" download>外链进度</a><a href="./打榜进度.csv" download>打榜进度</a><a href="./打榜平台.md">打榜清单</a><a href="./免费外链平台.csv" download>免费平台</a><a href="./免登录接口.csv" download>免登录接口</a><a href="./补充验证.csv" download>最新补充</a><a href="./优先试投.csv" download>优先试投</a><a href="./专题投稿.csv" download>专题线索</a><a href="./新渠道核验.csv" download>新渠道核验</a><a href="./核验方法.md">核验方法与来源</a></footer></main>
+<script type="application/json" id="data">__LOCAL_DATA__</script>
+<script>
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent)
+const today=new Date().toLocaleDateString('sv-SE'), isDue=r=>r.due&&r.due<=today
+const free=r=>['免费发布','免费排队'].includes(r.mode)
+const stats=[['管理网站',data.sites.length],['免费入口',data.platforms.filter(free).length],['待审或排期',data.tasks.filter(r=>['scheduled','submitted'].includes(r.status)).length],['已查到外链',data.tasks.filter(r=>r.status==='live').length],['到期跟进',data.tasks.filter(isDue).length]]
+const make=(tag,value,cls='')=>{const el=document.createElement(tag);if(value!=null)el.textContent=value;el.className=cls;return el}
+const link=(text,url)=>{const a=make('a',text);if(/^(https?:\/\/|\.\/sites\/)/.test(url)){a.href=url;a.target='_blank';a.rel='noopener noreferrer'}return a}
+$('time').textContent='本地记录  /  更新于 '+data.generated
+for(const [label,num] of stats){const box=make('div',label,'stat');box.append(make('b',num));$('stats').append(box)}
+const decisions=['新增免费','需人工','附加条件','收费','质量不足','失效','待确认','访问受阻']
+const reviewCounts=new Map(decisions.map(k=>[k,data.candidates.filter(r=>r.status===k).length]))
+const reviewed=new Set(data.candidates.filter(r=>r.status==='新增免费').map(r=>r.code))
+const currentPlatforms=new Map(data.platforms.map(r=>[r.id,r]))
+const tabs={platforms:'平台清单',boards:'产品打榜',tasks:'发布进度',sites:'网站资料',topics:'专题投稿',screening:'新渠道核验',candidates:'原 202 条'}
+const hints={topics:'全部位于 GitHub。先按产品关键词筛选，检查贡献指南与当前自荐规则。站外网址只作内容参考，投稿需维护者审核。',screening:'按候选主域名合并。首次访问失败后可能有补查。只为通过复核的平台提供可用入口，其他记录不自动排队。',boards:'点击平台名查看规则。免登录直投和免登录送审分别统计。送审由 AI 提交，编辑决定是否收录。需本人确认、收费和强制挂标的平台不会自动发布。',platforms:'免费入口 '+data.progress.free_sites+' / '+data.progress.goal+' 家。已接入免登录直投 '+data.platforms.filter(r=>free(r)&&r.automation==='免登录直投').length+' 家，免登录送审 '+data.platforms.filter(r=>free(r)&&r.automation==='免登录送审').length+' 家。点击平台名打开入口。样本来自第三方，通常无法确认套餐。nofollow 指不跟随提示，sponsored 指推广，均不保证排名。',tasks:'每个网站在一个平台只计一次。已查到外链的记录可直接打开公开页。',sites:'每个网站单独保存文案、素材和历史记录。',candidates:'按原清单顺序列出本轮结论。可按结论和类型筛选，状态码仅表示首次访问结果。最新准入条件以平台清单为准。'}
+const columns={topics:['仓库 / 最近更新','主题与关键词','投稿线索','投稿前检查','站外网址示例','收藏 / 派生'],screening:['候选主域名','本轮筛选','首次访问','已列入口','样本与目标域名','来源编号'],boards:['榜单或目录','自动发布条件','适用条件与限制','项目 / 进度','排期与复查','榜单结果'],platforms:['平台入口','发布方式','适用范围','所需资料与关键要点','链接属性','规则核查日'],tasks:['网站 / 平台','进度','依据或下一步','下次处理','排期 / 到期','公开结果'],sites:['网站','项目地址','资料','进度','各阶段数量'],candidates:['原平台 / 分类','本轮结论','核验依据与限制','公开样本','现行入口','检查日期']}
+let current, pageIndex=0
+const pageSize=75
+function options(id,items){const el=$(id);el.replaceChildren(...items.map(([key,label])=>new Option(label,key)));el.hidden=items.length<2}
+function change(key){
+ current=key
+ document.body.dataset.view=key
+ for(const b of $('nav').children)b.setAttribute('aria-pressed',b.dataset.key===key)
+ $('hint').textContent=hints[key];$('query').value=''
+ $('query').placeholder=key==='topics'?'主题或关键词，如 design':key==='screening'?'搜索域名或核验结果':'搜索平台、类型或关键词'
+ const projects=['tasks','boards'].includes(key)
+ const groups=projects?data.sites.map(s=>s.site):[...new Set(data[key].map(p=>p.kind).filter(Boolean))]
+ options('group',[['',projects?'全部网站':'全部类型'],...groups.map(k=>[k,k])])
+ const filters=key==='topics'?[['','全部参与方式'],...[...new Set(data.topics.map(r=>r.method))].map(k=>[k,k])]:key==='screening'?[['','全部结论'],...[...new Set(data.screening.map(r=>r.status))].map(k=>[k,k])]:key==='boards'?[['','全部打榜渠道'],['unattended','仅免登录直投'],['planned','仅项目记录'],['due','到期跟进'],...[...new Set(data.boards.map(r=>r.access))].filter(k=>k!=='免登录直投').map(k=>[k,k])]:key==='platforms'?[['free','仅看免费'],['ai','全部已接入免登录渠道'],['autodirect','已接入免登录直投'],['ai-review','免登录送审'],['supplement','最新补充'],['expanded','累计新增免费'],['plainform','普通直链样本 · 可见网址框'],['plain','普通直链样本'],['form','可见网址输入框'],['noaccount','页面说明免账号'],['github','首批 GitHub 新增'],['added','原 202 条 · 新增免费'],['direct','免费 · 样本为直链'],['redirect','免费 · 样本为跳转'],['','全部条件'],...data.modes.map(m=>[m,m])]:key==='tasks'?[['','所有进度'],['due','到期跟进'],...Object.entries(data.states)]:key==='candidates'?[['','全部结论'],...decisions.map(s=>[s,s+' · '+reviewCounts.get(s)])]:[]
+ options('filter',filters)
+ const tr=make('tr');tr.append(...columns[key].map(label=>make('th',label)));$('thead').replaceChildren(tr)
+ render()
+}
+function rowFor(r){
+ const tr=make('tr')
+ function cell(value,desc,cls){const td=make('td',null,cls);td.append(value||'—');if(desc)td.append(make('small',desc));tr.append(td)}
+ const pill=(v,c)=>make('span',v,'pill '+c)
+ if(current==='platforms'){
+  cell(link(r.name+' ↗',r.url),r.kind);cell(pill(r.mode,free(r)?'ok':r.mode==='附加条件'?'warn':''),data.live[r.id]?'已收录 '+data.live[r.id]+' 站':'')
+  cell(r.fit,[r.automation!=='需现场核对'?r.automation:'',data.samples[r.id]?.access].filter(Boolean).join(' · '),'wide');cell(r.requirements,r.notes,'copy');cell(r.link)
+  const sample=data.samples[r.id]
+  if(sample){const extra=make('small');const jump=link('样本 · '+sample.observed,sample.page);jump.title=sample.date+' · '+sample.target+' · 第三方条目，套餐未知';extra.append(jump);tr.lastChild.append(extra)}
+  cell(link(r.checked,r.source))
+ }else if(current==='topics'){
+  cell(link(r.name+' ↗','https://github.com/'+r.name),'更新 '+r.pushed)
+  cell(r.kind,r.tags,'wide')
+  cell(link(r.method+' ↗',r.source),'说明快照第 '+r.line+' 行')
+  cell(r.fit,'需审核，先核实自荐规则','wide')
+  cell(link(r.sample.split('/')[2]+' ↗',r.sample))
+  cell(Number(r.stars).toLocaleString()+' / '+Number(r.forks).toLocaleString(),r.origin)
+ }else if(current==='screening'){
+  const platform=currentPlatforms.get(r.code)
+  cell(r.domain,'#'+r.number)
+  cell(pill(r.status,r.code?'ok':''),r.access||'','wide')
+  cell(r.http,r.checked)
+  cell(platform?link(platform.name+' ↗',platform.url):'',platform?.mode)
+  cell(r.sample?link(r.target+' ↗',r.sample):'')
+  cell(r.source)
+ }else if(current==='boards'){
+  if(!r.site)tr.className='unplanned'
+  cell(link(r.name+' ↗',r.source),r.kind)
+  cell(pill(r.access,r.access==='免登录直投'?'ok':['已有授权可排期','免登录送审'].includes(r.access)?'wait':r.access==='本人确认'?'warn':''),r.checked+' 核查')
+  cell(r.rule,r.note||'','copy')
+  cell(r.site||'未安排',r.state)
+  cell(r.scheduled,r.due?'复查 '+r.due:'')
+  const metrics=[r.position,r.votes!=null?r.votes+' 票':'',r.observed?.slice(0,10)].filter(Boolean)
+  cell(r.result||r.page?link('查看详情 ↗',r.result||r.page):'',metrics.join(' · '))
+ }else if(current==='tasks'){
+  cell(link(r.platform+' ↗',r.entry),r.site);cell(pill(r.state,r.status==='live'?'ok':isDue(r)?'warn':'wait'),r.at?.slice(0,10))
+  cell(r.note,'','copy');cell(isDue(r)?pill(r.due,'warn'):r.due);cell(r.scheduled,r.expires?'到期 '+r.expires:'')
+  cell(r.page?link(r.status==='lost'?'历史页 ↗':'查看 ↗',r.page):'',r.rel)
+ }else if(current==='sites'){
+  const base='./sites/'+encodeURIComponent(r.site)+'/'
+  cell(r.name);cell(link(r.site,r.url));cell(r.kit?link('查看资料',base+'资料.md'):'');cell(link('查看记录',base+'进度.md'));cell(Object.entries(r.counts).map(([k,v])=>k+' '+v).join(' · '),'','copy')
+ }else{
+  const platform=currentPlatforms.get(r.code)
+  cell(r.number+' · '+r.name,r.kind)
+  tr.lastChild.title=r.url
+  cell(pill(r.status,r.status==='新增免费'?'ok':['待确认','访问受阻','附加条件'].includes(r.status)?'warn':r.status==='需人工'?'wait':''),r.http)
+  cell(r.reason,'','copy')
+  cell(r.sample?link(r.target+' ↗',r.sample):'',r.observed)
+  cell(platform?link(platform.name+' ↗',platform.url):'',platform?.mode)
+  cell(r.source?link(r.checked+' ↗',r.source):r.checked,r.source?'查看核查页':'仅留历史记录')
+ }
+ return tr
+}
+function matchesFilter(r,f){
+ if(!f)return true
+ if(f==='unattended')return r.access==='免登录直投'
+ if(f==='planned')return !!r.site
+ if(f==='free')return free(r)
+ if(f==='ai')return free(r)&&['免登录直投','免登录送审'].includes(r.automation)
+ if(f==='ai-review')return free(r)&&r.automation==='免登录送审'
+ if(f==='autodirect')return free(r)&&r.automation==='免登录直投'
+ if(f==='supplement')return free(r)&&data.samples[r.id]?.origin==='二次复核'
+ if(f==='expanded')return free(r)&&['扩充核验','二次复核'].includes(data.samples[r.id]?.origin)
+ if(f==='form')return free(r)&&data.samples[r.id]?.access==='可见网址输入框'
+ if(f==='noaccount')return free(r)&&data.samples[r.id]?.access==='页面说明免账号'
+ if(f==='github')return free(r)&&data.samples[r.id]?.origin==='GitHub'
+ if(f==='added')return free(r)&&reviewed.has(r.id)
+ if(f==='due')return isDue(r)
+ const observed=data.samples[r.id]?.observed||''
+ if(f==='plain')return free(r)&&observed==='普通直链'
+ if(f==='plainform')return free(r)&&observed==='普通直链'&&data.samples[r.id]?.access==='可见网址输入框'
+ if(f==='direct')return free(r)&&observed.includes('直链')
+ if(f==='redirect')return free(r)&&observed.includes('跳转')
+ return [r.mode,r.status,r.access,r.method].includes(f)
+}
+function render(keepPage=false){
+ if(keepPage!==true)pageIndex=0
+ const search=$('query').value.toLowerCase().trim(), group=$('group').value, f=$('filter').value
+ const rows=data[current].filter(r=>{
+  if(group&&(['tasks','boards'].includes(current)?r.site:r.kind)!==group)return false
+  if(!matchesFilter(r,f))return false
+  const searchable=current==='platforms'?[r,data.samples[r.id]]:current==='topics'?[r.name,r.kind,r.tags,r.fit,r.method,r.origin]:r
+  return !search||search.split(/\s+/).every(word=>JSON.stringify(searchable).toLowerCase().includes(word))
+ })
+ if(current==='tasks')rows.sort((a,b)=>(a.due||'9999').localeCompare(b.due||'9999'))
+ $('counter').textContent=rows.length+' / '+data[current].length+' 条'
+ const paged=['topics','screening'].includes(current)&&rows.length>pageSize
+ $('pager').hidden=!paged
+ $('prev').disabled=pageIndex===0
+ $('next').disabled=(pageIndex+1)*pageSize>=rows.length
+ $('pageInfo').textContent='第 '+(pageIndex+1)+' 页 / 共 '+Math.ceil(rows.length/pageSize)+' 页'
+ const visible=paged?rows.slice(pageIndex*pageSize,(pageIndex+1)*pageSize):rows
+ $('tbody').replaceChildren(...visible.map(rowFor));$('empty').hidden=!!rows.length
+ $('empty').textContent=data[current].length?'没有符合筛选条件的记录。':'还没有记录。告诉 Codex「用 $backlink-manager 给我的网址准备免费外链」，即可建档。'
+ document.querySelector('.frame').scrollTop=0
+}
+for(const [key,label] of Object.entries(tabs)){const b=make('button',label);b.dataset.key=key;b.onclick=()=>{change(key);location.hash=key};$('nav').append(b)}
+for(const id of ['query','group','filter'])$(id).oninput=render
+$('prev').onclick=()=>{pageIndex--;render(true)}
+$('next').onclick=()=>{pageIndex++;render(true)}
+const initial=location.hash.slice(1)
+change(Object.hasOwn(tabs,initial)?initial:data.sites.length?'tasks':'platforms')
+window.onhashchange=()=>{const key=location.hash.slice(1);if(key!==current&&Object.hasOwn(tabs,key))change(key)}
+</script></body></html>

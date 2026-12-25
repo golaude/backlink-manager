@@ -1,0 +1,32 @@
+# Local environments and generated files
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.log
+*.tmp
+*.zip
+
+# Credentials, runtime databases and site records
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.htpasswd
+*.sqlite*
+*.db
+*.dump
+*.pgpass
+服务器登录信息.txt
+/sites/
+/外链管理/
+/platforms.json
+/github-imports.json
+
+# Personal images in the workspace root
+/*.jpg
+/*.jpeg
+/*.png

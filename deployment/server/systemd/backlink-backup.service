@@ -1,0 +1,10 @@
+[Unit]
+Description=Back up the channel directory
+[Service]
+Type=oneshot
+UMask=0077
+ExecStart=/usr/bin/python3 -IB /etc/backlink-manager/backup.py
+ProtectSystem=strict
+ReadWritePaths=/var/backups/backlink-manager
+PrivateTmp=true
+NoNewPrivileges=true

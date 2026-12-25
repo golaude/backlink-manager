@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+umask 077
+cd /opt/backlink-manager
+if [ "$(id -u)" = 0 ]; then
+    exec /usr/sbin/runuser -u backlinkmgr -- /opt/backlink-manager/bin/backlinks "$@"
+fi
+if [ "$(id -un)" != backlinkmgr ]; then
+    echo '请用外链服务账号运行' >&2
+    exit 1
+fi
+export BACKLINK_HOME=/var/lib/backlink-manager BACKLINK_DB=postgresql
+export PGHOST=/var/run/postgresql PGUSER=backlinkmgr PGDATABASE=backlink_manager
+export PYTHONUTF8=1
+exec /opt/backlink-pg/bin/python -EB /opt/backlink-manager/scripts/backlinks.py "$@"
