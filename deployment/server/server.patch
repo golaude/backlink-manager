@@ -1,26 +1,15 @@
 --- a/backlink-manager/scripts/channel_http.py
 +++ b/backlink-manager/scripts/channel_http.py
-@@ -2,6 +2,7 @@
- 
- from __future__ import annotations
- import contextvars
-+import re
- import fcntl
- import json
- import logging
-@@ -21,9 +22,9 @@
+@@ -24,7 +24,7 @@
      "ok": ("000000", "成功", 200),
      "missing": ("010404", "未找到资源", 404),
      "input": ("010001", "请检查查询或更新条件", 200),
 -    "local": ("010002", "服务只允许本机同源操作", 200),
 +    "local": ("010002", "仅允许从本站操作", 200),
      "large": ("010003", "请求过大，请拆分后提交", 200),
--    "unknown": ("999999", "服务暂时不可用，请查看本机日志", 200),
-+    "unknown": ("999999", "服务暂时不可用，请查看服务日志", 500),
+     "unknown": ("999999", "服务暂时不可用，请查看服务日志", 500),
  }
- ASSETS = {
-     "/": ("directory.html", "text/html"),
-@@ -196,7 +197,7 @@
+@@ -216,7 +216,7 @@
          start = time.monotonic()
          path, params, body = read_params(self)
          log.info(
@@ -29,7 +18,7 @@
              self.command,
              path.split("/")[1:3],
              safe_log(params),
-@@ -211,7 +212,7 @@
+@@ -231,7 +231,7 @@
          with (ROOT / ".lock").open("a") as lock:
              fcntl.flock(lock, fcntl.LOCK_SH if self.command == "GET" else fcntl.LOCK_EX)
              result = dispatch(self.command, path, params, body)
@@ -38,7 +27,7 @@
          self.reply("ok", result)
  
      def reply(self, key, data=None, message=None):
-@@ -226,7 +227,7 @@
+@@ -246,7 +246,7 @@
              ensure_ascii=False,
          ).encode()
          log.info(
@@ -47,22 +36,7 @@
              code,
              safe_log(data),
              len(content),
-@@ -234,21 +235,22 @@
-         self.respond(content, "application/json", status)
- 
-     def process(self):
--        token = request_id.set(
--            "".join(
-+        incoming_id = self.headers.get("X-Request-ID", "")
-+        if not re.fullmatch(r"[A-Za-z0-9_.:-]{1,96}", incoming_id):
-+            incoming_id = "".join(
-                 secrets.choice(string.ascii_letters + string.digits) for _ in range(16)
-             )
--        )
-+        token = request_id.set(incoming_id)
-         self.connection.settimeout(20)
-         try:
-             self.handle_api()
+@@ -266,10 +266,10 @@
          except (BrokenPipeError, ConnectionResetError):
              log.info("client=disconnected")
          except ServiceError as exc:
@@ -75,7 +49,7 @@
              missing = str(exc).startswith("未找到")
              message = (
                  str(exc)
-@@ -258,7 +260,7 @@
+@@ -279,7 +279,7 @@
              )
              self.reply("missing" if missing else "input", message=message)
          except Exception as exc:
@@ -109,7 +83,7 @@
  let config, preset='all',offset=0,revision=0,active,results;
  const limit=20;
  const searchFields=['kind','quality','price','reciprocal','verification','login','automation','form','link_policy','stage','review','email'];
-@@ -182,7 +182,7 @@
+@@ -218,7 +218,7 @@
    const form=make('form'),grid=make('div','','grid'),buttons=make('div','','buttons');
    const keys=view==='add'?['url','name','kind','origin','tags','notes']:view==='edit'?editKeys:['project','status','note','page','target_url','rel','due','scheduled'];
    const needs=view==='edit'?['name','kind','url']:view==='add'?['url','origin']:['project','status','note'];

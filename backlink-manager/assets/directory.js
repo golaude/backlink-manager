@@ -82,11 +82,11 @@ function clearFilters(){
   for(const k of searchFields){$(k).value='';$(k).classList.remove('chosen')}
   $('q').value='';$('auto').checked=false;$('unused').checked=false;$('sort').value='priority';reset();
 }
-async function refresh(){
+async function refresh({site}={}){
   config=await api('filters');
   $('summary').textContent='收录 '+config.counts.all.toLocaleString()+' 家网站，'+config.counts.free+' 家可选免费入口，'+config.counts.strict+' 家符合免费、普通直链和表单三项条件';
   renderMenu();
-  const previous=$('project').value;
+  const previous=site||$('project').value;
   setOptions($('project'),config.projects.map(x=>[x.site,x.name+' · '+x.site]),'全部项目');
   $('project').value=previous;$('unused').disabled=!previous;
   for(const key of searchFields){
@@ -175,9 +175,45 @@ function field(key,value,required=false){
   if(['sample_checked','due','scheduled'].includes(key))el.type='date';
   el.name=key;el.required=required;el.value=value||'';label.append(el);return label;
 }
+function newProject(item=null){
+  const drawer=$('drawer'),form=make('form'),grid=make('div','','grid');
+  $('caption').textContent='新建项目';
+  $('subtitle').textContent='为需要推广的网站建立独立的投稿记录';
+  $('feedback').textContent='';
+  function input(name,label,placeholder,limit,required=false){
+    const el=make('input'),wrapper=make('label',label,'wide');
+    el.name=name;el.placeholder=placeholder;el.required=required;el.maxLength=limit;
+    el.autocomplete='off';wrapper.append(el);grid.append(wrapper);return el;
+  }
+  const url=input('url','网站地址 *','https://example.com/',2048,true);
+  url.inputMode='url';
+  input('name','项目名称','留空时使用域名',120);
+  const alias=input('key','同域项目别名（选填）','同一域名有多个产品时填写',64);
+  alias.pattern='[a-z0-9][a-z0-9\\-]{0,63}';
+  alias.title='使用小写字母、数字或连字符，以字母或数字开头';
+  const controls=make('div','','buttons'),submit=make('button','创建项目','primary');
+  submit.type='submit';
+  controls.append(button('取消',()=>item?present(item,'outcome'):drawer.close()),submit);
+  form.append(make('p','建档后即可登记投稿结果。已有项目会自动选中，原资料和进度保持不变。','memo'),grid,controls);
+  $('sheet').replaceChildren(form);
+  if(!drawer.open)drawer.showModal();
+  drawer.scrollTop=0;url.focus();
+  form.onsubmit=async event=>{
+    event.preventDefault();submit.disabled=true;$('feedback').textContent='';
+    const body=Object.fromEntries([...new FormData(form)].map(([k,v])=>[k,v.trim()]).filter(([,v])=>v));
+    try{
+      const saved=await api('projects','POST',body);
+      offset=0;$('unused').checked=false;await refresh(saved);
+      if(!form.isConnected||!drawer.open)return;
+      if(item)present(item,'outcome');else drawer.close();
+      message((saved.created?'已创建项目 · ':'已选中已有项目 · ')+saved.name);
+    }catch(err){message(err.message);submit.disabled=false}
+  };
+}
 function formView(sheet,r,view){
   if(view==='outcome'&&!config.projects.length){
-    sheet.append(make('p','还没有项目。请在对话中提供产品官网，让助手建档后再登记。平台本身的规则可随时在「核验更新」中修改。','memo'));return;
+    sheet.append(make('p','先为需要推广的网站建档，创建后将返回这里继续登记。','memo'),
+      button('新建项目',()=>newProject(r),'primary'));return;
   }
   const form=make('form'),grid=make('div','','grid'),buttons=make('div','','buttons');
   const keys=view==='add'?['url','name','kind','origin','tags','notes']:view==='edit'?editKeys:['project','status','note','page','target_url','rel','due','scheduled'];
@@ -234,6 +270,7 @@ $('project').onchange=()=>{
   $('unused').checked=!$('unused').disabled;reset();
 };
 $('auto').onchange=reset;$('unused').onchange=reset;$('refresh').onclick=refresh;
+$('new-project').onclick=()=>newProject();
 $('q').oninput=()=>{clearTimeout(load.timer);load.timer=setTimeout(reset,220)};
 $('add').onclick=()=>present(null,'add');$('close').onclick=()=>$('drawer').close();
 $('export').onclick=async()=>{

@@ -12,7 +12,7 @@
 <div class="actions"><button id="export">导出筛选结果</button><button class="primary" id="add">＋ 发现新站</button></div></header>
 <section class="filters">
 <div class="line"><label class="search"><svg height="16" width="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><input type="search" id="q" placeholder="搜索名称、域名、标签或投稿经验" aria-label="搜索渠道"></label>
-<select id="project" aria-label="按项目筛选"></select><label class="toggle"><input id="unused" type="checkbox" disabled>只看未投</label><label class="toggle"><input id="auto" type="checkbox">仅可自动</label></div>
+<select id="project" aria-label="按项目筛选"></select><button type="button" id="new-project">＋ 新建项目</button><label class="toggle"><input id="unused" type="checkbox" disabled>只看未投</label><label class="toggle"><input id="auto" type="checkbox">仅可自动</label></div>
 <div class="line selectline" id="filters"></div></section>
 <div class="subline"><div><b id="title">全部平台</b><span id="count" aria-live="polite"></span></div><select id="sort" aria-label="排序"><option value="priority">质量与实绩优先</option><option value="recent">最近更新优先</option><option value="oldest">最久未核验优先</option></select></div>
 <section class="panel"><div class="scroll"><table><thead><tr><th>网站 / 类型</th><th>质量</th><th>费用 / 反链</th><th>验证 / 自动化</th><th>最近核验</th><th>投稿记录</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>

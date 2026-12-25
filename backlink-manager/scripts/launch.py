@@ -330,6 +330,8 @@ def refresh(record, path, platform):
 
 
 def run_launch(record, path, args, platforms):
+    if not record.get("profile"):
+        raise ValueError("项目已建档，请先用 save 补齐产品资料后再打榜")
     index = boards()
     selected = list(dict.fromkeys(args.platform or index))
     if args.publish and not args.platform:

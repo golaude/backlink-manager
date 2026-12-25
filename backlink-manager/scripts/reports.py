@@ -187,7 +187,7 @@ def snapshot(platforms):
         sites.append(
             dict(
                 site=record["site"],
-                name=record.get("profile", {}).get("name", record["site"]),
+                name=record.get("profile", {}).get("name") or record.get("name") or record["site"],
                 counts=counts,
                 url=record["url"],
                 kit="profile" in record,

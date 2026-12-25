@@ -69,7 +69,21 @@ JSON
 - `launch` 的回执自动计入对应网站的历史和实绩。已由脚本记过的回执不重复 mark，另有规则变化单独 review。送审只记 submitted，公开条目记 published，实查外链后才记 live，需提供公开页面、实际目标和链接属性。复查失效记 lost。不要把同组其他站点或第三方样本标记为已上线。
 - 项目记录在 `sites/项目编号/record.json`。查询会按全部项目的最近状态重新统计，有效链接数按项目去重。失效或受阻会降低后续排序。保留过去的提交记录不改变其他网站的项目状态。
 
-## 4. 本机查询服务
+## 4. 线上建档与进度
+
+使用工作台的 HTTPS 地址和已配置的 HTTP Basic 登录凭据。将账号和密码放在 Bot 的凭据管理器中。写入请求须带 `Content-Type: application/json` 和 `X-Channel-Client: local`。所有接口都要检查 `code` 是否为 `000000`，同时保存返回的 `request_id` 以便排查失败。
+
+1. 用 `GET /api/projects` 查询 `data.projects`。也可以直接请求 `POST /api/projects`，正文示例如下。
+
+```json
+{"url":"https://example.com/","name":"Example"}
+```
+
+2. 网址 `url` 必填，名称 `name` 可省略。要保留完整产品资料，可在创建时带上 `profile` 对象，字段同 [save 的输入](prepare.md)。只给网址也能登记和查询投稿，完整打榜文案需另行补齐。相同网址重复建档返回 `data.created=false` 并保留原档案。www 与裸域共用项目。同域不同产品可用 `key` 指定独立别名。
+3. 保存返回的 `data.site` 作为项目编号，用 `GET /api/projects/{site}` 查当前任务 `tasks`、到期复查 `follow_up` 和按平台编号分组的历次记录 `history`。已建档项目如需补齐产品资料，使用服务器命令 `save`，重复创建不会修改资料。
+4. 补录前核对历史。用 `POST /api/channels/{平台编号}/outcomes` 写入真实结果，正文的 `project` 填上一步的 `site`。收到成功响应后再次读取该项目确认。遇到超时先查历史，不要直接重复提交。更新渠道规则的 PATCH 操作不会自动生成投稿结果。
+
+## 5. 本机查询服务
 
 ```bash
 python3 -B scripts/backlinks.py serve --port 8765

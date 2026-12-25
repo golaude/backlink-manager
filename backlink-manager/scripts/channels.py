@@ -7,6 +7,8 @@ import re
 from library import SITES, FREE, domain, read_json
 import registry_store as store
 import channel_rules as rules
+import project_store
+from projects import summary as project_summary
 
 
 def by_key(db, key):
@@ -139,15 +141,8 @@ def update(key, data, version=None):
 def timeline():
     events = defaultdict(list)
     projects = []
-    for file in sorted(SITES.glob("*/record.json")):
-        record = read_json(file)
-        projects.append(
-            dict(
-                site=record["site"],
-                name=record.get("profile", {}).get("name", record["site"]),
-                url=record["url"],
-            )
-        )
+    for record in project_store.records():
+        projects.append(project_summary(record))
         for code, history in record["history"].items():
             for event in history:
                 fields = {

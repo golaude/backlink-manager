@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 import contextvars
+import re
 import fcntl
 import json
 import logging
@@ -14,6 +15,8 @@ import string
 import time
 
 import channels
+import project_requests
+import projects
 from library import ROOT, BASE, STATES, catalog
 from reports import report
 
@@ -23,7 +26,7 @@ ERRORS = {
     "input": ("010001", "请检查查询或更新条件", 200),
     "local": ("010002", "服务只允许本机同源操作", 200),
     "large": ("010003", "请求过大，请拆分后提交", 200),
-    "unknown": ("999999", "服务暂时不可用，请查看本机日志", 200),
+    "unknown": ("999999", "服务暂时不可用，请查看服务日志", 500),
 }
 ASSETS = {
     "/": ("directory.html", "text/html"),
@@ -67,8 +70,25 @@ class ServiceError(Exception):
         super().__init__(ERRORS[key][1])
 
 
+def project_request(method, parts, params, body):
+    if params:
+        raise ValueError("项目接口不接受额外查询参数")
+    if method == "GET" and len(parts) == 2:
+        return {"projects": projects.listing()}
+    if method == "GET" and len(parts) == 3:
+        return projects.detail(project_requests.project_id(parts[2]))
+    if method == "POST" and len(parts) == 2:
+        result = projects.create(**project_requests.creation(body))
+        if result["created"]:
+            report(catalog())
+        return result
+    raise ServiceError("missing")
+
+
 def dispatch(method, path, params, body):
     parts = path.strip("/").split("/")
+    if parts[:2] == ["api", "projects"]:
+        return project_request(method, parts, params, body)
     if method == "GET" and path == "/api/filters":
         return dict(**channels.options(), states=STATES)
     if parts[:2] != ["api", "channels"]:
@@ -234,11 +254,12 @@ class Handler(BaseHTTPRequestHandler):
         self.respond(content, "application/json", status)
 
     def process(self):
-        token = request_id.set(
-            "".join(
+        incoming_id = self.headers.get("X-Request-ID", "")
+        if not re.fullmatch(r"[A-Za-z0-9_.:-]{1,96}", incoming_id):
+            incoming_id = "".join(
                 secrets.choice(string.ascii_letters + string.digits) for _ in range(16)
             )
-        )
+        token = request_id.set(incoming_id)
         self.connection.settimeout(20)
         try:
             self.handle_api()

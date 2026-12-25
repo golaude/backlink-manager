@@ -2,12 +2,11 @@
 
 import os
 import json
-import subprocess
-import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
-from test_channels import profile, CLI
+from test_channels import profile
 import re
 
 
@@ -41,13 +40,25 @@ assert (
     Path(os.environ["BACKLINK_HOME"]).resolve().name.startswith("isolated-backlinks-")
 )
 url = "https://tester.example/"
-subprocess.run(
-    [sys.executable, "-B", CLI, "save", url],
-    input=json.dumps(profile(url, ["launchfree"])),
-    text=True,
-    check=True,
-    capture_output=True,
-)
+call("projects/tester.example", expected="010404")
+call("projects", {"url": url}, "POST", "010002", "https://other.example/")
+for invalid in (
+    {"url": "http://127.0.0.1"}, {"url": "https://admin:password@tester.example/"},
+    {"url": "https://tester.example/?token=secret"}, {"url": url, "key": "../abc"},
+    {"url": url, "history": {}}, {"url": url, "profile": {}}, {"name": "missing"},
+    {"url": url, "profile": {**profile(url, []), "name": "private@example.org"}},
+):
+    call("projects", invalid, "POST", "010001")
+call("projects/tester.example", expected="010404")
+body = {"url": url, "profile": profile(url, ["launchfree"])}
+with ThreadPoolExecutor(2) as pool:
+    results = list(pool.map(lambda _: call("projects", body, "POST"), range(2)))
+assert sorted(r["created"] for r in results) == [False, True]
+assert all(r["site"] == "tester.example" and r["has_profile"] for r in results)
+assert any(r["name"] == "Test Brand" for r in call("projects")["projects"])
+call("projects", {"url": url+"different/"}, "POST", "010001")
+alias = call("projects", {"url": url+"different/", "key": "app"}, "POST")
+assert alias["site"] == "tester.example__app" and not alias["has_profile"]
 call("channels/invalid.example", expected="010404")
 call(
     "channels/launchfree",
@@ -83,6 +94,14 @@ call(
     "POST",
 )
 d = call("channels/launchfree")
+previous = call("projects/tester.example")
+duplicate = call("projects", {"url": "www.tester.example", "name": "changed"}, "POST")
+assert not duplicate["created"] and duplicate["name"] == "Test Brand"
+assert call("projects/tester.example") == previous
+assert [x["status"] for x in previous["history"]["launchfree"]] == ["submitted", "live"]
+assert previous["tasks"][0]["status"] == "live"
+assert call("projects/tester.example__app")["history"] == {}
+assert "path" not in previous and "profile" not in previous
 assert (
     d["live"] == 1
     and d["last_rel"] == "nofollow"

@@ -3,7 +3,6 @@
 import json
 import os
 from pathlib import Path
-import subprocess
 import sys
 import tempfile
 import threading
@@ -16,20 +15,24 @@ from test_channels import profile
 def exercise(service):
     origin = f"http://127.0.0.1:{service.server_port}"
 
-    def call(path, method="GET", body=None, code="000000"):
+    def call(path, method="GET", body=None, code="000000", resource="channels"):
         request = Request(
-            origin + "/api/channels" + path,
+            origin + "/api/" + resource + path,
             method=method,
             data=None if body is None else json.dumps(body).encode(),
             headers={"Origin": origin, "X-Channel-Client": "local",
                      "Content-Type": "application/json"},
         )
+        request.add_header("X-Request-ID", "project-pg-check")
         with urlopen(request, timeout=30) as response:
             result = json.load(response)
             assert result["code"] == code, result["message"]
-            assert response.headers["X-Request-Id"] == result["request_id"]
+            assert response.headers["X-Request-Id"] == result["request_id"] == "project-pg-check"
             return result["data"]
 
+    url = "https://pg-test.example/"
+    new_project = {"url": url, "profile": profile(url, ["launchfree"])}
+    assert call("", "POST", new_project, resource="projects")["created"]
     before = call("?limit=1")["matched"]
     sample = {"url": "https://pg-check.example/submit", "name": "PG 验证",
               "kind": "设计展示", "origin": "迁移测试"}
@@ -53,6 +56,9 @@ def exercise(service):
     assert saved["pending"] == 1 and saved["wait"] == "8天"
     assert saved["version"] == new["version"] + 1
     assert call("?project=pg-test.example&unused=1&q=launchfree.io")["matched"] == 0
+    assert not call("", "POST", {"url": url}, resource="projects")["created"]
+    saved_project = call("/pg-test.example", resource="projects")
+    assert saved_project["history"]["launchfree"][0]["status"] == "submitted"
 
 
 def main():
@@ -67,12 +73,6 @@ def main():
 
         with registry_store.session() as db:
             assert db.execute("SELECT current_database()").fetchone()[0] == "backlink_manager_check"
-        url = "https://pg-test.example/"
-        subprocess.run(
-            [sys.executable, "-B", scripts / "backlinks.py", "save", url],
-            input=json.dumps(profile(url, ["launchfree"])), text=True,
-            check=True, stdout=subprocess.DEVNULL,
-        )
         logging_setup()
         with ThreadingHTTPServer(("127.0.0.1", 0), Handler) as service:
             thread = threading.Thread(target=service.serve_forever, daemon=True)

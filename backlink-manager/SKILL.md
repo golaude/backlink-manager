@@ -11,7 +11,7 @@ description: 跨项目管理外链网站库，挖掘 GitHub 目录，发现、�
 
 ## 先查库，再核验和投递
 
-所有找外链、选站、平台更新和实际投稿任务先读 [平台库操作](references/channels.md)。仅查询本机数据无需联网或启动网页。命令以 `python3 -B scripts/backlinks.py` 开头。
+所有找外链、选站、平台更新和实际投稿任务先读 [平台库操作](references/channels.md)。操作线上项目时先查 `GET /api/projects`，未建档可用 `POST /api/projects`。保存返回的 `site`，用 `GET /api/projects/{site}` 查进度。每次投递用结果接口记入同一个项目，核对历史后再补录，避免重复。仅查询本机数据无需联网或启动网页。本机命令以 `python3 -B scripts/backlinks.py` 开头。
 
 1. 先用 `channels` 查全库，`channel 域名` 查详细规则和跨项目历史。新发现随时 `add-channel` 登记，来源包括公开搜索、官方页面、竞品的公开提及和开源合集。用户要求挖 GitHub 时运行 `mine` 拉取当前目录合集。核实每一家后立刻 `review`，保留正式名称、类型、网址、证据、等级理由和未解决的条件。付费、互链、需验证、访问受阻或低质也要入库留档，不要当成已核实的免费渠道。
 2. 按项目适配度筛选，优先高质量。严格三条件用 `channels --preset strict`。普通免费需求先看 `channels --preset priority`，再看 `channels --preset free`。只允许 AI 操作时再加 `--auto`，得到空集就说明限制。已建档加 `--project 项目编号 --unused`，按顺序逐站处理并复查当天规则。共享入口只投一次，各展示站分别检查。按最新库里的限制执行，旧表仅供溯源。
